@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-11-26T11:16:11.176144+01:00",
-  "updated_at_display": "26.11.2026 11:16 CET",
-  "through": "2026-11-25",
-  "ov_target_through": "2026-11-25",
+  "updated_at": "2026-11-29T18:57:45.932122+01:00",
+  "updated_at_display": "29.11.2026 18:57 CET",
+  "through": "2026-11-28",
+  "ov_target_through": "2026-11-28",
   "ov_status": "complete",
   "ov_error": null,
   "ted_status": "complete",
   "ted_error": null,
-  "ted_through": "2026-11-25",
-  "ted_imported": 13,
+  "ted_through": "2026-11-28",
+  "ted_imported": 28,
   "bootstrap_since": "2026-09-01",
   "items": 131,
-  "new_items": 12,
-  "new_passend": 1,
-  "new_pruefen": 11,
-  "passend": 8,
-  "pruefen": 123,
-  "cross_source_duplicates_merged": 16,
+  "new_items": 4,
+  "new_passend": 0,
+  "new_pruefen": 4,
+  "passend": 7,
+  "pruefen": 124,
+  "cross_source_duplicates_merged": 18,
   "sources": [
     "service.bund.de",
     "öffentlichevergabe.de",
@@ -48,6 +48,33 @@
       "sha256": [
         "982b8c5d1f37911b2f9ba72186f86bf7303c6f4bccc764209c4258601e1dcc2e",
         "1ccfa9a073d508826ba401123530f580e0886b12086957b8f3432bd53d97148d"
+      ]
+    },
+    {
+      "period": "2026-11-26",
+      "source_period": "2026-11-26",
+      "notices": 1141,
+      "sha256": [
+        "7df2ffb7f43e72431744ba0641c7cd1188c390655787325f0a481f79a53a70d8",
+        "e6c3246961fb7e3e822e1db8114a49329b838f7555df0f7350f67524ef902798"
+      ]
+    },
+    {
+      "period": "2026-11-27",
+      "source_period": "2026-11-27",
+      "notices": 1102,
+      "sha256": [
+        "7e6a275efa66ffa26e91e33495636cf752f9cdfe88b8985f700c3d0f0b636b7c",
+        "7b7cbaf96963b775f195e4dec772c00d6e9b4e2a5af464945152b8585f55cccb"
+      ]
+    },
+    {
+      "period": "2026-11-28",
+      "source_period": "2026-11-28",
+      "notices": 490,
+      "sha256": [
+        "ec97866c6fa411e0a390f59619849224b876631f244c555ebf32c62532ca52ad",
+        "52c38c39f25231a11c2696572248ce930b41a2ff3febf0e5276facc9f9d6cb5d"
       ]
     }
   ],
