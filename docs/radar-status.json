@@ -1,32 +1,68 @@
 {
-  "updated_at": "2026-11-29T18:59:20.241477+01:00",
-  "updated_at_display": "29.11.2026 18:59 CET",
-  "through": "2026-11-28",
-  "ov_target_through": "2026-11-28",
-  "ov_status": "stale",
-  "ov_error": "URLError: <urlopen error [Errno 110] Connection timed out>",
+  "updated_at": "2026-11-30T07:29:00.597511+01:00",
+  "updated_at_display": "30.11.2026 07:29 CET",
+  "through": "2026-11-29",
+  "ov_target_through": "2026-11-29",
+  "ov_status": "complete",
+  "ov_error": null,
   "ted_status": "complete",
   "ted_error": null,
-  "ted_through": "2026-11-28",
+  "ted_through": "2026-11-29",
   "ted_imported": 15,
   "bootstrap_since": "2026-09-01",
-  "items": 131,
-  "new_items": 4,
-  "new_passend": 0,
-  "new_pruefen": 4,
-  "passend": 7,
-  "pruefen": 124,
+  "items": 133,
+  "new_items": 2,
+  "new_passend": 1,
+  "new_pruefen": 1,
+  "passend": 8,
+  "pruefen": 125,
   "cross_source_duplicates_merged": 18,
   "sources": [
     "service.bund.de",
     "öffentlichevergabe.de",
     "TED"
   ],
-  "imports": [],
+  "imports": [
+    {
+      "period": "2026-11-26",
+      "source_period": "2026-11-26",
+      "notices": 1141,
+      "sha256": [
+        "7df2ffb7f43e72431744ba0641c7cd1188c390655787325f0a481f79a53a70d8",
+        "e6c3246961fb7e3e822e1db8114a49329b838f7555df0f7350f67524ef902798"
+      ]
+    },
+    {
+      "period": "2026-11-27",
+      "source_period": "2026-11-27",
+      "notices": 1102,
+      "sha256": [
+        "7e6a275efa66ffa26e91e33495636cf752f9cdfe88b8985f700c3d0f0b636b7c",
+        "7b7cbaf96963b775f195e4dec772c00d6e9b4e2a5af464945152b8585f55cccb"
+      ]
+    },
+    {
+      "period": "2026-11-28",
+      "source_period": "2026-11-28",
+      "notices": 490,
+      "sha256": [
+        "ec97866c6fa411e0a390f59619849224b876631f244c555ebf32c62532ca52ad",
+        "52c38c39f25231a11c2696572248ce930b41a2ff3febf0e5276facc9f9d6cb5d"
+      ]
+    },
+    {
+      "period": "2026-11-29",
+      "source_period": "2026-11-29",
+      "notices": 477,
+      "sha256": [
+        "7fc75fa10e2698d9178a28919bc389092d6bf9a43e8424cfbd3b2c31b6bdb8b9",
+        "c2f863cadfd30f258c1722b42187632ac44f18af9822c9823bac65ab7834fc10"
+      ]
+    }
+  ],
   "limitations": [
     "Not a complete pre-September-2026 active inventory",
     "Uncertain cross-source duplicates remain separate",
-    "Not all withdrawal notices carry explicit lot outcomes",
-    "öffentlichevergabe.de import is stale; verified watermark was preserved"
+    "Not all withdrawal notices carry explicit lot outcomes"
   ]
 }
