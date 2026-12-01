@@ -1,7 +1,8 @@
 {
   "schema": 1,
-  "day": "2026-11-30",
+  "day": "2026-12-01",
   "seen_guids": [
+    "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a0f78b19f3-48ed31b5521e51b1.html",
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a1a13d184c-239cde9d5f6a243e.html",
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a1a6cc5120-7e891b8c92e4b97b.html",
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a1c4c466de-4cc3dd42b66cc65f.html",
@@ -10,6 +11,7 @@
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-dabl/2026/11/54321-Tender-1a1caa66d68-68c7f8ea698d56ca.html",
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/aumass/2026/10/AV286BEA-EU-E001.html",
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/aumass/2026/11/AV28F211.html",
+    "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/910858.html",
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/editor/Berliner-Stadtreinigungsbetriebe/2026/10/6683408.html",
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/editor/Landeshauptstadt-Hannover/2026/10/6667001.html",
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/editor/Landeshauptstadt-Hannover/2026/10/6667008.html",
@@ -28,6 +30,7 @@
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7102091.html",
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7104082.html",
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7107644.html",
+    "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7110384.html",
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/11/868b0e14-6f38-4d7b-86ad-3934ca5541ef.html",
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/11/8a165e5e-4f6b-4356-846b-e6c11e397ca1.html",
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/11/8bb7b2ab-ef85-4ffe-b1ee-834cac6130e7.html",
@@ -64,6 +67,7 @@
     "ov:1e75c950-5d24-4cb3-8241-b17f2053bf3c:LOT-0001",
     "ov:205e2a4c-cbf5-4104-aa6b-e3e471018e5e:LOT-0001",
     "ov:210d7313-d7e2-46fa-84f4-eedf6e33c4d0:LOT-0001",
+    "ov:22a17ab9-005c-4467-8353-5789c24dfcdd:LOT-0001",
     "ov:23a6dd06-ec8c-4528-b55f-89fb1e2d4f04:LOT-0001",
     "ov:23e3a1af-2e2b-4691-817f-1f80a845594d:LOT-0000",
     "ov:23fdd53f-db10-4252-be29-afef59885aad:LOT-0001",
@@ -104,6 +108,10 @@
     "ov:26071764:LOT-0000",
     "ov:26074342:LOT-0000",
     "ov:26078964:LOT-0000",
+    "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0001",
+    "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0002",
+    "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0003",
+    "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0004",
     "ov:2a3be38a-b0e0-46cd-b591-c514dcc046f7:LOT-0001",
     "ov:2a50eb37-64f6-4385-b27a-f5c2e9237613:LOT-0001",
     "ov:2f850761-a1f1-4974-9f01-9c0370b0379c:LOT-0001",
@@ -217,7 +225,13 @@
     "ov:ffee114f-ac01-46ab-9aab-30cb8f6320ba:LOT-0000"
   ],
   "new_guids": [
-    "ov:a721bf82-7c09-4544-bbfd-73bc03480760:LOT-0000",
-    "ov:ecd751de-4576-4d4c-b5f4-39e26d3144d4:LOT-0001"
+    "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a0f78b19f3-48ed31b5521e51b1.html",
+    "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/910858.html",
+    "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7110384.html",
+    "ov:22a17ab9-005c-4467-8353-5789c24dfcdd:LOT-0001",
+    "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0001",
+    "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0002",
+    "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0003",
+    "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0004"
   ]
 }
