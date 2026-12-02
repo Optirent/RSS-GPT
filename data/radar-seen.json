@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "day": "2026-12-01",
+  "day": "2026-12-02",
   "seen_guids": [
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a0f78b19f3-48ed31b5521e51b1.html",
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a1a13d184c-239cde9d5f6a243e.html",
@@ -108,6 +108,8 @@
     "ov:26071764:LOT-0000",
     "ov:26074342:LOT-0000",
     "ov:26078964:LOT-0000",
+    "ov:26097578:LOT-0000",
+    "ov:26097586:LOT-0000",
     "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0001",
     "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0002",
     "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0003",
@@ -169,6 +171,7 @@
     "ov:7a2c535c-acf4-4c63-85fa-184260b4897f:LOT-0002",
     "ov:7a39f552-515d-4a0a-8c02-fb0b579f07c8:LOT-0001",
     "ov:7ae02cdd-f8ff-4669-b4a9-639b8c69eb5c:LOT-0000",
+    "ov:7ae36f71-dbff-4262-accf-23926dafeb13:LOT-0000",
     "ov:8063b203-dd0b-4b93-9729-21437d323f59:LOT-0001",
     "ov:84fce2ca-bfda-47a4-a92d-44ec0aea50ee:LOT-0000",
     "ov:87694897-bdf7-438c-a566-ed16b2ec2432:LOT-0000",
@@ -205,6 +208,7 @@
     "ov:d3e30040-e58c-4492-8821-370c58a7cf6a:LOT-0000",
     "ov:d519e908-7fb3-47b6-ad7d-31ed63cb44e5:LOT-0000",
     "ov:d6537b6c-23ed-4508-b94e-2dc79e65ab8e:LOT-0001",
+    "ov:db5e7c90-b3ec-4379-8cd9-11fa284775e1:LOT-0001",
     "ov:dc147392-df33-43a8-b301-8cb7a57e9ddb:LOT-0001",
     "ov:dc9b6782-9331-4fd6-b5f5-235583095e6a:LOT-0001",
     "ov:e2c57071-a892-4b16-baee-cef9de039605:LOT-0000",
@@ -225,13 +229,9 @@
     "ov:ffee114f-ac01-46ab-9aab-30cb8f6320ba:LOT-0000"
   ],
   "new_guids": [
-    "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a0f78b19f3-48ed31b5521e51b1.html",
-    "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/910858.html",
-    "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7110384.html",
-    "ov:22a17ab9-005c-4467-8353-5789c24dfcdd:LOT-0001",
-    "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0001",
-    "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0002",
-    "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0003",
-    "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0004"
+    "ov:26097578:LOT-0000",
+    "ov:26097586:LOT-0000",
+    "ov:7ae36f71-dbff-4262-accf-23926dafeb13:LOT-0000",
+    "ov:db5e7c90-b3ec-4379-8cd9-11fa284775e1:LOT-0001"
   ]
 }

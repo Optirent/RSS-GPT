@@ -1,245 +1,240 @@
 {
   "schema": 1,
-  "day": "2026-12-01",
+  "day": "2026-12-02",
   "snapshot": {
-    "id": "feed:0f5a256d44cce6156dd845f0c099f07e059ca6c333830ddd09380507d3a38916",
-    "observed_at": "2026-12-01T08:28:38.990982+01:00",
-    "day": "2026-12-01",
-    "entries": 158,
+    "id": "feed:dc3ff2493c3925b83de47e6af3d5d2ad5aa8e1c1fac50e508015a2e9fd8ee992",
+    "observed_at": "2026-12-02T11:54:28.353576+01:00",
+    "day": "2026-12-02",
+    "entries": 155,
     "ov_status": "complete",
-    "through": "2026-11-30",
+    "through": "2026-12-01",
     "ted_status": "complete",
-    "ted_through": "2026-11-30",
-    "rss_entries": 131
+    "ted_through": "2026-12-01",
+    "rss_entries": 126
   },
   "daily_events": [
     {
-      "id": "47b98e90ae1e574fd0f4c331d104a53cda9241478193d9ebe000ac3cb2fc3b10",
-      "key": "ov:ecd751de-4576-4d4c-b5f4-39e26d3144d4:LOT-0001",
-      "kind": "changed",
-      "observed_at": "2026-12-01T08:28:38.990982+01:00",
-      "day": "2026-12-01",
-      "snapshot_id": "feed:0f5a256d44cce6156dd845f0c099f07e059ca6c333830ddd09380507d3a38916",
+      "id": "38d272206126ff2d540c28f8324deab28d0e71d4e6db4d9471acfc3c31054449",
+      "key": "ov:db5e7c90-b3ec-4379-8cd9-11fa284775e1:LOT-0001",
+      "kind": "correction",
+      "observed_at": "2026-12-02T11:54:28.353576+01:00",
+      "day": "2026-12-02",
+      "snapshot_id": "feed:dc3ff2493c3925b83de47e6af3d5d2ad5aa8e1c1fac50e508015a2e9fd8ee992",
       "changed_fields": [
+        "buyer",
+        "corrects",
+        "deadline",
         "description",
-        "sources"
+        "key",
+        "location",
+        "lot_id",
+        "notice_id",
+        "original_source",
+        "procedure_id",
+        "publication",
+        "rating",
+        "rss_guid",
+        "source_status",
+        "sources",
+        "status",
+        "title",
+        "version"
       ],
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
       "current_status": "in_feed",
-      "first_seen": "2026-11-30T07:29:00.597511+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "first_seen": "2026-12-02T11:54:28.353576+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
-        "key": "ov:ecd751de-4576-4d4c-b5f4-39e26d3144d4:LOT-0001",
-        "notice_id": "ecd751de-4576-4d4c-b5f4-39e26d3144d4",
+        "key": "ov:db5e7c90-b3ec-4379-8cd9-11fa284775e1:LOT-0001",
+        "notice_id": "db5e7c90-b3ec-4379-8cd9-11fa284775e1",
         "lot_id": "LOT-0001",
-        "rss_guid": "ov:ecd751de-4576-4d4c-b5f4-39e26d3144d4:LOT-0001",
-        "title": "Errichtung einer zweigeschossigen Containeranlage mit 4 Klassenräumen zur Miete",
+        "rss_guid": "ov:db5e7c90-b3ec-4379-8cd9-11fa284775e1:LOT-0001",
+        "title": "Miete einer Containeranlage",
         "rating": "Passend",
-        "buyer": "Gebäudewirtschaft Mainz - Eigenbetrieb der Landeshauptstadt Mainz",
-        "location": "55130 Mainz DEB35",
-        "procedure_id": "0927b1cd-7eb5-4225-b6e9-c8f49acb609d",
-        "deadline": "2026-12-04T10:30:00+01:00",
-        "publication": "Sun, 29 Nov 2026 08:42:04 +0000",
-        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=ecd751de-4576-4d4c-b5f4-39e26d3144d4&lotId=LOT-0001",
+        "buyer": "Gemeinde Zetel",
+        "location": "26340 Zetel DE94A",
+        "procedure_id": "b1000000-c0de-4000-a000-00d463484830",
+        "deadline": "2026-12-17T08:00:00+01:00",
+        "publication": "Tue, 01 Dec 2026 03:22:14 +0000",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=db5e7c90-b3ec-4379-8cd9-11fa284775e1&lotId=LOT-0001",
         "sources": [
-          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=ecd751de-4576-4d4c-b5f4-39e26d3144d4&lotId=LOT-0001",
-          "https://ted.europa.eu/de/notice/-/detail/830519-2026"
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=db5e7c90-b3ec-4379-8cd9-11fa284775e1&lotId=LOT-0001",
+          "https://ted.europa.eu/de/notice/-/detail/833013-2026"
         ],
         "status": "in_feed",
         "version": "01",
         "source_status": "competition",
         "corrects": [
-          "1d44d3e4-4daf-4a90-b648-8bf12e95683a"
+          "803369"
         ]
       }
     },
     {
-      "id": "f0ee358c59e48ab736dd4f3ab9df87a83b24533a1f959db70e91e0d46462c313",
-      "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/910858.html",
+      "id": "b2c77292af8c21a502cbbf5009c9e146b74918cc39fb7cc13860a32e94618de5",
+      "key": "ov:26097586:LOT-0000",
       "kind": "new",
-      "observed_at": "2026-12-01T08:28:38.990982+01:00",
-      "day": "2026-12-01",
-      "snapshot_id": "feed:0f5a256d44cce6156dd845f0c099f07e059ca6c333830ddd09380507d3a38916",
+      "observed_at": "2026-12-02T11:54:28.353576+01:00",
+      "day": "2026-12-02",
+      "snapshot_id": "feed:dc3ff2493c3925b83de47e6af3d5d2ad5aa8e1c1fac50e508015a2e9fd8ee992",
       "changed_fields": [
         "buyer",
+        "corrects",
         "deadline",
         "description",
         "key",
         "location",
+        "lot_id",
+        "notice_id",
         "original_source",
         "publication",
         "rating",
         "rss_guid",
+        "source_status",
         "sources",
         "status",
-        "title"
+        "title",
+        "version"
       ],
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
       "current_status": "in_feed",
-      "first_seen": "2026-12-01T08:28:38.990982+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "first_seen": "2026-12-02T11:54:28.353576+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
-        "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/910858.html",
-        "notice_id": null,
-        "lot_id": null,
-        "rss_guid": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/910858.html",
-        "title": "Errichtung eines modularen Sanitärkomplexes im Erholungspark Mondsee, Los 2: Modulbau mit Sekundärdach",
+        "key": "ov:26097586:LOT-0000",
+        "notice_id": "26097586",
+        "lot_id": "LOT-0000",
+        "rss_guid": "ov:26097586:LOT-0000",
+        "title": "Container Zulassung",
         "rating": "Prüfen",
-        "buyer": "Gemeinde Elsteraue",
-        "location": "06679 Zweckverband Erholungspark Mondsee, Sonnenweg 1, 06679 Hohenmölsen",
+        "buyer": "Der Kreisausschuss, Hochbau- und Liegenschaftsamt",
+        "location": "65719 Hofheim am Taunus DE7",
         "procedure_id": null,
-        "deadline": "15.12.2026 09:00",
-        "publication": "Mon, 30 Nov 2026 14:59:00 +0100",
-        "original_source": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/910858.html#track=feed-callforbids",
+        "deadline": "2026-12-15T10:00:00+01:00",
+        "publication": "Tue, 01 Dec 2026 07:00:27 +0000",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26097586&lotId=LOT-0000",
         "sources": [
-          "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/910858.html#track=feed-callforbids"
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26097586&lotId=LOT-0000"
         ],
-        "status": "in_feed"
+        "status": "in_feed",
+        "version": "1",
+        "source_status": "competition",
+        "corrects": []
       }
     },
     {
-      "id": "8549709c84658c22f9d84bdcf07839499d0a95df6426a8c5f0d11d41b4b43862",
+      "id": "ea0a546df53d8ad1a9f995e1851033fbc31e9c0eac9f0779abf2d423da0d1659",
       "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7110384.html",
-      "kind": "new",
-      "observed_at": "2026-12-01T08:28:38.990982+01:00",
-      "day": "2026-12-01",
-      "snapshot_id": "feed:0f5a256d44cce6156dd845f0c099f07e059ca6c333830ddd09380507d3a38916",
+      "kind": "changed",
+      "observed_at": "2026-12-02T11:54:28.353576+01:00",
+      "day": "2026-12-02",
+      "snapshot_id": "feed:dc3ff2493c3925b83de47e6af3d5d2ad5aa8e1c1fac50e508015a2e9fd8ee992",
       "changed_fields": [
-        "buyer",
+        "corrects",
         "deadline",
         "description",
-        "key",
         "location",
+        "lot_id",
+        "notice_id",
         "original_source",
         "publication",
-        "rating",
-        "rss_guid",
+        "source_status",
         "sources",
-        "status",
-        "title"
+        "version"
       ],
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-01T08:28:38.990982+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7110384.html",
-        "notice_id": null,
-        "lot_id": null,
+        "notice_id": "26097128",
+        "lot_id": "LOT-0000",
         "rss_guid": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7110384.html",
         "title": "Fernleitung Auer Ring 11.BA",
         "rating": "Prüfen",
         "buyer": "Zweckverband Wasserwerke Westerzgebirge",
-        "location": "08280 Aue-Bad Schlema",
+        "location": "08280 Aue-Bad Schlema DED",
         "procedure_id": null,
-        "deadline": "18.12.2026 10:00",
-        "publication": "Mon, 30 Nov 2026 12:14:06 +0100",
-        "original_source": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7110384.html#track=feed-callforbids",
+        "deadline": "2026-12-18T10:00:00+01:00",
+        "publication": "Tue, 01 Dec 2026 07:01:01 +0000",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26097128&lotId=LOT-0000",
         "sources": [
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26097128&lotId=LOT-0000",
           "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7110384.html#track=feed-callforbids"
         ],
-        "status": "in_feed"
+        "status": "in_feed",
+        "version": "1",
+        "source_status": "competition",
+        "corrects": []
       }
     },
     {
-      "id": "e453af7265f372d31c57a678e8e88e71d024cd2271f564a014fb434e01a7d50a",
-      "key": "ov:a721bf82-7c09-4544-bbfd-73bc03480760:LOT-0000",
-      "kind": "changed",
-      "observed_at": "2026-12-01T08:28:38.990982+01:00",
-      "day": "2026-12-01",
-      "snapshot_id": "feed:0f5a256d44cce6156dd845f0c099f07e059ca6c333830ddd09380507d3a38916",
+      "id": "3c1ceca49b16f476a64368c45226cf3b2ebec6ceab28ca9d0d37d1ac41a105a7",
+      "key": "ov:26097578:LOT-0000",
+      "kind": "new",
+      "observed_at": "2026-12-02T11:54:28.353576+01:00",
+      "day": "2026-12-02",
+      "snapshot_id": "feed:dc3ff2493c3925b83de47e6af3d5d2ad5aa8e1c1fac50e508015a2e9fd8ee992",
       "changed_fields": [
+        "buyer",
+        "corrects",
+        "deadline",
         "description",
-        "sources"
+        "key",
+        "location",
+        "lot_id",
+        "notice_id",
+        "original_source",
+        "publication",
+        "rating",
+        "rss_guid",
+        "source_status",
+        "sources",
+        "status",
+        "title",
+        "version"
       ],
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
       "current_status": "in_feed",
-      "first_seen": "2026-11-30T07:29:00.597511+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "first_seen": "2026-12-02T11:54:28.353576+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
-        "key": "ov:a721bf82-7c09-4544-bbfd-73bc03480760:LOT-0000",
-        "notice_id": "a721bf82-7c09-4544-bbfd-73bc03480760",
+        "key": "ov:26097578:LOT-0000",
+        "notice_id": "26097578",
         "lot_id": "LOT-0000",
-        "rss_guid": "ov:a721bf82-7c09-4544-bbfd-73bc03480760:LOT-0000",
-        "title": "Parkschule Umbau zur Grundschule 2. BA Hauptgebäude; Dachdecker- und Zimmererarbeiten",
+        "rss_guid": "ov:26097578:LOT-0000",
+        "title": "Plasmagefäß-Kabinen",
         "rating": "Prüfen",
-        "buyer": "Magistrat der Stadt Rüsselsheim am Main",
-        "location": "65428 Rüsselsheim am Main DE717",
-        "procedure_id": "2d3887b0-6390-4396-b08c-1c91a138f042",
-        "deadline": "2027-01-12T10:30:00+01:00",
-        "publication": "Sun, 29 Nov 2026 08:52:04 +0000",
-        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=a721bf82-7c09-4544-bbfd-73bc03480760&lotId=LOT-0000",
-        "sources": [
-          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=a721bf82-7c09-4544-bbfd-73bc03480760&lotId=LOT-0000",
-          "https://ted.europa.eu/de/notice/-/detail/829078-2026"
-        ],
-        "status": "in_feed",
-        "version": "01",
-        "source_status": "competition",
-        "corrects": []
-      }
-    },
-    {
-      "id": "a7dae1c68136140203ce1ccd2938e36c43796fbe011dab89edf675e083090158",
-      "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a0f78b19f3-48ed31b5521e51b1.html",
-      "kind": "new",
-      "observed_at": "2026-12-01T08:28:38.990982+01:00",
-      "day": "2026-12-01",
-      "snapshot_id": "feed:0f5a256d44cce6156dd845f0c099f07e059ca6c333830ddd09380507d3a38916",
-      "changed_fields": [
-        "buyer",
-        "deadline",
-        "description",
-        "key",
-        "location",
-        "original_source",
-        "publication",
-        "rating",
-        "rss_guid",
-        "sources",
-        "status",
-        "title"
-      ],
-      "report_required": true,
-      "reported_at": null,
-      "receipt_id": null,
-      "current_status": "in_feed",
-      "first_seen": "2026-12-01T08:28:38.990982+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
-      "after": {
-        "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a0f78b19f3-48ed31b5521e51b1.html",
-        "notice_id": null,
-        "lot_id": null,
-        "rss_guid": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a0f78b19f3-48ed31b5521e51b1.html",
-        "title": "VE 3.01 Modulbau",
-        "rating": "Prüfen",
-        "buyer": "Universitätsklinikum Schleswig-Holstein AöR",
-        "location": "Michaelisstraße",
+        "buyer": "Max-Planck-Institut für Plasmaphysik TI Greifswald",
+        "location": "17491 Greifswald DE8",
         "procedure_id": null,
-        "deadline": "15.01.2027 07:00",
-        "publication": "Mon, 30 Nov 2026 13:11:53 +0100",
-        "original_source": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a0f78b19f3-48ed31b5521e51b1.html#track=feed-callforbids",
+        "deadline": "2027-01-07T10:00:00+01:00",
+        "publication": "Tue, 01 Dec 2026 07:00:41 +0000",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26097578&lotId=LOT-0000",
         "sources": [
-          "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a0f78b19f3-48ed31b5521e51b1.html#track=feed-callforbids"
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26097578&lotId=LOT-0000"
         ],
-        "status": "in_feed"
+        "status": "in_feed",
+        "version": "1",
+        "source_status": "competition",
+        "corrects": []
       }
     },
     {
-      "id": "8e7a7d84bc9a2f7b80d0145ce24ad22ff3951741a2b146e1f515347d3d42cc22",
-      "key": "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0001",
+      "id": "05b4b7f493ab28320bdee4306759cc5affc4c2e9d11bc3fb87104f8404baecd1",
+      "key": "ov:7ae36f71-dbff-4262-accf-23926dafeb13:LOT-0000",
       "kind": "new",
-      "observed_at": "2026-12-01T08:28:38.990982+01:00",
-      "day": "2026-12-01",
-      "snapshot_id": "feed:0f5a256d44cce6156dd845f0c099f07e059ca6c333830ddd09380507d3a38916",
+      "observed_at": "2026-12-02T11:54:28.353576+01:00",
+      "day": "2026-12-02",
+      "snapshot_id": "feed:dc3ff2493c3925b83de47e6af3d5d2ad5aa8e1c1fac50e508015a2e9fd8ee992",
       "changed_fields": [
         "buyer",
         "corrects",
@@ -264,23 +259,24 @@
       "reported_at": null,
       "receipt_id": null,
       "current_status": "in_feed",
-      "first_seen": "2026-12-01T08:28:38.990982+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "first_seen": "2026-12-02T11:54:28.353576+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
-        "key": "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0001",
-        "notice_id": "2a28a849-1f8a-40cd-816a-7a6976df186e",
-        "lot_id": "LOT-0001",
-        "rss_guid": "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0001",
-        "title": "Bf. Treysa, EEA",
+        "key": "ov:7ae36f71-dbff-4262-accf-23926dafeb13:LOT-0000",
+        "notice_id": "7ae36f71-dbff-4262-accf-23926dafeb13",
+        "lot_id": "LOT-0000",
+        "rss_guid": "ov:7ae36f71-dbff-4262-accf-23926dafeb13:LOT-0000",
+        "title": "Interim 2 MRE als Miete",
         "rating": "Prüfen",
-        "buyer": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
-        "location": "35260 Stadtallendorf DE724",
-        "procedure_id": "bdf1b128-842c-4144-b361-234d2caad865",
-        "deadline": "2027-01-13T09:00:00+01:00",
-        "publication": "Mon, 30 Nov 2026 00:00:00 +0000",
-        "original_source": "https://ted.europa.eu/de/notice/-/detail/829655-2026",
+        "buyer": "Landeshauptstadt München, Baureferat",
+        "location": "80637 München DE212",
+        "procedure_id": "501ee85c-e3f2-4f90-9186-bc7b64b4312f",
+        "deadline": "2027-01-12T12:00:00+01:00",
+        "publication": "Tue, 01 Dec 2026 03:26:18 +0000",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=7ae36f71-dbff-4262-accf-23926dafeb13&lotId=LOT-0000",
         "sources": [
-          "https://ted.europa.eu/de/notice/-/detail/829655-2026"
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=7ae36f71-dbff-4262-accf-23926dafeb13&lotId=LOT-0000",
+          "https://ted.europa.eu/de/notice/-/detail/834882-2026"
         ],
         "status": "in_feed",
         "version": "01",
@@ -289,234 +285,12 @@
       }
     },
     {
-      "id": "0cd5d225ef1921bb8acd40cdb8643e7365c051fb7767e8443996681b4c8877c8",
-      "key": "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0002",
-      "kind": "new",
-      "observed_at": "2026-12-01T08:28:38.990982+01:00",
-      "day": "2026-12-01",
-      "snapshot_id": "feed:0f5a256d44cce6156dd845f0c099f07e059ca6c333830ddd09380507d3a38916",
-      "changed_fields": [
-        "buyer",
-        "corrects",
-        "deadline",
-        "description",
-        "key",
-        "location",
-        "lot_id",
-        "notice_id",
-        "original_source",
-        "procedure_id",
-        "publication",
-        "rating",
-        "rss_guid",
-        "source_status",
-        "sources",
-        "status",
-        "title",
-        "version"
-      ],
-      "report_required": true,
-      "reported_at": null,
-      "receipt_id": null,
-      "current_status": "in_feed",
-      "first_seen": "2026-12-01T08:28:38.990982+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
-      "after": {
-        "key": "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0002",
-        "notice_id": "2a28a849-1f8a-40cd-816a-7a6976df186e",
-        "lot_id": "LOT-0002",
-        "rss_guid": "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0002",
-        "title": "Bf. Neustadt, EEA inkl. OSE-Verkabelung",
-        "rating": "Prüfen",
-        "buyer": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
-        "location": "35260 Stadtallendorf DE724",
-        "procedure_id": "bdf1b128-842c-4144-b361-234d2caad865",
-        "deadline": "2027-01-13T09:00:00+01:00",
-        "publication": "Mon, 30 Nov 2026 00:00:00 +0000",
-        "original_source": "https://ted.europa.eu/de/notice/-/detail/829655-2026",
-        "sources": [
-          "https://ted.europa.eu/de/notice/-/detail/829655-2026"
-        ],
-        "status": "in_feed",
-        "version": "01",
-        "source_status": "competition",
-        "corrects": []
-      }
-    },
-    {
-      "id": "bae069b555bbc46f057a9b5c0b16c72b35b3589108a3ea2b62c0c895f5fe3009",
-      "key": "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0003",
-      "kind": "new",
-      "observed_at": "2026-12-01T08:28:38.990982+01:00",
-      "day": "2026-12-01",
-      "snapshot_id": "feed:0f5a256d44cce6156dd845f0c099f07e059ca6c333830ddd09380507d3a38916",
-      "changed_fields": [
-        "buyer",
-        "corrects",
-        "deadline",
-        "description",
-        "key",
-        "location",
-        "lot_id",
-        "notice_id",
-        "original_source",
-        "procedure_id",
-        "publication",
-        "rating",
-        "rss_guid",
-        "source_status",
-        "sources",
-        "status",
-        "title",
-        "version"
-      ],
-      "report_required": true,
-      "reported_at": null,
-      "receipt_id": null,
-      "current_status": "in_feed",
-      "first_seen": "2026-12-01T08:28:38.990982+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
-      "after": {
-        "key": "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0003",
-        "notice_id": "2a28a849-1f8a-40cd-816a-7a6976df186e",
-        "lot_id": "LOT-0003",
-        "rss_guid": "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0003",
-        "title": "Bf. Stadtallendorf, EEA inkl. OSE-Verkabelung",
-        "rating": "Prüfen",
-        "buyer": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
-        "location": "35260 Stadtallendorf DE724",
-        "procedure_id": "bdf1b128-842c-4144-b361-234d2caad865",
-        "deadline": "2027-01-13T09:00:00+01:00",
-        "publication": "Mon, 30 Nov 2026 00:00:00 +0000",
-        "original_source": "https://ted.europa.eu/de/notice/-/detail/829655-2026",
-        "sources": [
-          "https://ted.europa.eu/de/notice/-/detail/829655-2026"
-        ],
-        "status": "in_feed",
-        "version": "01",
-        "source_status": "competition",
-        "corrects": []
-      }
-    },
-    {
-      "id": "6183c64aa212bddae559f65990c1d6c63d070914392b1c04d1e371590b72fbdf",
-      "key": "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0004",
-      "kind": "new",
-      "observed_at": "2026-12-01T08:28:38.990982+01:00",
-      "day": "2026-12-01",
-      "snapshot_id": "feed:0f5a256d44cce6156dd845f0c099f07e059ca6c333830ddd09380507d3a38916",
-      "changed_fields": [
-        "buyer",
-        "corrects",
-        "deadline",
-        "description",
-        "key",
-        "location",
-        "lot_id",
-        "notice_id",
-        "original_source",
-        "procedure_id",
-        "publication",
-        "rating",
-        "rss_guid",
-        "source_status",
-        "sources",
-        "status",
-        "title",
-        "version"
-      ],
-      "report_required": true,
-      "reported_at": null,
-      "receipt_id": null,
-      "current_status": "in_feed",
-      "first_seen": "2026-12-01T08:28:38.990982+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
-      "after": {
-        "key": "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0004",
-        "notice_id": "2a28a849-1f8a-40cd-816a-7a6976df186e",
-        "lot_id": "LOT-0004",
-        "rss_guid": "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0004",
-        "title": "BÜ km 79 und HOA",
-        "rating": "Prüfen",
-        "buyer": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
-        "location": "35260 Stadtallendorf DE724",
-        "procedure_id": "bdf1b128-842c-4144-b361-234d2caad865",
-        "deadline": "2027-01-13T09:00:00+01:00",
-        "publication": "Mon, 30 Nov 2026 00:00:00 +0000",
-        "original_source": "https://ted.europa.eu/de/notice/-/detail/829655-2026",
-        "sources": [
-          "https://ted.europa.eu/de/notice/-/detail/829655-2026"
-        ],
-        "status": "in_feed",
-        "version": "01",
-        "source_status": "competition",
-        "corrects": []
-      }
-    },
-    {
-      "id": "783e51ba2bf3502d168147cefbd533694bcd98fdedb55cf274a66de80a593473",
-      "key": "ov:22a17ab9-005c-4467-8353-5789c24dfcdd:LOT-0001",
-      "kind": "correction",
-      "observed_at": "2026-12-01T08:28:38.990982+01:00",
-      "day": "2026-12-01",
-      "snapshot_id": "feed:0f5a256d44cce6156dd845f0c099f07e059ca6c333830ddd09380507d3a38916",
-      "changed_fields": [
-        "buyer",
-        "corrects",
-        "deadline",
-        "description",
-        "key",
-        "location",
-        "lot_id",
-        "notice_id",
-        "original_source",
-        "procedure_id",
-        "publication",
-        "rating",
-        "rss_guid",
-        "source_status",
-        "sources",
-        "status",
-        "title",
-        "version"
-      ],
-      "report_required": true,
-      "reported_at": null,
-      "receipt_id": null,
-      "current_status": "in_feed",
-      "first_seen": "2026-12-01T08:28:38.990982+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
-      "after": {
-        "key": "ov:22a17ab9-005c-4467-8353-5789c24dfcdd:LOT-0001",
-        "notice_id": "22a17ab9-005c-4467-8353-5789c24dfcdd",
-        "lot_id": "LOT-0001",
-        "rss_guid": "ov:22a17ab9-005c-4467-8353-5789c24dfcdd:LOT-0001",
-        "title": "Bekleidungsausgabesystem",
-        "rating": "Prüfen",
-        "buyer": "Sana Klinikum Offenbach GmbH",
-        "location": "63069 Offenbach DE713",
-        "procedure_id": "b899133b-29b0-4339-91bb-403d7f3432b8",
-        "deadline": "2027-01-22T10:00:00+01:00",
-        "publication": "Mon, 30 Nov 2026 00:00:00 +0000",
-        "original_source": "https://ted.europa.eu/de/notice/-/detail/829841-2026",
-        "sources": [
-          "https://ted.europa.eu/de/notice/-/detail/829841-2026"
-        ],
-        "status": "in_feed",
-        "version": "01",
-        "source_status": "competition",
-        "corrects": [
-          "50c2a9b0-de7f-447a-ad49-8ec6eecd452a"
-        ]
-      }
-    },
-    {
-      "id": "fa0b34ffd3b18f3b398a42327942c920eddf8e190dc2dd3f89bd1c216580ea4e",
-      "key": "ov:4c881550-4cf1-4e53-837a-c6d8f98ae1d9:LOT-0000",
+      "id": "0f78db507c857b516e107e64497e77081e525abe0728aadf4ce3d08f3e013669",
+      "key": "ov:2a3be38a-b0e0-46cd-b591-c514dcc046f7:LOT-0001",
       "kind": "changed",
-      "observed_at": "2026-12-01T08:28:38.990982+01:00",
-      "day": "2026-12-01",
-      "snapshot_id": "feed:0f5a256d44cce6156dd845f0c099f07e059ca6c333830ddd09380507d3a38916",
+      "observed_at": "2026-12-02T11:54:28.353576+01:00",
+      "day": "2026-12-02",
+      "snapshot_id": "feed:dc3ff2493c3925b83de47e6af3d5d2ad5aa8e1c1fac50e508015a2e9fd8ee992",
       "changed_fields": [
         "corrects",
         "description",
@@ -531,183 +305,87 @@
       "reported_at": null,
       "receipt_id": null,
       "current_status": "ted_only",
-      "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "first_seen": "2026-11-12T05:53:42Z",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
-        "key": "ov:4c881550-4cf1-4e53-837a-c6d8f98ae1d9:LOT-0000",
-        "notice_id": "4c881550-4cf1-4e53-837a-c6d8f98ae1d9",
-        "lot_id": "LOT-0000",
-        "rss_guid": "ov:4c881550-4cf1-4e53-837a-c6d8f98ae1d9:LOT-0000",
-        "title": "8/1590/S 9003 - RV Anmietung mobile Sanitärsysteme",
+        "key": "ov:2a3be38a-b0e0-46cd-b591-c514dcc046f7:LOT-0001",
+        "notice_id": "2a3be38a-b0e0-46cd-b591-c514dcc046f7",
+        "lot_id": "LOT-0001",
+        "rss_guid": "ov:2a3be38a-b0e0-46cd-b591-c514dcc046f7:LOT-0001",
+        "title": "Baubegleitende Planung Entsorgungslogistik Baustelleneinrichtung Containeranlage Bauaufzug",
         "rating": "Prüfen",
-        "buyer": "Bundeswehr-Dienstleistungszentrum Torgelow",
-        "location": "17358 Torgelow DE80N; 17033 Neubrandenburg DE80J; 18445 Stralsund DE80L",
-        "procedure_id": "cfeb3d74-9bce-4347-a9ea-1c51215fcad7",
-        "deadline": "2026-11-30T13:00:00+01:00",
-        "publication": "Fri, 06 Nov 2026 00:00:00 +0000",
-        "original_source": "https://ted.europa.eu/de/notice/-/detail/773689-2026",
+        "buyer": "Stadt Wilhelmshaven, FB 30 Rechtsamt, Zentrale Vergabestelle",
+        "location": "26388 Wilhelmshaven DE945",
+        "procedure_id": "6cb53a74-6e9f-416e-960f-112b30d1aa19",
+        "deadline": "2026-12-02T09:00:00+01:00",
+        "publication": "Tue, 10 Nov 2026 00:00:00 +0000",
+        "original_source": "https://ted.europa.eu/de/notice/-/detail/781559-2026",
         "sources": [
-          "https://ted.europa.eu/de/notice/-/detail/773689-2026"
+          "https://ted.europa.eu/de/notice/-/detail/781559-2026"
         ],
         "status": "ted_only",
         "version": "01",
         "source_status": "Abgelaufen",
         "corrects": [
-          "04eb6b4d-f229-4f8a-91cd-d1233e9703e3"
+          "2f850761-a1f1-4974-9f01-9c0370b0379c"
         ],
         "rss_present": false
       }
     },
     {
-      "id": "2e4d7045b6d51c6429989fb9365091223220499cff905a99c5cb09360851a4bb",
-      "key": "ov:50c2a9b0-de7f-447a-ad49-8ec6eecd452a:LOT-0001",
+      "id": "669fe0e14a047274abeb403ff7d758386afd7a2f05f46c3d1544d99395beec87",
+      "key": "ov:4d71d25d-ca70-4dec-9a6f-1bcdc69d7155:LOT-0001",
       "kind": "changed",
-      "observed_at": "2026-12-01T08:28:38.990982+01:00",
-      "day": "2026-12-01",
-      "snapshot_id": "feed:0f5a256d44cce6156dd845f0c099f07e059ca6c333830ddd09380507d3a38916",
+      "observed_at": "2026-12-02T11:54:28.353576+01:00",
+      "day": "2026-12-02",
+      "snapshot_id": "feed:dc3ff2493c3925b83de47e6af3d5d2ad5aa8e1c1fac50e508015a2e9fd8ee992",
       "changed_fields": [
-        "rss_present",
-        "source_status",
-        "status"
-      ],
-      "report_required": true,
-      "reported_at": null,
-      "receipt_id": null,
-      "current_status": "ted_only",
-      "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
-      "after": {
-        "key": "ov:50c2a9b0-de7f-447a-ad49-8ec6eecd452a:LOT-0001",
-        "notice_id": "50c2a9b0-de7f-447a-ad49-8ec6eecd452a",
-        "lot_id": "LOT-0001",
-        "rss_guid": "ov:50c2a9b0-de7f-447a-ad49-8ec6eecd452a:LOT-0001",
-        "title": "Bekleidungsausgabesystem",
-        "rating": "Prüfen",
-        "buyer": "Sana Klinikum Offenbach GmbH",
-        "location": "63069 Offenbach DE713",
-        "procedure_id": "b899133b-29b0-4339-91bb-403d7f3432b8",
-        "deadline": "2026-12-01T10:00:00+01:00",
-        "publication": "Mon, 09 Nov 2026 00:00:00 +0000",
-        "original_source": "https://ted.europa.eu/de/notice/-/detail/776385-2026",
-        "sources": [
-          "https://ted.europa.eu/de/notice/-/detail/776385-2026"
-        ],
-        "status": "ted_only",
-        "version": "01",
-        "source_status": "Ersetzt",
-        "corrects": [
-          "1c771607-654a-4faa-9b7d-1311c32e82d0"
-        ],
-        "rss_present": false
-      }
-    },
-    {
-      "id": "d3d5076651c46194a4ba1b40deb807ea2470278266284dc1ef3fae2c9937b633",
-      "key": "ov:1d44d3e4-4daf-4a90-b648-8bf12e95683a:LOT-0001",
-      "kind": "changed",
-      "observed_at": "2026-12-01T08:28:38.990982+01:00",
-      "day": "2026-12-01",
-      "snapshot_id": "feed:0f5a256d44cce6156dd845f0c099f07e059ca6c333830ddd09380507d3a38916",
-      "changed_fields": [
-        "rss_present",
-        "source_status",
-        "status"
-      ],
-      "report_required": true,
-      "reported_at": null,
-      "receipt_id": null,
-      "current_status": "ted_only",
-      "first_seen": "2026-11-23T05:58:13Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
-      "after": {
-        "key": "ov:1d44d3e4-4daf-4a90-b648-8bf12e95683a:LOT-0001",
-        "notice_id": "1d44d3e4-4daf-4a90-b648-8bf12e95683a",
-        "lot_id": "LOT-0001",
-        "rss_guid": "ov:1d44d3e4-4daf-4a90-b648-8bf12e95683a:LOT-0001",
-        "title": "Errichtung einer zweigeschossigen Containeranlage mit 4 Klassenräumen zur Miete",
-        "rating": "Passend",
-        "buyer": "Gebäudewirtschaft Mainz - Eigenbetrieb der Landeshauptstadt Mainz",
-        "location": "55130 Mainz DEB35",
-        "procedure_id": "0927b1cd-7eb5-4225-b6e9-c8f49acb609d",
-        "deadline": "2026-12-01T09:30:00+01:00",
-        "publication": "Mon, 23 Nov 2026 00:00:00 +0000",
-        "original_source": "https://ted.europa.eu/de/notice/-/detail/813124-2026",
-        "sources": [
-          "https://ted.europa.eu/de/notice/-/detail/813124-2026"
-        ],
-        "status": "ted_only",
-        "version": "01",
-        "source_status": "Ersetzt",
-        "corrects": [
-          "d6537b6c-23ed-4508-b94e-2dc79e65ab8e"
-        ],
-        "rss_present": false
-      }
-    },
-    {
-      "id": "ace1dfbc8036ac0113389b76b0cf2d2bc74c3f997018cd819ff256a68350dd8e",
-      "key": "ov:a7704a9e-70d1-4597-8d5f-f87a0d5a7c17:LOT-0001",
-      "kind": "new",
-      "observed_at": "2026-12-01T08:28:38.990982+01:00",
-      "day": "2026-12-01",
-      "snapshot_id": "feed:0f5a256d44cce6156dd845f0c099f07e059ca6c333830ddd09380507d3a38916",
-      "changed_fields": [
-        "buyer",
-        "corrects",
-        "deadline",
         "description",
-        "key",
-        "location",
-        "lot_id",
-        "notice_id",
         "original_source",
-        "procedure_id",
         "publication",
-        "rating",
-        "rss_guid",
         "rss_present",
         "source_status",
         "sources",
-        "status",
-        "title",
-        "version"
+        "status"
       ],
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
       "current_status": "ted_only",
-      "first_seen": "2026-12-01T08:28:38.990982+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "first_seen": "2026-11-26T10:59:36.123855+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
-        "key": "ov:a7704a9e-70d1-4597-8d5f-f87a0d5a7c17:LOT-0001",
-        "notice_id": "a7704a9e-70d1-4597-8d5f-f87a0d5a7c17",
+        "key": "ov:4d71d25d-ca70-4dec-9a6f-1bcdc69d7155:LOT-0001",
+        "notice_id": "4d71d25d-ca70-4dec-9a6f-1bcdc69d7155",
         "lot_id": "LOT-0001",
-        "rss_guid": "ov:a7704a9e-70d1-4597-8d5f-f87a0d5a7c17:LOT-0001",
-        "title": "Stadt Bochum: Projektsteuerungsleistungen 11. Gymnasium Bochum",
-        "rating": "Nicht passend",
-        "buyer": "Stadt Bochum",
-        "location": "Bochum DEA51",
-        "procedure_id": "f3ad81b8-bfc3-46cd-bd8a-3fe7c377c3cb",
-        "deadline": "2027-01-08T12:00:00+01:00",
-        "publication": "Mon, 30 Nov 2026 00:00:00 +0000",
-        "original_source": "https://ted.europa.eu/de/notice/-/detail/829319-2026",
+        "rss_guid": "ov:4d71d25d-ca70-4dec-9a6f-1bcdc69d7155:LOT-0001",
+        "title": "Stadt Krumbach (Schwaben) - Vermietung einer noch zu errichtenden Containeranlage inkl. Rückbau",
+        "rating": "Passend",
+        "buyer": "Stadt Krumbach (Schwaben)",
+        "location": "86381 Krumbach (Schwaben) DE278",
+        "procedure_id": "bbb7443b-690a-48e4-baaa-440574099287",
+        "deadline": "2026-12-02T08:00:00+01:00",
+        "publication": "Wed, 25 Nov 2026 00:00:00 +0000",
+        "original_source": "https://ted.europa.eu/de/notice/-/detail/819701-2026",
         "sources": [
-          "https://ted.europa.eu/de/notice/-/detail/829319-2026"
+          "https://ted.europa.eu/de/notice/-/detail/819701-2026"
         ],
         "status": "ted_only",
         "version": "01",
-        "source_status": "Aktuell",
-        "corrects": [],
+        "source_status": "Abgelaufen",
+        "corrects": [
+          "dc147392-df33-43a8-b301-8cb7a57e9ddb"
+        ],
         "rss_present": false
       }
     },
     {
-      "id": "6e96a865a214ef2b4b02061283c5ea5bf4204beee0b20d510032604a7511eb4b",
-      "key": "ov:dc9b6782-9331-4fd6-b5f5-235583095e6a:LOT-0001",
+      "id": "eb8c194d55be14676efd5ab25f4608705875b075213819a6958da96497743b29",
+      "key": "ov:2561d41f-74f2-4a6d-97f5-85887140de0c:LOT-0000",
       "kind": "left_feed",
-      "observed_at": "2026-12-01T08:28:38.990982+01:00",
-      "day": "2026-12-01",
-      "snapshot_id": "feed:0f5a256d44cce6156dd845f0c099f07e059ca6c333830ddd09380507d3a38916",
+      "observed_at": "2026-12-02T11:54:28.353576+01:00",
+      "day": "2026-12-02",
+      "snapshot_id": "feed:dc3ff2493c3925b83de47e6af3d5d2ad5aa8e1c1fac50e508015a2e9fd8ee992",
       "changed_fields": [
         "status"
       ],
@@ -716,212 +394,22 @@
       "receipt_id": null,
       "current_status": "not_in_feed",
       "first_seen": "2026-11-06T06:02:40Z",
-      "last_seen": "2026-11-30T07:29:00.597511+01:00",
+      "last_seen": "2026-12-01T08:28:38.990982+01:00",
       "after": {
-        "key": "ov:dc9b6782-9331-4fd6-b5f5-235583095e6a:LOT-0001",
-        "notice_id": "dc9b6782-9331-4fd6-b5f5-235583095e6a",
-        "lot_id": "LOT-0001",
-        "rss_guid": "ov:dc9b6782-9331-4fd6-b5f5-235583095e6a:LOT-0001",
-        "title": "Sporthalle des Wilhelm-Gymnasiums (Baustelleneinrichtung) -th",
-        "rating": "Prüfen",
-        "buyer": "Stadt Braunschweig Fachbereich Bauordnung und Zentrale Vergabestelle",
-        "location": "DE911",
-        "procedure_id": "dc9b6782-9331-4fd6-b5f5-235583095e6a",
-        "deadline": "2026-11-30T08:00:00+01:00",
-        "publication": "Fri, 30 Oct 2026 03:24:34 +0000",
-        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=dc9b6782-9331-4fd6-b5f5-235583095e6a&lotId=LOT-0001",
-        "sources": [
-          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=dc9b6782-9331-4fd6-b5f5-235583095e6a&lotId=LOT-0001"
-        ],
-        "status": "not_in_feed",
-        "version": "01",
-        "source_status": "competition",
-        "corrects": []
-      }
-    },
-    {
-      "id": "21d39d6501b409a2958a03f7da7be9b2b2880d103653c97c4204070375bfd884",
-      "key": "ov:4bd9181c-256e-4d1f-ac73-dd0bda6e1684:LOT-0001",
-      "kind": "left_feed",
-      "observed_at": "2026-12-01T08:28:38.990982+01:00",
-      "day": "2026-12-01",
-      "snapshot_id": "feed:0f5a256d44cce6156dd845f0c099f07e059ca6c333830ddd09380507d3a38916",
-      "changed_fields": [
-        "status"
-      ],
-      "report_required": false,
-      "reported_at": null,
-      "receipt_id": null,
-      "current_status": "not_in_feed",
-      "first_seen": "2026-11-06T06:02:40Z",
-      "last_seen": "2026-11-30T07:29:00.597511+01:00",
-      "after": {
-        "key": "ov:4bd9181c-256e-4d1f-ac73-dd0bda6e1684:LOT-0001",
-        "notice_id": "4bd9181c-256e-4d1f-ac73-dd0bda6e1684",
-        "lot_id": "LOT-0001",
-        "rss_guid": "ov:4bd9181c-256e-4d1f-ac73-dd0bda6e1684:LOT-0001",
-        "title": "Offenes Verfahren (EU-weit) zur Vergabe von Gebäudereinigungsleistungen (Unterhalts- und Glasreinigungsleistungen) für diverse Liegenschaften in Nordrhein-Westfalen",
-        "rating": "Prüfen",
-        "buyer": "Bundesanstalt für Immobilienaufgaben",
-        "location": "48147 Münster DEA33",
-        "procedure_id": "061a6ec6-0e13-449d-887b-cbaf757db3db",
-        "deadline": "2026-11-30T09:00:00+01:00",
-        "publication": "Wed, 28 Oct 2026 03:22:51 +0000",
-        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=4bd9181c-256e-4d1f-ac73-dd0bda6e1684&lotId=LOT-0001",
-        "sources": [
-          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=4bd9181c-256e-4d1f-ac73-dd0bda6e1684&lotId=LOT-0001"
-        ],
-        "status": "not_in_feed",
-        "version": "02",
-        "source_status": "competition",
-        "corrects": []
-      }
-    },
-    {
-      "id": "e2f1a4d37fcb64c4ab1c64f6bc47d5c63f5872e1eeab46560308e75b4c09dabc",
-      "key": "ov:4bd9181c-256e-4d1f-ac73-dd0bda6e1684:LOT-0002",
-      "kind": "left_feed",
-      "observed_at": "2026-12-01T08:28:38.990982+01:00",
-      "day": "2026-12-01",
-      "snapshot_id": "feed:0f5a256d44cce6156dd845f0c099f07e059ca6c333830ddd09380507d3a38916",
-      "changed_fields": [
-        "status"
-      ],
-      "report_required": false,
-      "reported_at": null,
-      "receipt_id": null,
-      "current_status": "not_in_feed",
-      "first_seen": "2026-11-06T06:02:40Z",
-      "last_seen": "2026-11-30T07:29:00.597511+01:00",
-      "after": {
-        "key": "ov:4bd9181c-256e-4d1f-ac73-dd0bda6e1684:LOT-0002",
-        "notice_id": "4bd9181c-256e-4d1f-ac73-dd0bda6e1684",
-        "lot_id": "LOT-0002",
-        "rss_guid": "ov:4bd9181c-256e-4d1f-ac73-dd0bda6e1684:LOT-0002",
-        "title": "Offenes Verfahren (EU-weit) zur Vergabe von Gebäudereinigungsleistungen (Unterhalts- und Glasreinigungsleistungen) für diverse Liegenschaften in Nordrhein-Westfalen",
-        "rating": "Prüfen",
-        "buyer": "Bundesanstalt für Immobilienaufgaben",
-        "location": "48143 Münster DEA33",
-        "procedure_id": "061a6ec6-0e13-449d-887b-cbaf757db3db",
-        "deadline": "2026-11-30T09:00:00+01:00",
-        "publication": "Wed, 28 Oct 2026 03:22:51 +0000",
-        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=4bd9181c-256e-4d1f-ac73-dd0bda6e1684&lotId=LOT-0002",
-        "sources": [
-          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=4bd9181c-256e-4d1f-ac73-dd0bda6e1684&lotId=LOT-0002"
-        ],
-        "status": "not_in_feed",
-        "version": "02",
-        "source_status": "competition",
-        "corrects": []
-      }
-    },
-    {
-      "id": "cf4df3308c9ad91a5abef3af31e0ad59509348f2a090308c1de198403f13736f",
-      "key": "ov:4bd9181c-256e-4d1f-ac73-dd0bda6e1684:LOT-0003",
-      "kind": "left_feed",
-      "observed_at": "2026-12-01T08:28:38.990982+01:00",
-      "day": "2026-12-01",
-      "snapshot_id": "feed:0f5a256d44cce6156dd845f0c099f07e059ca6c333830ddd09380507d3a38916",
-      "changed_fields": [
-        "status"
-      ],
-      "report_required": false,
-      "reported_at": null,
-      "receipt_id": null,
-      "current_status": "not_in_feed",
-      "first_seen": "2026-11-06T06:02:40Z",
-      "last_seen": "2026-11-30T07:29:00.597511+01:00",
-      "after": {
-        "key": "ov:4bd9181c-256e-4d1f-ac73-dd0bda6e1684:LOT-0003",
-        "notice_id": "4bd9181c-256e-4d1f-ac73-dd0bda6e1684",
-        "lot_id": "LOT-0003",
-        "rss_guid": "ov:4bd9181c-256e-4d1f-ac73-dd0bda6e1684:LOT-0003",
-        "title": "Offenes Verfahren (EU-weit) zur Vergabe von Gebäudereinigungsleistungen (Unterhalts- und Glasreinigungsleistungen) für diverse Liegenschaften in Nordrhein-Westfalen",
-        "rating": "Prüfen",
-        "buyer": "Bundesanstalt für Immobilienaufgaben",
-        "location": "48155 Münster DEA33; 48155 Münster DEA33",
-        "procedure_id": "061a6ec6-0e13-449d-887b-cbaf757db3db",
-        "deadline": "2026-11-30T09:00:00+01:00",
-        "publication": "Wed, 28 Oct 2026 03:22:51 +0000",
-        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=4bd9181c-256e-4d1f-ac73-dd0bda6e1684&lotId=LOT-0003",
-        "sources": [
-          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=4bd9181c-256e-4d1f-ac73-dd0bda6e1684&lotId=LOT-0003"
-        ],
-        "status": "not_in_feed",
-        "version": "02",
-        "source_status": "competition",
-        "corrects": []
-      }
-    },
-    {
-      "id": "079fa9a0644cd32328e77abcdafe29eef6fdc042ae2fa4eb01e4e3e1e4f2528a",
-      "key": "ov:4bd9181c-256e-4d1f-ac73-dd0bda6e1684:LOT-0004",
-      "kind": "left_feed",
-      "observed_at": "2026-12-01T08:28:38.990982+01:00",
-      "day": "2026-12-01",
-      "snapshot_id": "feed:0f5a256d44cce6156dd845f0c099f07e059ca6c333830ddd09380507d3a38916",
-      "changed_fields": [
-        "status"
-      ],
-      "report_required": false,
-      "reported_at": null,
-      "receipt_id": null,
-      "current_status": "not_in_feed",
-      "first_seen": "2026-11-06T06:02:40Z",
-      "last_seen": "2026-11-30T07:29:00.597511+01:00",
-      "after": {
-        "key": "ov:4bd9181c-256e-4d1f-ac73-dd0bda6e1684:LOT-0004",
-        "notice_id": "4bd9181c-256e-4d1f-ac73-dd0bda6e1684",
-        "lot_id": "LOT-0004",
-        "rss_guid": "ov:4bd9181c-256e-4d1f-ac73-dd0bda6e1684:LOT-0004",
-        "title": "Offenes Verfahren (EU-weit) zur Vergabe von Gebäudereinigungsleistungen (Unterhalts- und Glasreinigungsleistungen) für diverse Liegenschaften in Nordrhein-Westfalen",
-        "rating": "Prüfen",
-        "buyer": "Bundesanstalt für Immobilienaufgaben",
-        "location": "48147 Münster DEA33; 48155 Münster DEA33; 48143 Münster DEA33",
-        "procedure_id": "061a6ec6-0e13-449d-887b-cbaf757db3db",
-        "deadline": "2026-11-30T09:00:00+01:00",
-        "publication": "Wed, 28 Oct 2026 03:22:51 +0000",
-        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=4bd9181c-256e-4d1f-ac73-dd0bda6e1684&lotId=LOT-0004",
-        "sources": [
-          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=4bd9181c-256e-4d1f-ac73-dd0bda6e1684&lotId=LOT-0004"
-        ],
-        "status": "not_in_feed",
-        "version": "02",
-        "source_status": "competition",
-        "corrects": []
-      }
-    },
-    {
-      "id": "199e9b0a95301bb575e0887ee64ddee89177b6797b620ba3f68a0cec11f08cca",
-      "key": "ov:d3e30040-e58c-4492-8821-370c58a7cf6a:LOT-0000",
-      "kind": "left_feed",
-      "observed_at": "2026-12-01T08:28:38.990982+01:00",
-      "day": "2026-12-01",
-      "snapshot_id": "feed:0f5a256d44cce6156dd845f0c099f07e059ca6c333830ddd09380507d3a38916",
-      "changed_fields": [
-        "status"
-      ],
-      "report_required": false,
-      "reported_at": null,
-      "receipt_id": null,
-      "current_status": "not_in_feed",
-      "first_seen": "2026-11-06T06:02:40Z",
-      "last_seen": "2026-11-30T07:29:00.597511+01:00",
-      "after": {
-        "key": "ov:d3e30040-e58c-4492-8821-370c58a7cf6a:LOT-0000",
-        "notice_id": "d3e30040-e58c-4492-8821-370c58a7cf6a",
+        "key": "ov:2561d41f-74f2-4a6d-97f5-85887140de0c:LOT-0000",
+        "notice_id": "2561d41f-74f2-4a6d-97f5-85887140de0c",
         "lot_id": "LOT-0000",
-        "rss_guid": "ov:d3e30040-e58c-4492-8821-370c58a7cf6a:LOT-0000",
-        "title": "GU Innengewerke",
+        "rss_guid": "ov:2561d41f-74f2-4a6d-97f5-85887140de0c:LOT-0000",
+        "title": "Heinrich-Seliger-Schule, Gestaltung der Außenanlage_Planungsleistungen",
         "rating": "Prüfen",
-        "buyer": "GESOBAU AG",
-        "location": "13086 Berlin DE300",
-        "procedure_id": "bd6ac81a-c1d2-4abb-8789-31f962ebdc84",
-        "deadline": "2026-11-30T11:00:00+01:00",
-        "publication": "Mon, 12 Oct 2026 00:00:00 +0200",
-        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=d3e30040-e58c-4492-8821-370c58a7cf6a&lotId=LOT-0000",
+        "buyer": "Stadt Frankfurt am Main, Grünflächenamt",
+        "location": "60320 Frankfurt am Main DE712",
+        "procedure_id": "29208275-91bc-4f37-a3e3-2665bb0de620",
+        "deadline": "2026-12-01T12:00:00+01:00",
+        "publication": "Tue, 27 Oct 2026 03:10:13 +0000",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=2561d41f-74f2-4a6d-97f5-85887140de0c&lotId=LOT-0000",
         "sources": [
-          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=d3e30040-e58c-4492-8821-370c58a7cf6a&lotId=LOT-0000"
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=2561d41f-74f2-4a6d-97f5-85887140de0c&lotId=LOT-0000"
         ],
         "status": "not_in_feed",
         "version": "01",
@@ -930,12 +418,12 @@
       }
     },
     {
-      "id": "55e077210fbbcf5f735baa6ccf1d7bec779c2d092c1e82e8ed55ced46a824d94",
-      "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/aumass/2026/11/AV28F211.html",
+      "id": "2b992ccc408f87778ef35e136c923391459371d6d7c23247dd0fec9f3187bb23",
+      "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7092890.html",
       "kind": "left_feed",
-      "observed_at": "2026-12-01T08:28:38.990982+01:00",
-      "day": "2026-12-01",
-      "snapshot_id": "feed:0f5a256d44cce6156dd845f0c099f07e059ca6c333830ddd09380507d3a38916",
+      "observed_at": "2026-12-02T11:54:28.353576+01:00",
+      "day": "2026-12-02",
+      "snapshot_id": "feed:dc3ff2493c3925b83de47e6af3d5d2ad5aa8e1c1fac50e508015a2e9fd8ee992",
       "changed_fields": [
         "status"
       ],
@@ -943,25 +431,219 @@
       "reported_at": null,
       "receipt_id": null,
       "current_status": "not_in_feed",
-      "first_seen": "2026-11-06T06:02:40Z",
-      "last_seen": "2026-11-30T07:29:00.597511+01:00",
+      "first_seen": "2026-11-12T05:53:42Z",
+      "last_seen": "2026-12-01T08:28:38.990982+01:00",
       "after": {
-        "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/aumass/2026/11/AV28F211.html",
+        "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7092890.html",
+        "notice_id": "26028330",
+        "lot_id": "LOT-0000",
+        "rss_guid": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7092890.html",
+        "title": "Los 3 - Baumeisterarbeiten - Sanierung Kritzinger Villa",
+        "rating": "Prüfen",
+        "buyer": "Verbandsgemeinde Droyßiger-Zeitzer Forst",
+        "location": "06722 Droyßig DEE",
+        "procedure_id": null,
+        "deadline": "2026-12-01T09:00:00+01:00",
+        "publication": "Thu, 12 Nov 2026 07:01:13 +0000",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26028330&lotId=LOT-0000",
+        "sources": [
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26028330&lotId=LOT-0000",
+          "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7092890.html#track=feed-callforbids"
+        ],
+        "status": "not_in_feed",
+        "version": "1",
+        "source_status": "competition",
+        "corrects": []
+      }
+    },
+    {
+      "id": "71e590045304af37f36c37a87a3998a3d9570879244291cc728b05a28312198c",
+      "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7094091.html",
+      "kind": "left_feed",
+      "observed_at": "2026-12-02T11:54:28.353576+01:00",
+      "day": "2026-12-02",
+      "snapshot_id": "feed:dc3ff2493c3925b83de47e6af3d5d2ad5aa8e1c1fac50e508015a2e9fd8ee992",
+      "changed_fields": [
+        "status"
+      ],
+      "report_required": false,
+      "reported_at": null,
+      "receipt_id": null,
+      "current_status": "not_in_feed",
+      "first_seen": "2026-11-12T05:53:42Z",
+      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "after": {
+        "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7094091.html",
+        "notice_id": "26028210",
+        "lot_id": "LOT-0000",
+        "rss_guid": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7094091.html",
+        "title": "Neubau Rettungswache Zittau - Los 54 Baustelleneinrichtung Büro- und Sanitärcontainer",
+        "rating": "Prüfen",
+        "buyer": "Landratsamt Görlitz",
+        "location": "02763 Zittau DED",
+        "procedure_id": null,
+        "deadline": "2026-12-01T10:30:00+01:00",
+        "publication": "Thu, 12 Nov 2026 07:00:41 +0000",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26028210&lotId=LOT-0000",
+        "sources": [
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26028210&lotId=LOT-0000",
+          "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7094091.html#track=feed-callforbids"
+        ],
+        "status": "not_in_feed",
+        "version": "1",
+        "source_status": "competition",
+        "corrects": []
+      }
+    },
+    {
+      "id": "6bc222acdaa8a99cc788ebd078b2366f916ace9f25df604ab33a304170a2865d",
+      "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport/2026/11/E69947548.html",
+      "kind": "left_feed",
+      "observed_at": "2026-12-02T11:54:28.353576+01:00",
+      "day": "2026-12-02",
+      "snapshot_id": "feed:dc3ff2493c3925b83de47e6af3d5d2ad5aa8e1c1fac50e508015a2e9fd8ee992",
+      "changed_fields": [
+        "status"
+      ],
+      "report_required": false,
+      "reported_at": null,
+      "receipt_id": null,
+      "current_status": "not_in_feed",
+      "first_seen": "2026-11-13T05:52:44Z",
+      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "after": {
+        "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport/2026/11/E69947548.html",
         "notice_id": null,
         "lot_id": null,
-        "rss_guid": "https://www.service.bund.de/IMPORTE/Ausschreibungen/aumass/2026/11/AV28F211.html",
-        "title": "Kläranlage Stadt Parsberg - Erneuerung BHKW und Heizung; Gewerk: BHKW-Container",
+        "rss_guid": "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport/2026/11/E69947548.html",
+        "title": "Errichtung Container für die Grundschule, Schulstraße 16, 56379 Singhofen",
         "rating": "Prüfen",
-        "buyer": "Stadt Parsberg",
-        "location": "92331 Parsberg",
+        "buyer": "Verbandsgemeindeverwaltung Bad Ems - Nassau",
+        "location": "56179 Singhofen",
         "procedure_id": null,
-        "deadline": "30.11.2026 11:00",
-        "publication": "Tue, 03 Nov 2026 10:02:34 +0100",
-        "original_source": "https://www.service.bund.de/IMPORTE/Ausschreibungen/aumass/2026/11/AV28F211.html#track=feed-callforbids",
+        "deadline": "01.12.2026 11:00",
+        "publication": "Fri, 13 Nov 2026 00:00:00 +0100",
+        "original_source": "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport/2026/11/E69947548.html#track=feed-callforbids",
         "sources": [
-          "https://www.service.bund.de/IMPORTE/Ausschreibungen/aumass/2026/11/AV28F211.html#track=feed-callforbids"
+          "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport/2026/11/E69947548.html#track=feed-callforbids"
         ],
         "status": "not_in_feed"
+      }
+    },
+    {
+      "id": "5b0d55cd7d200ff115e496fb743520109cccccb71716088b15345c921933df3a",
+      "key": "ov:26032164:LOT-0000",
+      "kind": "left_feed",
+      "observed_at": "2026-12-02T11:54:28.353576+01:00",
+      "day": "2026-12-02",
+      "snapshot_id": "feed:dc3ff2493c3925b83de47e6af3d5d2ad5aa8e1c1fac50e508015a2e9fd8ee992",
+      "changed_fields": [
+        "status"
+      ],
+      "report_required": false,
+      "reported_at": null,
+      "receipt_id": null,
+      "current_status": "not_in_feed",
+      "first_seen": "2026-11-13T05:52:44Z",
+      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "after": {
+        "key": "ov:26032164:LOT-0000",
+        "notice_id": "26032164",
+        "lot_id": "LOT-0000",
+        "rss_guid": "ov:26032164:LOT-0000",
+        "title": "Öffentliche Zweiraum-WC Anlage Aalter Allee",
+        "rating": "Prüfen",
+        "buyer": "Stadt Rotenburg (Wümme)",
+        "location": "27356 Rotenburg (Wümme) DE9",
+        "procedure_id": null,
+        "deadline": "2026-12-02T10:00:00+01:00",
+        "publication": "Thu, 26 Nov 2026 07:00:53 +0000",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26032164&lotId=LOT-0000",
+        "sources": [
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26032164&lotId=LOT-0000"
+        ],
+        "status": "not_in_feed",
+        "version": "2",
+        "source_status": "competition",
+        "corrects": [
+          "1"
+        ]
+      }
+    },
+    {
+      "id": "712eb5005428bf29f1aa9b75bdfa32c86fd0f12a19c7c013930cf9cd1658bdd3",
+      "key": "ov:26033594:LOT-0000",
+      "kind": "left_feed",
+      "observed_at": "2026-12-02T11:54:28.353576+01:00",
+      "day": "2026-12-02",
+      "snapshot_id": "feed:dc3ff2493c3925b83de47e6af3d5d2ad5aa8e1c1fac50e508015a2e9fd8ee992",
+      "changed_fields": [
+        "status"
+      ],
+      "report_required": false,
+      "reported_at": null,
+      "receipt_id": null,
+      "current_status": "not_in_feed",
+      "first_seen": "2026-11-14T05:43:32Z",
+      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "after": {
+        "key": "ov:26033594:LOT-0000",
+        "notice_id": "26033594",
+        "lot_id": "LOT-0000",
+        "rss_guid": "ov:26033594:LOT-0000",
+        "title": "Errichtung Container für die Grundschule, Schulstraße 16, 56379 Singhofen",
+        "rating": "Passend",
+        "buyer": "Verbandsgemeindeverwaltung Bad Ems - Nassau",
+        "location": "56130 Bad Ems DEB",
+        "procedure_id": null,
+        "deadline": "2026-12-01T11:00:00+01:00",
+        "publication": "Fri, 13 Nov 2026 07:00:07 +0000",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26033594&lotId=LOT-0000",
+        "sources": [
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26033594&lotId=LOT-0000"
+        ],
+        "status": "not_in_feed",
+        "version": "1",
+        "source_status": "competition",
+        "corrects": []
+      }
+    },
+    {
+      "id": "9d3e2084ab661d4d06ab6cb823ce4f3230bf56ced226416e23bf98f3446c3fb0",
+      "key": "ov:26036716:LOT-0000",
+      "kind": "left_feed",
+      "observed_at": "2026-12-02T11:54:28.353576+01:00",
+      "day": "2026-12-02",
+      "snapshot_id": "feed:dc3ff2493c3925b83de47e6af3d5d2ad5aa8e1c1fac50e508015a2e9fd8ee992",
+      "changed_fields": [
+        "status"
+      ],
+      "report_required": false,
+      "reported_at": null,
+      "receipt_id": null,
+      "current_status": "not_in_feed",
+      "first_seen": "2026-11-14T05:43:32Z",
+      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "after": {
+        "key": "ov:26036716:LOT-0000",
+        "notice_id": "26036716",
+        "lot_id": "LOT-0000",
+        "rss_guid": "ov:26036716:LOT-0000",
+        "title": "Errichtung Container für die Grundschule, Schulstraße 16, 56379 Singhofen",
+        "rating": "Passend",
+        "buyer": "Verbandsgemeindeverwaltung Bad Ems - Nassau",
+        "location": "56179 Singhofen DEB",
+        "procedure_id": null,
+        "deadline": "2026-12-01T11:00:00+01:00",
+        "publication": "Fri, 13 Nov 2026 07:00:21 +0000",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26036716&lotId=LOT-0000",
+        "sources": [
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26036716&lotId=LOT-0000"
+        ],
+        "status": "not_in_feed",
+        "version": "1",
+        "source_status": "competition",
+        "corrects": []
       }
     }
   ],
@@ -1090,7 +772,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0010",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -1145,7 +827,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0011",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -1200,7 +882,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0001",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -1255,7 +937,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0002",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -1310,7 +992,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0003",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -1365,7 +1047,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0004",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -1420,7 +1102,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0006",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -1475,7 +1157,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0007",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -1530,7 +1212,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0008",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -1585,7 +1267,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0009",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -1640,7 +1322,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0005",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -1695,7 +1377,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:fd4d6423-1432-4812-a5a2-ee6765985bb0:LOT-0001",
         "notice_id": "fd4d6423-1432-4812-a5a2-ee6765985bb0",
@@ -1748,7 +1430,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:26013372:LOT-0000",
         "notice_id": "26013372",
@@ -1803,7 +1485,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:7ae02cdd-f8ff-4669-b4a9-639b8c69eb5c:LOT-0000",
         "notice_id": "7ae02cdd-f8ff-4669-b4a9-639b8c69eb5c",
@@ -2010,7 +1692,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:481a4aa8-b6fe-4eb8-b648-5b1e780f9556:LOT-0001",
         "notice_id": "481a4aa8-b6fe-4eb8-b648-5b1e780f9556",
@@ -2065,7 +1747,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:481a4aa8-b6fe-4eb8-b648-5b1e780f9556:LOT-0002",
         "notice_id": "481a4aa8-b6fe-4eb8-b648-5b1e780f9556",
@@ -2119,7 +1801,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:26017050:LOT-0000",
         "notice_id": "26017050",
@@ -2174,7 +1856,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:9bd6ffe6-eacb-4d87-ab3d-5fb6804f0213:LOT-0001",
         "notice_id": "9bd6ffe6-eacb-4d87-ab3d-5fb6804f0213",
@@ -2229,7 +1911,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:9b16d008-a5dc-4cdc-b727-6cabf6c07ba1:LOT-0000",
         "notice_id": "9b16d008-a5dc-4cdc-b727-6cabf6c07ba1",
@@ -2284,7 +1966,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:1017f361-b6da-49e1-a9df-780cd8414f1d:LOT-0001",
         "notice_id": "1017f361-b6da-49e1-a9df-780cd8414f1d",
@@ -2340,7 +2022,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:aa6aff4e-3bd2-4e1c-9627-86d79fe8962c:LOT-0001",
         "notice_id": "aa6aff4e-3bd2-4e1c-9627-86d79fe8962c",
@@ -2579,7 +2261,7 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
-      "current_status": "in_feed",
+      "current_status": "not_in_feed",
       "first_seen": "2026-11-12T05:53:42Z",
       "last_seen": "2026-12-01T08:28:38.990982+01:00",
       "after": {
@@ -2625,7 +2307,7 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
-      "current_status": "in_feed",
+      "current_status": "not_in_feed",
       "first_seen": "2026-11-12T05:53:42Z",
       "last_seen": "2026-12-01T08:28:38.990982+01:00",
       "after": {
@@ -2677,9 +2359,9 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
-      "current_status": "in_feed",
+      "current_status": "ted_only",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:2a3be38a-b0e0-46cd-b591-c514dcc046f7:LOT-0001",
         "notice_id": "2a3be38a-b0e0-46cd-b591-c514dcc046f7",
@@ -2717,7 +2399,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-06T06:02:40Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport/2026/11/E11231312.html",
         "notice_id": null,
@@ -2763,7 +2445,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/hessen/2026/11/002078006610.html",
         "notice_id": null,
@@ -2815,7 +2497,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:6b200190-4f60-4ee9-9b25-c408a011c8db:LOT-0001",
         "notice_id": "6b200190-4f60-4ee9-9b25-c408a011c8db",
@@ -2870,7 +2552,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:534f7359-95c7-48b2-9564-4f1dc6287ec5:LOT-0000",
         "notice_id": "534f7359-95c7-48b2-9564-4f1dc6287ec5",
@@ -2919,7 +2601,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7092486.html",
         "notice_id": null,
@@ -2971,7 +2653,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:953626b2-0fd5-40ab-8ddd-3d636fbf5a1b:LOT-0001",
         "notice_id": "953626b2-0fd5-40ab-8ddd-3d636fbf5a1b",
@@ -3026,7 +2708,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:c494ac0a-d13e-471d-8ed2-89b7cd0bdd70:LOT-0000",
         "notice_id": "c494ac0a-d13e-471d-8ed2-89b7cd0bdd70",
@@ -3081,7 +2763,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:0702e57e-931f-43b0-88e2-b54f687fafb0:LOT-0001",
         "notice_id": "0702e57e-931f-43b0-88e2-b54f687fafb0",
@@ -3279,7 +2961,7 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
-      "current_status": "in_feed",
+      "current_status": "not_in_feed",
       "first_seen": "2026-11-12T05:53:42Z",
       "last_seen": "2026-12-01T08:28:38.990982+01:00",
       "after": {
@@ -3328,7 +3010,7 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
-      "current_status": "in_feed",
+      "current_status": "not_in_feed",
       "first_seen": "2026-11-12T05:53:42Z",
       "last_seen": "2026-12-01T08:28:38.990982+01:00",
       "after": {
@@ -3378,7 +3060,7 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
-      "current_status": "in_feed",
+      "current_status": "not_in_feed",
       "first_seen": "2026-11-13T05:52:44Z",
       "last_seen": "2026-12-01T08:28:38.990982+01:00",
       "after": {
@@ -3432,7 +3114,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-13T05:52:44Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:9fe424eb-8e43-47be-848a-016f66fe56cb:LOT-0001",
         "notice_id": "9fe424eb-8e43-47be-848a-016f66fe56cb",
@@ -3487,7 +3169,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-13T05:52:44Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:1aa87c32-db32-440b-bc68-14cc6b649ae4:LOT-0001",
         "notice_id": "1aa87c32-db32-440b-bc68-14cc6b649ae4",
@@ -3542,7 +3224,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-13T05:52:44Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:4e29d2fe-a184-4617-a80c-61183d3d17ef:LOT-0000",
         "notice_id": "4e29d2fe-a184-4617-a80c-61183d3d17ef",
@@ -3598,7 +3280,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-13T05:52:44Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:5b64032f-0802-4c68-9d85-995276cbd586:LOT-0000",
         "notice_id": "5b64032f-0802-4c68-9d85-995276cbd586",
@@ -3653,7 +3335,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-14T05:43:32Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:9cdcc3f1-e1cd-4571-b4f3-9d02e1155cbc:LOT-0000",
         "notice_id": "9cdcc3f1-e1cd-4571-b4f3-9d02e1155cbc",
@@ -3707,7 +3389,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-14T05:43:32Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:26037174:LOT-0000",
         "notice_id": "26037174",
@@ -3756,7 +3438,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-14T05:43:32Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/11/a939ed7c-6a26-49f4-af7d-4553b4587f51.html",
         "notice_id": null,
@@ -3808,7 +3490,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-14T05:43:32Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:cb514dd9-bf6b-44f7-ae2e-4e1bf6e7eb85:LOT-0001",
         "notice_id": "cb514dd9-bf6b-44f7-ae2e-4e1bf6e7eb85",
@@ -3863,7 +3545,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-14T05:43:32Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:66c91d10-2a39-4f68-b2c5-4bd1e999dd43:LOT-0000",
         "notice_id": "66c91d10-2a39-4f68-b2c5-4bd1e999dd43",
@@ -3911,7 +3593,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-14T05:43:32Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/11/a939ed7c-6a26-49f4-af7d-4553b4587f51.html",
         "notice_id": "26041880",
@@ -3967,7 +3649,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-15T05:45:49Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:7a39f552-515d-4a0a-8c02-fb0b579f07c8:LOT-0001",
         "notice_id": "7a39f552-515d-4a0a-8c02-fb0b579f07c8",
@@ -4022,7 +3704,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-16T06:00:57Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:658b245b-31eb-4e65-877a-14dffc2dad0c:LOT-0000",
         "notice_id": "658b245b-31eb-4e65-877a-14dffc2dad0c",
@@ -4077,7 +3759,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-16T06:00:57Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:7a2c535c-acf4-4c63-85fa-184260b4897f:LOT-0002",
         "notice_id": "7a2c535c-acf4-4c63-85fa-184260b4897f",
@@ -4131,7 +3813,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-17T05:54:50Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:26043018:LOT-0000",
         "notice_id": "26043018",
@@ -4240,7 +3922,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-18T05:56:31Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:26044154:LOT-0000",
         "notice_id": "26044154",
@@ -4289,7 +3971,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-18T05:56:31Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7097819.html",
         "notice_id": null,
@@ -4341,7 +4023,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-18T05:56:31Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:af21dfb5-6ac7-496c-a1f6-541851313e5a:LOT-0000",
         "notice_id": "af21dfb5-6ac7-496c-a1f6-541851313e5a",
@@ -4396,7 +4078,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-18T05:56:31Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:e409aa08-c4b6-48a8-9f84-bee8445acdb7:LOT-0001",
         "notice_id": "e409aa08-c4b6-48a8-9f84-bee8445acdb7",
@@ -4445,7 +4127,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-19T05:55:36Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7099192.html",
         "notice_id": null,
@@ -4490,7 +4172,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-18T05:56:31Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7097819.html",
         "notice_id": "26047894",
@@ -4546,7 +4228,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-19T05:55:36Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:84fce2ca-bfda-47a4-a92d-44ec0aea50ee:LOT-0000",
         "notice_id": "84fce2ca-bfda-47a4-a92d-44ec0aea50ee",
@@ -4601,7 +4283,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-19T05:55:36Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:6b74f560-b67f-44e7-9317-699a4b1c06de:LOT-0001",
         "notice_id": "6b74f560-b67f-44e7-9317-699a4b1c06de",
@@ -4656,7 +4338,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-19T05:55:36Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:17db92d7-1507-498d-8f9f-30537617f33b:LOT-0000",
         "notice_id": "17db92d7-1507-498d-8f9f-30537617f33b",
@@ -4711,7 +4393,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-19T05:55:36Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:cd73016f-857a-4d9f-bfb3-ab7ff7ca56d2:LOT-0001",
         "notice_id": "cd73016f-857a-4d9f-bfb3-ab7ff7ca56d2",
@@ -4760,7 +4442,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-20T05:56:27Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7099112.html",
         "notice_id": null,
@@ -4805,7 +4487,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-19T05:55:36Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7099192.html",
         "notice_id": "26059346",
@@ -4861,7 +4543,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-20T05:56:27Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:205e2a4c-cbf5-4104-aa6b-e3e471018e5e:LOT-0001",
         "notice_id": "205e2a4c-cbf5-4104-aa6b-e3e471018e5e",
@@ -4916,7 +4598,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-20T05:56:27Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:8b9e4109-00bc-462f-8d37-f5b8e745e3b7:LOT-0001",
         "notice_id": "8b9e4109-00bc-462f-8d37-f5b8e745e3b7",
@@ -4971,7 +4653,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-20T05:56:27Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:f17b09ad-b024-4b0a-a68c-0aa71cb17441:LOT-0001",
         "notice_id": "f17b09ad-b024-4b0a-a68c-0aa71cb17441",
@@ -5026,7 +4708,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-20T05:56:27Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:3e78c319-55be-4152-8388-bc844ff04470:LOT-0001",
         "notice_id": "3e78c319-55be-4152-8388-bc844ff04470",
@@ -5120,7 +4802,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-20T05:56:27Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7099112.html",
         "notice_id": "26063210",
@@ -5176,7 +4858,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-21T05:50:05Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:a199666c-bc31-4331-9380-56932af42463:LOT-0001",
         "notice_id": "a199666c-bc31-4331-9380-56932af42463",
@@ -5231,7 +4913,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-21T05:50:05Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:0a86ad30-bbda-4492-9441-b1ccb350a874:LOT-0000",
         "notice_id": "0a86ad30-bbda-4492-9441-b1ccb350a874",
@@ -5280,7 +4962,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-21T05:50:05Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7102091.html",
         "notice_id": null,
@@ -5316,7 +4998,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-06T06:02:40Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-bb/2026/11/262806.html",
         "notice_id": null,
@@ -5362,7 +5044,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-21T05:50:05Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/11/bfabadb1-b2d4-4668-a2cc-321f284ebc78.html",
         "notice_id": null,
@@ -5408,7 +5090,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-21T05:50:05Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/11/8bb7b2ab-ef85-4ffe-b1ee-834cac6130e7.html",
         "notice_id": null,
@@ -5459,7 +5141,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-22T05:51:39Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:26071764:LOT-0000",
         "notice_id": "26071764",
@@ -5507,7 +5189,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-21T05:50:05Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7102091.html",
         "notice_id": "26068678",
@@ -5556,7 +5238,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-21T05:50:05Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/11/bfabadb1-b2d4-4668-a2cc-321f284ebc78.html",
         "notice_id": "26072136",
@@ -5605,7 +5287,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-21T05:50:05Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/11/8bb7b2ab-ef85-4ffe-b1ee-834cac6130e7.html",
         "notice_id": "26072140",
@@ -5654,7 +5336,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-24T05:55:09Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7104082.html",
         "notice_id": "26073898",
@@ -5693,7 +5375,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-23T05:58:13Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:1d44d3e4-4daf-4a90-b648-8bf12e95683a:LOT-0001",
         "notice_id": "1d44d3e4-4daf-4a90-b648-8bf12e95683a",
@@ -5734,7 +5416,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-15T05:45:49Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:dc147392-df33-43a8-b301-8cb7a57e9ddb:LOT-0001",
         "notice_id": "dc147392-df33-43a8-b301-8cb7a57e9ddb",
@@ -5774,7 +5456,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-23T05:58:13Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:1d44d3e4-4daf-4a90-b648-8bf12e95683a:LOT-0001",
         "notice_id": "1d44d3e4-4daf-4a90-b648-8bf12e95683a",
@@ -5816,7 +5498,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-19T05:55:36Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:23fdd53f-db10-4252-be29-afef59885aad:LOT-0001",
         "notice_id": "23fdd53f-db10-4252-be29-afef59885aad",
@@ -5856,7 +5538,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:4c881550-4cf1-4e53-837a-c6d8f98ae1d9:LOT-0000",
         "notice_id": "4c881550-4cf1-4e53-837a-c6d8f98ae1d9",
@@ -5894,9 +5576,9 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
-      "current_status": "in_feed",
+      "current_status": "ted_only",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:2a3be38a-b0e0-46cd-b591-c514dcc046f7:LOT-0001",
         "notice_id": "2a3be38a-b0e0-46cd-b591-c514dcc046f7",
@@ -5936,7 +5618,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-20T05:56:27Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:bd6a37bb-94f9-4a31-b137-cc159a88513f:LOT-0001",
         "notice_id": "bd6a37bb-94f9-4a31-b137-cc159a88513f",
@@ -5976,7 +5658,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:481a4aa8-b6fe-4eb8-b648-5b1e780f9556:LOT-0001",
         "notice_id": "481a4aa8-b6fe-4eb8-b648-5b1e780f9556",
@@ -6016,7 +5698,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:481a4aa8-b6fe-4eb8-b648-5b1e780f9556:LOT-0002",
         "notice_id": "481a4aa8-b6fe-4eb8-b648-5b1e780f9556",
@@ -6056,7 +5738,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:43dde13a-0f75-4e83-b0e7-747d9536587d:LOT-0000",
         "notice_id": "43dde13a-0f75-4e83-b0e7-747d9536587d",
@@ -6097,7 +5779,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:9bd6ffe6-eacb-4d87-ab3d-5fb6804f0213:LOT-0001",
         "notice_id": "9bd6ffe6-eacb-4d87-ab3d-5fb6804f0213",
@@ -6137,7 +5819,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0010",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -6177,7 +5859,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0011",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -6217,7 +5899,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0001",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -6257,7 +5939,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0002",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -6297,7 +5979,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0003",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -6337,7 +6019,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0004",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -6377,7 +6059,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0006",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -6417,7 +6099,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0007",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -6457,7 +6139,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0008",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -6497,7 +6179,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0009",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -6537,7 +6219,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0005",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -6577,7 +6259,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:9b16d008-a5dc-4cdc-b727-6cabf6c07ba1:LOT-0000",
         "notice_id": "9b16d008-a5dc-4cdc-b727-6cabf6c07ba1",
@@ -6617,7 +6299,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:fd4d6423-1432-4812-a5a2-ee6765985bb0:LOT-0001",
         "notice_id": "fd4d6423-1432-4812-a5a2-ee6765985bb0",
@@ -6657,7 +6339,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:1017f361-b6da-49e1-a9df-780cd8414f1d:LOT-0001",
         "notice_id": "1017f361-b6da-49e1-a9df-780cd8414f1d",
@@ -6698,7 +6380,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:aa6aff4e-3bd2-4e1c-9627-86d79fe8962c:LOT-0001",
         "notice_id": "aa6aff4e-3bd2-4e1c-9627-86d79fe8962c",
@@ -6738,7 +6420,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:6b200190-4f60-4ee9-9b25-c408a011c8db:LOT-0001",
         "notice_id": "6b200190-4f60-4ee9-9b25-c408a011c8db",
@@ -6778,7 +6460,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-13T05:52:44Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:9fe424eb-8e43-47be-848a-016f66fe56cb:LOT-0001",
         "notice_id": "9fe424eb-8e43-47be-848a-016f66fe56cb",
@@ -6818,7 +6500,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:534f7359-95c7-48b2-9564-4f1dc6287ec5:LOT-0000",
         "notice_id": "534f7359-95c7-48b2-9564-4f1dc6287ec5",
@@ -6858,7 +6540,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:953626b2-0fd5-40ab-8ddd-3d636fbf5a1b:LOT-0001",
         "notice_id": "953626b2-0fd5-40ab-8ddd-3d636fbf5a1b",
@@ -6898,7 +6580,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:a46776ba-82d2-47e8-83b6-cd54341f8608:LOT-0001",
         "notice_id": "a46776ba-82d2-47e8-83b6-cd54341f8608",
@@ -6938,7 +6620,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:c494ac0a-d13e-471d-8ed2-89b7cd0bdd70:LOT-0000",
         "notice_id": "c494ac0a-d13e-471d-8ed2-89b7cd0bdd70",
@@ -6978,7 +6660,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-13T05:52:44Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:1aa87c32-db32-440b-bc68-14cc6b649ae4:LOT-0001",
         "notice_id": "1aa87c32-db32-440b-bc68-14cc6b649ae4",
@@ -7018,7 +6700,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-14T05:43:32Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:cb514dd9-bf6b-44f7-ae2e-4e1bf6e7eb85:LOT-0001",
         "notice_id": "cb514dd9-bf6b-44f7-ae2e-4e1bf6e7eb85",
@@ -7058,7 +6740,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-15T05:45:49Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:7a39f552-515d-4a0a-8c02-fb0b579f07c8:LOT-0001",
         "notice_id": "7a39f552-515d-4a0a-8c02-fb0b579f07c8",
@@ -7098,7 +6780,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-14T05:43:32Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:66c91d10-2a39-4f68-b2c5-4bd1e999dd43:LOT-0000",
         "notice_id": "66c91d10-2a39-4f68-b2c5-4bd1e999dd43",
@@ -7138,7 +6820,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-13T05:52:44Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:4e29d2fe-a184-4617-a80c-61183d3d17ef:LOT-0000",
         "notice_id": "4e29d2fe-a184-4617-a80c-61183d3d17ef",
@@ -7179,7 +6861,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-19T05:55:36Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:84fce2ca-bfda-47a4-a92d-44ec0aea50ee:LOT-0000",
         "notice_id": "84fce2ca-bfda-47a4-a92d-44ec0aea50ee",
@@ -7219,7 +6901,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-13T05:52:44Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:5b64032f-0802-4c68-9d85-995276cbd586:LOT-0000",
         "notice_id": "5b64032f-0802-4c68-9d85-995276cbd586",
@@ -7259,7 +6941,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-16T06:00:57Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:658b245b-31eb-4e65-877a-14dffc2dad0c:LOT-0000",
         "notice_id": "658b245b-31eb-4e65-877a-14dffc2dad0c",
@@ -7299,7 +6981,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-20T05:56:27Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:205e2a4c-cbf5-4104-aa6b-e3e471018e5e:LOT-0001",
         "notice_id": "205e2a4c-cbf5-4104-aa6b-e3e471018e5e",
@@ -7339,7 +7021,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-21T05:50:05Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:a199666c-bc31-4331-9380-56932af42463:LOT-0001",
         "notice_id": "a199666c-bc31-4331-9380-56932af42463",
@@ -7379,7 +7061,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-19T05:55:36Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:6b74f560-b67f-44e7-9317-699a4b1c06de:LOT-0001",
         "notice_id": "6b74f560-b67f-44e7-9317-699a4b1c06de",
@@ -7419,7 +7101,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:0702e57e-931f-43b0-88e2-b54f687fafb0:LOT-0001",
         "notice_id": "0702e57e-931f-43b0-88e2-b54f687fafb0",
@@ -7459,7 +7141,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-16T06:00:57Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:7a2c535c-acf4-4c63-85fa-184260b4897f:LOT-0002",
         "notice_id": "7a2c535c-acf4-4c63-85fa-184260b4897f",
@@ -7499,7 +7181,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-20T05:56:27Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:8b9e4109-00bc-462f-8d37-f5b8e745e3b7:LOT-0001",
         "notice_id": "8b9e4109-00bc-462f-8d37-f5b8e745e3b7",
@@ -7539,7 +7221,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-18T05:56:31Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:af21dfb5-6ac7-496c-a1f6-541851313e5a:LOT-0000",
         "notice_id": "af21dfb5-6ac7-496c-a1f6-541851313e5a",
@@ -7579,7 +7261,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-21T05:50:05Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:0a86ad30-bbda-4492-9441-b1ccb350a874:LOT-0000",
         "notice_id": "0a86ad30-bbda-4492-9441-b1ccb350a874",
@@ -7619,7 +7301,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-23T05:58:13Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:cea8b49b-14c8-4757-8d90-d11dd96dd15c:LOT-0001",
         "notice_id": "cea8b49b-14c8-4757-8d90-d11dd96dd15c",
@@ -7659,7 +7341,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-19T05:55:36Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:17db92d7-1507-498d-8f9f-30537617f33b:LOT-0000",
         "notice_id": "17db92d7-1507-498d-8f9f-30537617f33b",
@@ -7699,7 +7381,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-20T05:56:27Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:f17b09ad-b024-4b0a-a68c-0aa71cb17441:LOT-0001",
         "notice_id": "f17b09ad-b024-4b0a-a68c-0aa71cb17441",
@@ -7739,7 +7421,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-20T05:56:27Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:3e78c319-55be-4152-8388-bc844ff04470:LOT-0001",
         "notice_id": "3e78c319-55be-4152-8388-bc844ff04470",
@@ -7779,7 +7461,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-21T05:50:05Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:8a52c72b-10a1-4237-8d93-3e7a990dcf31:LOT-0001",
         "notice_id": "8a52c72b-10a1-4237-8d93-3e7a990dcf31",
@@ -7819,7 +7501,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-23T05:58:13Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:8063b203-dd0b-4b93-9729-21437d323f59:LOT-0001",
         "notice_id": "8063b203-dd0b-4b93-9729-21437d323f59",
@@ -7859,7 +7541,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-18T05:56:31Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:e409aa08-c4b6-48a8-9f84-bee8445acdb7:LOT-0001",
         "notice_id": "e409aa08-c4b6-48a8-9f84-bee8445acdb7",
@@ -7916,7 +7598,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:f185f720-16d1-47d5-805b-97ec1f49c5f3:LOT-0000",
         "notice_id": "f185f720-16d1-47d5-805b-97ec1f49c5f3",
@@ -7975,7 +7657,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:8d0c9ce3-8444-4acf-9336-588f46992318:LOT-0001",
         "notice_id": "8d0c9ce3-8444-4acf-9336-588f46992318",
@@ -8023,7 +7705,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:7ae02cdd-f8ff-4669-b4a9-639b8c69eb5c:LOT-0000",
         "notice_id": "7ae02cdd-f8ff-4669-b4a9-639b8c69eb5c",
@@ -8082,7 +7764,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:e048041e-0593-473f-aa49-c5e8fffef495:LOT-0001",
         "notice_id": "e048041e-0593-473f-aa49-c5e8fffef495",
@@ -8141,7 +7823,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:ec5f9dbc-e0a6-4ab7-8c87-4e9862910acb:LOT-0001",
         "notice_id": "ec5f9dbc-e0a6-4ab7-8c87-4e9862910acb",
@@ -8200,7 +7882,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:5416021e-65f5-4772-983c-f7b521099fa7:LOT-0000",
         "notice_id": "5416021e-65f5-4772-983c-f7b521099fa7",
@@ -8247,7 +7929,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-19T05:55:36Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:cd73016f-857a-4d9f-bfb3-ab7ff7ca56d2:LOT-0001",
         "notice_id": "cd73016f-857a-4d9f-bfb3-ab7ff7ca56d2",
@@ -8304,7 +7986,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:18c6465f-123a-4ec9-90ff-45310d11def0:LOT-0000",
         "notice_id": "18c6465f-123a-4ec9-90ff-45310d11def0",
@@ -8360,9 +8042,9 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
-      "current_status": "in_feed",
+      "current_status": "ted_only",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:4d71d25d-ca70-4dec-9a6f-1bcdc69d7155:LOT-0001",
         "notice_id": "4d71d25d-ca70-4dec-9a6f-1bcdc69d7155",
@@ -8454,7 +8136,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-gkd/2026/10/115781.html",
         "notice_id": null,
@@ -8506,7 +8188,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:54dea5c0-d83d-4069-b8fe-0d259964d60c:LOT-0001",
         "notice_id": "54dea5c0-d83d-4069-b8fe-0d259964d60c",
@@ -8563,7 +8245,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:c9247a7a-ff97-4425-a180-c1505b76e501:LOT-0000",
         "notice_id": "c9247a7a-ff97-4425-a180-c1505b76e501",
@@ -8604,7 +8286,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-21T05:50:05Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/11/bfabadb1-b2d4-4668-a2cc-321f284ebc78.html",
         "notice_id": "26072136",
@@ -8660,7 +8342,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:26078964:LOT-0000",
         "notice_id": "26078964",
@@ -8711,7 +8393,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0001",
         "notice_id": "02857639-cfaa-4900-b001-8a4ad0ce035f",
@@ -8759,7 +8441,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0002",
         "notice_id": "02857639-cfaa-4900-b001-8a4ad0ce035f",
@@ -8807,7 +8489,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0003",
         "notice_id": "02857639-cfaa-4900-b001-8a4ad0ce035f",
@@ -8855,7 +8537,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0004",
         "notice_id": "02857639-cfaa-4900-b001-8a4ad0ce035f",
@@ -8903,7 +8585,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0005",
         "notice_id": "02857639-cfaa-4900-b001-8a4ad0ce035f",
@@ -8951,7 +8633,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0006",
         "notice_id": "02857639-cfaa-4900-b001-8a4ad0ce035f",
@@ -8999,7 +8681,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0007",
         "notice_id": "02857639-cfaa-4900-b001-8a4ad0ce035f",
@@ -9040,7 +8722,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:e658a8e4-c64f-4eef-bf68-73a12323bbf6:LOT-0001",
         "notice_id": "e658a8e4-c64f-4eef-bf68-73a12323bbf6",
@@ -9087,7 +8769,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:e658a8e4-c64f-4eef-bf68-73a12323bbf6:LOT-0002",
         "notice_id": "e658a8e4-c64f-4eef-bf68-73a12323bbf6",
@@ -9134,7 +8816,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:e658a8e4-c64f-4eef-bf68-73a12323bbf6:LOT-0003",
         "notice_id": "e658a8e4-c64f-4eef-bf68-73a12323bbf6",
@@ -9181,7 +8863,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:e658a8e4-c64f-4eef-bf68-73a12323bbf6:LOT-0004",
         "notice_id": "e658a8e4-c64f-4eef-bf68-73a12323bbf6",
@@ -9228,7 +8910,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:e658a8e4-c64f-4eef-bf68-73a12323bbf6:LOT-0005",
         "notice_id": "e658a8e4-c64f-4eef-bf68-73a12323bbf6",
@@ -9275,7 +8957,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:e658a8e4-c64f-4eef-bf68-73a12323bbf6:LOT-0006",
         "notice_id": "e658a8e4-c64f-4eef-bf68-73a12323bbf6",
@@ -9322,7 +9004,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:e658a8e4-c64f-4eef-bf68-73a12323bbf6:LOT-0007",
         "notice_id": "e658a8e4-c64f-4eef-bf68-73a12323bbf6",
@@ -9370,7 +9052,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-15T05:45:49Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:dc147392-df33-43a8-b301-8cb7a57e9ddb:LOT-0001",
         "notice_id": "dc147392-df33-43a8-b301-8cb7a57e9ddb",
@@ -9415,7 +9097,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:50c2a9b0-de7f-447a-ad49-8ec6eecd452a:LOT-0001",
         "notice_id": "50c2a9b0-de7f-447a-ad49-8ec6eecd452a",
@@ -9459,7 +9141,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:ea9923a2-00e6-45c4-b6bc-20df9fb53476:LOT-0000",
         "notice_id": "ea9923a2-00e6-45c4-b6bc-20df9fb53476",
@@ -9501,7 +9183,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:23e3a1af-2e2b-4691-817f-1f80a845594d:LOT-0000",
         "notice_id": "23e3a1af-2e2b-4691-817f-1f80a845594d",
@@ -9543,7 +9225,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:ea713167-21f1-4510-bd8b-5cc027906b4d:LOT-0000",
         "notice_id": "ea713167-21f1-4510-bd8b-5cc027906b4d",
@@ -9585,7 +9267,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:569c4c70-d0cb-4f6f-b82d-01da3b13c92e:LOT-0001",
         "notice_id": "569c4c70-d0cb-4f6f-b82d-01da3b13c92e",
@@ -9625,7 +9307,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:6ac9a8ce-84e5-4274-874b-0bc3d659cd95:LOT-0001",
         "notice_id": "6ac9a8ce-84e5-4274-874b-0bc3d659cd95",
@@ -9667,7 +9349,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0001",
         "notice_id": "02857639-cfaa-4900-b001-8a4ad0ce035f",
@@ -9711,7 +9393,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0002",
         "notice_id": "02857639-cfaa-4900-b001-8a4ad0ce035f",
@@ -9755,7 +9437,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0003",
         "notice_id": "02857639-cfaa-4900-b001-8a4ad0ce035f",
@@ -9799,7 +9481,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0004",
         "notice_id": "02857639-cfaa-4900-b001-8a4ad0ce035f",
@@ -9843,7 +9525,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0005",
         "notice_id": "02857639-cfaa-4900-b001-8a4ad0ce035f",
@@ -9887,7 +9569,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0006",
         "notice_id": "02857639-cfaa-4900-b001-8a4ad0ce035f",
@@ -9931,7 +9613,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0007",
         "notice_id": "02857639-cfaa-4900-b001-8a4ad0ce035f",
@@ -9971,7 +9653,7 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
-      "current_status": "in_feed",
+      "current_status": "not_in_feed",
       "first_seen": "2026-11-13T05:52:44Z",
       "last_seen": "2026-12-01T08:28:38.990982+01:00",
       "after": {
@@ -10015,7 +9697,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-21T05:50:05Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:26067414:LOT-0000",
         "notice_id": "26067414",
@@ -10071,7 +9753,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-29T18:57:45.932122+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:26087516:LOT-0000",
         "notice_id": "26087516",
@@ -10127,7 +9809,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-29T18:57:45.932122+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:5eaca486-bc52-4953-89a2-03ed20986f6a:LOT-0000",
         "notice_id": "5eaca486-bc52-4953-89a2-03ed20986f6a",
@@ -10185,7 +9867,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-29T18:57:45.932122+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:1fe4daf3-e51d-4464-bc58-7b12e22c6832:LOT-0000",
         "notice_id": "1fe4daf3-e51d-4464-bc58-7b12e22c6832",
@@ -10242,7 +9924,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-29T18:57:45.932122+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:ca59273a-6a20-45ea-9b61-5b3df8915e51:LOT-0001",
         "notice_id": "ca59273a-6a20-45ea-9b61-5b3df8915e51",
@@ -10281,7 +9963,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:ec5f9dbc-e0a6-4ab7-8c87-4e9862910acb:LOT-0001",
         "notice_id": "ec5f9dbc-e0a6-4ab7-8c87-4e9862910acb",
@@ -10328,7 +10010,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-16T06:00:57Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:658b245b-31eb-4e65-877a-14dffc2dad0c:LOT-0000",
         "notice_id": "658b245b-31eb-4e65-877a-14dffc2dad0c",
@@ -10384,7 +10066,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-30T07:29:00.597511+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:ecd751de-4576-4d4c-b5f4-39e26d3144d4:LOT-0001",
         "notice_id": "ecd751de-4576-4d4c-b5f4-39e26d3144d4",
@@ -10441,7 +10123,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-30T07:29:00.597511+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:a721bf82-7c09-4544-bbfd-73bc03480760:LOT-0000",
         "notice_id": "a721bf82-7c09-4544-bbfd-73bc03480760",
@@ -10482,7 +10164,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-23T05:58:13Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:1d44d3e4-4daf-4a90-b648-8bf12e95683a:LOT-0001",
         "notice_id": "1d44d3e4-4daf-4a90-b648-8bf12e95683a",
@@ -10523,7 +10205,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-30T07:29:00.597511+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:ecd751de-4576-4d4c-b5f4-39e26d3144d4:LOT-0001",
         "notice_id": "ecd751de-4576-4d4c-b5f4-39e26d3144d4",
@@ -10575,7 +10257,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-01T08:28:38.990982+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/910858.html",
         "notice_id": null,
@@ -10621,7 +10303,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-01T08:28:38.990982+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7110384.html",
         "notice_id": null,
@@ -10657,7 +10339,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-30T07:29:00.597511+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:a721bf82-7c09-4544-bbfd-73bc03480760:LOT-0000",
         "notice_id": "a721bf82-7c09-4544-bbfd-73bc03480760",
@@ -10707,7 +10389,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-01T08:28:38.990982+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a0f78b19f3-48ed31b5521e51b1.html",
         "notice_id": null,
@@ -10759,7 +10441,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-01T08:28:38.990982+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0001",
         "notice_id": "2a28a849-1f8a-40cd-816a-7a6976df186e",
@@ -10814,7 +10496,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-01T08:28:38.990982+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0002",
         "notice_id": "2a28a849-1f8a-40cd-816a-7a6976df186e",
@@ -10869,7 +10551,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-01T08:28:38.990982+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0003",
         "notice_id": "2a28a849-1f8a-40cd-816a-7a6976df186e",
@@ -10924,7 +10606,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-01T08:28:38.990982+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0004",
         "notice_id": "2a28a849-1f8a-40cd-816a-7a6976df186e",
@@ -10979,7 +10661,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-01T08:28:38.990982+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:22a17ab9-005c-4467-8353-5789c24dfcdd:LOT-0001",
         "notice_id": "22a17ab9-005c-4467-8353-5789c24dfcdd",
@@ -11026,7 +10708,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:4c881550-4cf1-4e53-837a-c6d8f98ae1d9:LOT-0000",
         "notice_id": "4c881550-4cf1-4e53-837a-c6d8f98ae1d9",
@@ -11069,7 +10751,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:50c2a9b0-de7f-447a-ad49-8ec6eecd452a:LOT-0001",
         "notice_id": "50c2a9b0-de7f-447a-ad49-8ec6eecd452a",
@@ -11112,7 +10794,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-23T05:58:13Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:1d44d3e4-4daf-4a90-b648-8bf12e95683a:LOT-0001",
         "notice_id": "1d44d3e4-4daf-4a90-b648-8bf12e95683a",
@@ -11171,7 +10853,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-12-01T08:28:38.990982+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "after": {
         "key": "ov:a7704a9e-70d1-4597-8d5f-f87a0d5a7c17:LOT-0001",
         "notice_id": "a7704a9e-70d1-4597-8d5f-f87a0d5a7c17",
@@ -11194,17 +10876,383 @@
         "corrects": [],
         "rss_present": false
       }
+    },
+    {
+      "id": "38d272206126ff2d540c28f8324deab28d0e71d4e6db4d9471acfc3c31054449",
+      "key": "ov:db5e7c90-b3ec-4379-8cd9-11fa284775e1:LOT-0001",
+      "kind": "correction",
+      "observed_at": "2026-12-02T11:54:28.353576+01:00",
+      "day": "2026-12-02",
+      "snapshot_id": "feed:dc3ff2493c3925b83de47e6af3d5d2ad5aa8e1c1fac50e508015a2e9fd8ee992",
+      "changed_fields": [
+        "buyer",
+        "corrects",
+        "deadline",
+        "description",
+        "key",
+        "location",
+        "lot_id",
+        "notice_id",
+        "original_source",
+        "procedure_id",
+        "publication",
+        "rating",
+        "rss_guid",
+        "source_status",
+        "sources",
+        "status",
+        "title",
+        "version"
+      ],
+      "report_required": true,
+      "reported_at": null,
+      "receipt_id": null,
+      "current_status": "in_feed",
+      "first_seen": "2026-12-02T11:54:28.353576+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
+      "after": {
+        "key": "ov:db5e7c90-b3ec-4379-8cd9-11fa284775e1:LOT-0001",
+        "notice_id": "db5e7c90-b3ec-4379-8cd9-11fa284775e1",
+        "lot_id": "LOT-0001",
+        "rss_guid": "ov:db5e7c90-b3ec-4379-8cd9-11fa284775e1:LOT-0001",
+        "title": "Miete einer Containeranlage",
+        "rating": "Passend",
+        "buyer": "Gemeinde Zetel",
+        "location": "26340 Zetel DE94A",
+        "procedure_id": "b1000000-c0de-4000-a000-00d463484830",
+        "deadline": "2026-12-17T08:00:00+01:00",
+        "publication": "Tue, 01 Dec 2026 03:22:14 +0000",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=db5e7c90-b3ec-4379-8cd9-11fa284775e1&lotId=LOT-0001",
+        "sources": [
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=db5e7c90-b3ec-4379-8cd9-11fa284775e1&lotId=LOT-0001",
+          "https://ted.europa.eu/de/notice/-/detail/833013-2026"
+        ],
+        "status": "in_feed",
+        "version": "01",
+        "source_status": "competition",
+        "corrects": [
+          "803369"
+        ]
+      }
+    },
+    {
+      "id": "b2c77292af8c21a502cbbf5009c9e146b74918cc39fb7cc13860a32e94618de5",
+      "key": "ov:26097586:LOT-0000",
+      "kind": "new",
+      "observed_at": "2026-12-02T11:54:28.353576+01:00",
+      "day": "2026-12-02",
+      "snapshot_id": "feed:dc3ff2493c3925b83de47e6af3d5d2ad5aa8e1c1fac50e508015a2e9fd8ee992",
+      "changed_fields": [
+        "buyer",
+        "corrects",
+        "deadline",
+        "description",
+        "key",
+        "location",
+        "lot_id",
+        "notice_id",
+        "original_source",
+        "publication",
+        "rating",
+        "rss_guid",
+        "source_status",
+        "sources",
+        "status",
+        "title",
+        "version"
+      ],
+      "report_required": true,
+      "reported_at": null,
+      "receipt_id": null,
+      "current_status": "in_feed",
+      "first_seen": "2026-12-02T11:54:28.353576+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
+      "after": {
+        "key": "ov:26097586:LOT-0000",
+        "notice_id": "26097586",
+        "lot_id": "LOT-0000",
+        "rss_guid": "ov:26097586:LOT-0000",
+        "title": "Container Zulassung",
+        "rating": "Prüfen",
+        "buyer": "Der Kreisausschuss, Hochbau- und Liegenschaftsamt",
+        "location": "65719 Hofheim am Taunus DE7",
+        "procedure_id": null,
+        "deadline": "2026-12-15T10:00:00+01:00",
+        "publication": "Tue, 01 Dec 2026 07:00:27 +0000",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26097586&lotId=LOT-0000",
+        "sources": [
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26097586&lotId=LOT-0000"
+        ],
+        "status": "in_feed",
+        "version": "1",
+        "source_status": "competition",
+        "corrects": []
+      }
+    },
+    {
+      "id": "ea0a546df53d8ad1a9f995e1851033fbc31e9c0eac9f0779abf2d423da0d1659",
+      "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7110384.html",
+      "kind": "changed",
+      "observed_at": "2026-12-02T11:54:28.353576+01:00",
+      "day": "2026-12-02",
+      "snapshot_id": "feed:dc3ff2493c3925b83de47e6af3d5d2ad5aa8e1c1fac50e508015a2e9fd8ee992",
+      "changed_fields": [
+        "corrects",
+        "deadline",
+        "description",
+        "location",
+        "lot_id",
+        "notice_id",
+        "original_source",
+        "publication",
+        "source_status",
+        "sources",
+        "version"
+      ],
+      "report_required": true,
+      "reported_at": null,
+      "receipt_id": null,
+      "current_status": "in_feed",
+      "first_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
+      "after": {
+        "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7110384.html",
+        "notice_id": "26097128",
+        "lot_id": "LOT-0000",
+        "rss_guid": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7110384.html",
+        "title": "Fernleitung Auer Ring 11.BA",
+        "rating": "Prüfen",
+        "buyer": "Zweckverband Wasserwerke Westerzgebirge",
+        "location": "08280 Aue-Bad Schlema DED",
+        "procedure_id": null,
+        "deadline": "2026-12-18T10:00:00+01:00",
+        "publication": "Tue, 01 Dec 2026 07:01:01 +0000",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26097128&lotId=LOT-0000",
+        "sources": [
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26097128&lotId=LOT-0000",
+          "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7110384.html#track=feed-callforbids"
+        ],
+        "status": "in_feed",
+        "version": "1",
+        "source_status": "competition",
+        "corrects": []
+      }
+    },
+    {
+      "id": "3c1ceca49b16f476a64368c45226cf3b2ebec6ceab28ca9d0d37d1ac41a105a7",
+      "key": "ov:26097578:LOT-0000",
+      "kind": "new",
+      "observed_at": "2026-12-02T11:54:28.353576+01:00",
+      "day": "2026-12-02",
+      "snapshot_id": "feed:dc3ff2493c3925b83de47e6af3d5d2ad5aa8e1c1fac50e508015a2e9fd8ee992",
+      "changed_fields": [
+        "buyer",
+        "corrects",
+        "deadline",
+        "description",
+        "key",
+        "location",
+        "lot_id",
+        "notice_id",
+        "original_source",
+        "publication",
+        "rating",
+        "rss_guid",
+        "source_status",
+        "sources",
+        "status",
+        "title",
+        "version"
+      ],
+      "report_required": true,
+      "reported_at": null,
+      "receipt_id": null,
+      "current_status": "in_feed",
+      "first_seen": "2026-12-02T11:54:28.353576+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
+      "after": {
+        "key": "ov:26097578:LOT-0000",
+        "notice_id": "26097578",
+        "lot_id": "LOT-0000",
+        "rss_guid": "ov:26097578:LOT-0000",
+        "title": "Plasmagefäß-Kabinen",
+        "rating": "Prüfen",
+        "buyer": "Max-Planck-Institut für Plasmaphysik TI Greifswald",
+        "location": "17491 Greifswald DE8",
+        "procedure_id": null,
+        "deadline": "2027-01-07T10:00:00+01:00",
+        "publication": "Tue, 01 Dec 2026 07:00:41 +0000",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26097578&lotId=LOT-0000",
+        "sources": [
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26097578&lotId=LOT-0000"
+        ],
+        "status": "in_feed",
+        "version": "1",
+        "source_status": "competition",
+        "corrects": []
+      }
+    },
+    {
+      "id": "05b4b7f493ab28320bdee4306759cc5affc4c2e9d11bc3fb87104f8404baecd1",
+      "key": "ov:7ae36f71-dbff-4262-accf-23926dafeb13:LOT-0000",
+      "kind": "new",
+      "observed_at": "2026-12-02T11:54:28.353576+01:00",
+      "day": "2026-12-02",
+      "snapshot_id": "feed:dc3ff2493c3925b83de47e6af3d5d2ad5aa8e1c1fac50e508015a2e9fd8ee992",
+      "changed_fields": [
+        "buyer",
+        "corrects",
+        "deadline",
+        "description",
+        "key",
+        "location",
+        "lot_id",
+        "notice_id",
+        "original_source",
+        "procedure_id",
+        "publication",
+        "rating",
+        "rss_guid",
+        "source_status",
+        "sources",
+        "status",
+        "title",
+        "version"
+      ],
+      "report_required": true,
+      "reported_at": null,
+      "receipt_id": null,
+      "current_status": "in_feed",
+      "first_seen": "2026-12-02T11:54:28.353576+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
+      "after": {
+        "key": "ov:7ae36f71-dbff-4262-accf-23926dafeb13:LOT-0000",
+        "notice_id": "7ae36f71-dbff-4262-accf-23926dafeb13",
+        "lot_id": "LOT-0000",
+        "rss_guid": "ov:7ae36f71-dbff-4262-accf-23926dafeb13:LOT-0000",
+        "title": "Interim 2 MRE als Miete",
+        "rating": "Prüfen",
+        "buyer": "Landeshauptstadt München, Baureferat",
+        "location": "80637 München DE212",
+        "procedure_id": "501ee85c-e3f2-4f90-9186-bc7b64b4312f",
+        "deadline": "2027-01-12T12:00:00+01:00",
+        "publication": "Tue, 01 Dec 2026 03:26:18 +0000",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=7ae36f71-dbff-4262-accf-23926dafeb13&lotId=LOT-0000",
+        "sources": [
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=7ae36f71-dbff-4262-accf-23926dafeb13&lotId=LOT-0000",
+          "https://ted.europa.eu/de/notice/-/detail/834882-2026"
+        ],
+        "status": "in_feed",
+        "version": "01",
+        "source_status": "competition",
+        "corrects": []
+      }
+    },
+    {
+      "id": "0f78db507c857b516e107e64497e77081e525abe0728aadf4ce3d08f3e013669",
+      "key": "ov:2a3be38a-b0e0-46cd-b591-c514dcc046f7:LOT-0001",
+      "kind": "changed",
+      "observed_at": "2026-12-02T11:54:28.353576+01:00",
+      "day": "2026-12-02",
+      "snapshot_id": "feed:dc3ff2493c3925b83de47e6af3d5d2ad5aa8e1c1fac50e508015a2e9fd8ee992",
+      "changed_fields": [
+        "corrects",
+        "description",
+        "original_source",
+        "publication",
+        "rss_present",
+        "source_status",
+        "sources",
+        "status"
+      ],
+      "report_required": true,
+      "reported_at": null,
+      "receipt_id": null,
+      "current_status": "ted_only",
+      "first_seen": "2026-11-12T05:53:42Z",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
+      "after": {
+        "key": "ov:2a3be38a-b0e0-46cd-b591-c514dcc046f7:LOT-0001",
+        "notice_id": "2a3be38a-b0e0-46cd-b591-c514dcc046f7",
+        "lot_id": "LOT-0001",
+        "rss_guid": "ov:2a3be38a-b0e0-46cd-b591-c514dcc046f7:LOT-0001",
+        "title": "Baubegleitende Planung Entsorgungslogistik Baustelleneinrichtung Containeranlage Bauaufzug",
+        "rating": "Prüfen",
+        "buyer": "Stadt Wilhelmshaven, FB 30 Rechtsamt, Zentrale Vergabestelle",
+        "location": "26388 Wilhelmshaven DE945",
+        "procedure_id": "6cb53a74-6e9f-416e-960f-112b30d1aa19",
+        "deadline": "2026-12-02T09:00:00+01:00",
+        "publication": "Tue, 10 Nov 2026 00:00:00 +0000",
+        "original_source": "https://ted.europa.eu/de/notice/-/detail/781559-2026",
+        "sources": [
+          "https://ted.europa.eu/de/notice/-/detail/781559-2026"
+        ],
+        "status": "ted_only",
+        "version": "01",
+        "source_status": "Abgelaufen",
+        "corrects": [
+          "2f850761-a1f1-4974-9f01-9c0370b0379c"
+        ],
+        "rss_present": false
+      }
+    },
+    {
+      "id": "669fe0e14a047274abeb403ff7d758386afd7a2f05f46c3d1544d99395beec87",
+      "key": "ov:4d71d25d-ca70-4dec-9a6f-1bcdc69d7155:LOT-0001",
+      "kind": "changed",
+      "observed_at": "2026-12-02T11:54:28.353576+01:00",
+      "day": "2026-12-02",
+      "snapshot_id": "feed:dc3ff2493c3925b83de47e6af3d5d2ad5aa8e1c1fac50e508015a2e9fd8ee992",
+      "changed_fields": [
+        "description",
+        "original_source",
+        "publication",
+        "rss_present",
+        "source_status",
+        "sources",
+        "status"
+      ],
+      "report_required": true,
+      "reported_at": null,
+      "receipt_id": null,
+      "current_status": "ted_only",
+      "first_seen": "2026-11-26T10:59:36.123855+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
+      "after": {
+        "key": "ov:4d71d25d-ca70-4dec-9a6f-1bcdc69d7155:LOT-0001",
+        "notice_id": "4d71d25d-ca70-4dec-9a6f-1bcdc69d7155",
+        "lot_id": "LOT-0001",
+        "rss_guid": "ov:4d71d25d-ca70-4dec-9a6f-1bcdc69d7155:LOT-0001",
+        "title": "Stadt Krumbach (Schwaben) - Vermietung einer noch zu errichtenden Containeranlage inkl. Rückbau",
+        "rating": "Passend",
+        "buyer": "Stadt Krumbach (Schwaben)",
+        "location": "86381 Krumbach (Schwaben) DE278",
+        "procedure_id": "bbb7443b-690a-48e4-baaa-440574099287",
+        "deadline": "2026-12-02T08:00:00+01:00",
+        "publication": "Wed, 25 Nov 2026 00:00:00 +0000",
+        "original_source": "https://ted.europa.eu/de/notice/-/detail/819701-2026",
+        "sources": [
+          "https://ted.europa.eu/de/notice/-/detail/819701-2026"
+        ],
+        "status": "ted_only",
+        "version": "01",
+        "source_status": "Abgelaufen",
+        "corrects": [
+          "dc147392-df33-43a8-b301-8cb7a57e9ddb"
+        ],
+        "rss_present": false
+      }
     }
   ],
   "counts": {
-    "daily_events": 21,
-    "pending_events": 214,
-    "captured_entities": 234,
-    "new_rss_entries": 7,
-    "new_entities": 8,
-    "identified_procedures_among_new": 2,
-    "new_with_unknown_procedure": 3,
-    "explicit_lot_ids_among_new": 5
+    "daily_events": 14,
+    "pending_events": 221,
+    "captured_entities": 238,
+    "new_rss_entries": 3,
+    "new_entities": 3,
+    "identified_procedures_among_new": 1,
+    "new_with_unknown_procedure": 2,
+    "explicit_lot_ids_among_new": 3
   },
   "migration": {
     "base_commit": "45117bd9f935ae935ad7532fd75fedc1086b3aee",

@@ -208,7 +208,7 @@
     "ov:8b592038-7a3a-4cd1-a55d-89ed393d9908:LOT-0001": {
       "key": "ov:8b592038-7a3a-4cd1-a55d-89ed393d9908:LOT-0001",
       "first_seen": "2026-11-06T06:02:40Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "05ab148d54a210b5e8360180e5566e5176b8297689b7a017fa13d3fe19f38949"
       ],
@@ -1834,7 +1834,7 @@
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-bb/2026/11/262806.html": {
       "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-bb/2026/11/262806.html",
       "first_seen": "2026-11-06T06:02:40Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "5b2aca344ba944ff3edd6dc08be3e9e89fc1fdfb9287b8f63e8fc11313a57bda",
         "3621e71ac0023b422d4f043511c87f2eb5d11ff808bc986fb40c2224456b2ebe"
@@ -2172,7 +2172,8 @@
       "first_seen": "2026-11-06T06:02:40Z",
       "last_seen": "2026-12-01T08:28:38.990982+01:00",
       "event_ids": [
-        "b16b1e7db5887529d878fb12dde6cf01f78f9d8259481b7a265adcce6c726937"
+        "b16b1e7db5887529d878fb12dde6cf01f78f9d8259481b7a265adcce6c726937",
+        "eb8c194d55be14676efd5ab25f4608705875b075213819a6958da96497743b29"
       ],
       "aliases": [
         "ov:2561d41f-74f2-4a6d-97f5-85887140de0c:LOT-0000"
@@ -2194,7 +2195,7 @@
         "sources": [
           "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=2561d41f-74f2-4a6d-97f5-85887140de0c&lotId=LOT-0000"
         ],
-        "status": "in_feed",
+        "status": "not_in_feed",
         "version": "01",
         "source_status": "competition",
         "corrects": []
@@ -2237,7 +2238,7 @@
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport/2026/11/E11231312.html": {
       "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport/2026/11/E11231312.html",
       "first_seen": "2026-11-06T06:02:40Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "7086a9d370fbf6a8a897295039fd9172454528f5472081e0cd7bdd42d9969360",
         "db0bec73e00ada7f12444f952afb50de8fed5f41cb61625a5faf3425604682a8"
@@ -2268,7 +2269,7 @@
     "ov:01a18220-ce1b-4fc0-9d86-b673694cab35:LOT-0001": {
       "key": "ov:01a18220-ce1b-4fc0-9d86-b673694cab35:LOT-0001",
       "first_seen": "2026-11-06T06:02:40Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "63a389bf3454cf7d76086a1c9cd26023c1fba9aa0116bed3b6a21d1b7c5557f0"
       ],
@@ -2301,7 +2302,7 @@
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7084581.html": {
       "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7084581.html",
       "first_seen": "2026-11-06T06:02:40Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "d88a52b4e9ab74ab7447f75fdd049f6ccb6e64228df0fe0eba08c742e5a37754"
       ],
@@ -2331,7 +2332,7 @@
     "ov:ffee114f-ac01-46ab-9aab-30cb8f6320ba:LOT-0000": {
       "key": "ov:ffee114f-ac01-46ab-9aab-30cb8f6320ba:LOT-0000",
       "first_seen": "2026-11-06T06:02:40Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "573f124c50e79f31575d07d7643770201233e81d66829092e74849261fbc07a5"
       ],
@@ -2364,7 +2365,7 @@
     "ov:6cb067c9-20f1-4578-8282-f986c13ec2d8:LOT-0001": {
       "key": "ov:6cb067c9-20f1-4578-8282-f986c13ec2d8:LOT-0001",
       "first_seen": "2026-11-06T06:02:40Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "600b1504e9af366dc158adf56533725ce9588b84a6a891575056a03df1055dc4"
       ],
@@ -2397,7 +2398,7 @@
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/10/7080246.html": {
       "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/10/7080246.html",
       "first_seen": "2026-11-06T06:02:40Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "4582fb6b08c2250a69cdd633acdc04b21cb4342fd26555534e897d29da60745b"
       ],
@@ -2427,7 +2428,7 @@
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/10/7065368.html": {
       "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/10/7065368.html",
       "first_seen": "2026-11-06T06:02:40Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "43efcf00cfbf89b37599db947b9c9d1abe866edb2577634f4c06b6fb045d1398"
       ],
@@ -2457,7 +2458,7 @@
     "ov:ee846d08-3ec0-411b-ae72-171d8f909c1b:LOT-0001": {
       "key": "ov:ee846d08-3ec0-411b-ae72-171d8f909c1b:LOT-0001",
       "first_seen": "2026-11-06T06:02:40Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "582d286f57faf1a8dee16f50e679311e5f53058a2ddaec1006962455686240bc"
       ],
@@ -2490,7 +2491,7 @@
     "ov:1e75c950-5d24-4cb3-8241-b17f2053bf3c:LOT-0001": {
       "key": "ov:1e75c950-5d24-4cb3-8241-b17f2053bf3c:LOT-0001",
       "first_seen": "2026-11-06T06:02:40Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "b8b465a8af492de9cc6bedab89042813d992b3075aaba16cb53ff89decf06902"
       ],
@@ -2523,7 +2524,7 @@
     "ov:25768504:LOT-0000": {
       "key": "ov:25768504:LOT-0000",
       "first_seen": "2026-11-06T06:02:40Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "abb1e2f9fd6b057587fc7a9d4b500d279bff890f27b348832ecbcf9ea0e54032"
       ],
@@ -2556,7 +2557,7 @@
     "ov:25875810:LOT-0000": {
       "key": "ov:25875810:LOT-0000",
       "first_seen": "2026-11-06T06:02:40Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "ef5aaf387efa7e7b5e57a4ca9dd0f7e9e088e76166ee70f0ca9f68e07c05af06"
       ],
@@ -2589,7 +2590,7 @@
     "ov:25806954:LOT-0000": {
       "key": "ov:25806954:LOT-0000",
       "first_seen": "2026-11-06T06:02:40Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "6e36ff572a9c768abad9f459e00e12186ca28a60e8d63a679839fef927c202ff"
       ],
@@ -2622,7 +2623,7 @@
     "ov:9c844c51-fff1-4539-a8c0-3d1f03383862:PAR-0001": {
       "key": "ov:9c844c51-fff1-4539-a8c0-3d1f03383862:PAR-0001",
       "first_seen": "2026-11-06T06:02:40Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "8577b0dc9aa0bec084355def537fd1991b13575313ade2167381927c8262c6f8"
       ],
@@ -2655,7 +2656,7 @@
     "ov:25998578:LOT-0000": {
       "key": "ov:25998578:LOT-0000",
       "first_seen": "2026-11-06T06:02:40Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "5138773dbec557b1f080101e4e10ab8b44ea1180460bc4f0efa71e2c28844ae6"
       ],
@@ -2688,7 +2689,7 @@
     "ov:25880270:LOT-0000": {
       "key": "ov:25880270:LOT-0000",
       "first_seen": "2026-11-06T06:02:40Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "623667a6b6e3e99433374517a89161cc43408d436d439b19d3e6af98ee9dbcd1"
       ],
@@ -2721,7 +2722,7 @@
     "ov:25818078:LOT-0000": {
       "key": "ov:25818078:LOT-0000",
       "first_seen": "2026-11-06T06:02:40Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "07044ea155e0eadea4099f946c22bb2465b17a3b81be51bffd8176d7421b8b9e"
       ],
@@ -2826,7 +2827,7 @@
     "ov:4c881550-4cf1-4e53-837a-c6d8f98ae1d9:LOT-0000": {
       "key": "ov:4c881550-4cf1-4e53-837a-c6d8f98ae1d9:LOT-0000",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "d2f87bbbabc2091d9204b43f834188f009abed8271740cb4072a65118b518327",
         "f19107f6a4e596786fc21208203f2236c659dff376dc14ec2695b1f56c239e1e",
@@ -2864,7 +2865,7 @@
     "ov:43dde13a-0f75-4e83-b0e7-747d9536587d:LOT-0000": {
       "key": "ov:43dde13a-0f75-4e83-b0e7-747d9536587d:LOT-0000",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "0bc6e6cec9792c9d4812a3b3e76f71024766dcd388135a8752bc7c522db46a9a",
         "82dca32d36f5f4d9740d6640eacf46336544a941f7c752f6353deb224e4dd185"
@@ -2900,7 +2901,7 @@
     "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0010": {
       "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0010",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "1ba52e9313711194c9ce0c89e317dde1c5967977e1c135594110808dccf2117a",
         "479e477172af19255d8e0de5a7e68124912ecadb81b3da99bc5f4e330dc9a1cd"
@@ -2935,7 +2936,7 @@
     "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0011": {
       "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0011",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "c8c397cbdc1f72b36c90f7583287aa3d97a0938b3a016714bfec89092834c0a8",
         "8ac56b95abe807297e30edf7b89bda56c6e877c18759242d636b060e2e7942ac"
@@ -2970,7 +2971,7 @@
     "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0001": {
       "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0001",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "2adcdd0576cb14866e1c7dabd5bb2cb76061f52eae4a76354a6a5f34948566d4",
         "3f9be9c054ef07d2c5caafb0ec167590c68eab98de75d24d43e15fee39c33479"
@@ -3005,7 +3006,7 @@
     "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0002": {
       "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0002",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "2efdaa10b6e93adcddfef3ccb74e45a94f92079825844da5ae8b9faea4fa616e",
         "f6031ef193b78a303e1f883a69135d25e845e1ec99ea310a25f78d61c0e119fc"
@@ -3040,7 +3041,7 @@
     "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0003": {
       "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0003",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "ef6d864340dc8cfa366a7d42bbd5c0bdb1a5de017af21b8a7d6db2e4142e1ebc",
         "c43ea7cd2b9974c6cf53ad2ef3160f5cfc9454131d1fb3254f59c3f99b9c2c4f"
@@ -3075,7 +3076,7 @@
     "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0004": {
       "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0004",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "119849be631f7eab562ed9476d00ed7acb91693454da0bdd34a87ed0b35fd3be",
         "dd18dc880d673f9f39fd60e17b40246d0620db2d07a1932cd3682808b2bc1040"
@@ -3110,7 +3111,7 @@
     "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0006": {
       "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0006",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "980976853be8db0ceb89e362f3d58c212b36dcf47b708253242bbb3e0cffb774",
         "58cc71f8cbe9c79741f0a2aca6b678f82cc8ddc085f8e897db10c6cdf5fc72e3"
@@ -3145,7 +3146,7 @@
     "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0007": {
       "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0007",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "aed30ea74ec9723e13e4bebb031cb3ad5c01af83bd23b1f9ef846144b8938ecc",
         "307a7dfc73d95bbff54ea36dd7ae47e2d949156752612d7f81a5c6ff53a6b0da"
@@ -3180,7 +3181,7 @@
     "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0008": {
       "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0008",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "042a37a307e951306e3355763b030b6d686748669ea0368ba813ebf442c7f34a",
         "75530d7f5e71728d16ddab2f86ecc05adf9a253a18fcfe2bcc43efa3239d97b1"
@@ -3215,7 +3216,7 @@
     "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0009": {
       "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0009",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "1876dfc7493c449f6bf540239d0ad3101ce533e59d8271043b76835345b2c46e",
         "c8f269cd4826fdb56395f8d8c7451784bac79e7d8e537dd69b6fb31e0e2f14b0"
@@ -3250,7 +3251,7 @@
     "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0005": {
       "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0005",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "60b519f878fb778c8e5a0850a381aa43d6b4730cdf723cace683104f1932b30c",
         "740e8f2e7ddacbd91e9296d0b48ac44e9f8cf9e2f4b653f07409b739280bca9e"
@@ -3285,7 +3286,7 @@
     "ov:fd4d6423-1432-4812-a5a2-ee6765985bb0:LOT-0001": {
       "key": "ov:fd4d6423-1432-4812-a5a2-ee6765985bb0:LOT-0001",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "37e2912ec5ffa9bb1a3194c1976d4ada61f72d2be0f85ec67262666d9a055242",
         "d9fc38b2ec6db6aa5de61a382238c504b987a8f300ae1c7283adae20f13c1686"
@@ -3320,7 +3321,7 @@
     "ov:26013372:LOT-0000": {
       "key": "ov:26013372:LOT-0000",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "e58aec518b0e9e75c5d0933cf67c85e8a04737dc62f4b1e48bbde53967b4df83"
       ],
@@ -3353,7 +3354,7 @@
     "ov:26012286:LOT-0000": {
       "key": "ov:26012286:LOT-0000",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "0483ac837d3ef33ee7cafa73b073cb423990a95c71bb7d18f0eecf888ecf4f0f"
       ],
@@ -3386,7 +3387,7 @@
     "ov:26009212:LOT-0000": {
       "key": "ov:26009212:LOT-0000",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "ad7241a43027f037844ddae57d5011292ade8ccb74e0b8925637254b86af4b3a"
       ],
@@ -3419,7 +3420,7 @@
     "ov:7ae02cdd-f8ff-4669-b4a9-639b8c69eb5c:LOT-0000": {
       "key": "ov:7ae02cdd-f8ff-4669-b4a9-639b8c69eb5c:LOT-0000",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "319903e23a6383e1c3628519610482da9b9ebe0558ebc22272560840d71874c6",
         "b1ddf640cb968320145e2965ed82cd2080ec41412ee68c3e2f52a7ad0970cd18",
@@ -3491,7 +3492,7 @@
     "ov:481a4aa8-b6fe-4eb8-b648-5b1e780f9556:LOT-0001": {
       "key": "ov:481a4aa8-b6fe-4eb8-b648-5b1e780f9556:LOT-0001",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "c5f6cebacc9fc44e48c48b631f426ef8e1d4ef721ddf48d0eb44d33465fb5a4b",
         "ae2c8bdf5d53a8dc36975bbef54f77bb56c570bec0da55306e96d441a2a8523e"
@@ -3526,7 +3527,7 @@
     "ov:481a4aa8-b6fe-4eb8-b648-5b1e780f9556:LOT-0002": {
       "key": "ov:481a4aa8-b6fe-4eb8-b648-5b1e780f9556:LOT-0002",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "fd9962035ea769f32391a9948c67a0b7bb1c95e3f346d45e145c1e9a88a7ab3e",
         "4b6e659449f4adcd3aace4c83aa5aed1e5bfedc6a9050355dc88679831cca071"
@@ -3561,7 +3562,7 @@
     "ov:26017050:LOT-0000": {
       "key": "ov:26017050:LOT-0000",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "b15757a77f0e34c7ae17ed58756bf36ec2740980a19de72c8d0ca1d196df9bc1"
       ],
@@ -3594,7 +3595,7 @@
     "ov:9bd6ffe6-eacb-4d87-ab3d-5fb6804f0213:LOT-0001": {
       "key": "ov:9bd6ffe6-eacb-4d87-ab3d-5fb6804f0213:LOT-0001",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "9f4178a15cd6a5b4da464b9140b016bc881f367fd649fcc5cbe4a18a7c5d6451",
         "2a407f2818be4c0adb3ea82a8ca113cc78fd45b5cd0bec3015f7356a13e18b4e"
@@ -3629,7 +3630,7 @@
     "ov:9b16d008-a5dc-4cdc-b727-6cabf6c07ba1:LOT-0000": {
       "key": "ov:9b16d008-a5dc-4cdc-b727-6cabf6c07ba1:LOT-0000",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "93b411b6a97112eb4c0832eda9f610a96c63f06dd507520a38828abffd5421cd",
         "48e1e15f27c38a96b531f2bbea94603035ad4a83bd935eebec65b3d3efbc309c"
@@ -3664,7 +3665,7 @@
     "ov:1017f361-b6da-49e1-a9df-780cd8414f1d:LOT-0001": {
       "key": "ov:1017f361-b6da-49e1-a9df-780cd8414f1d:LOT-0001",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "755da439f78b5f574284da6453a69dde00ca54165b3de28a5436d011e3eeaa87",
         "fdc178ffc779b7ae308677beb34b547a40bd30a0a715d8a3df497e2dbccfff61"
@@ -3700,7 +3701,7 @@
     "ov:aa6aff4e-3bd2-4e1c-9627-86d79fe8962c:LOT-0001": {
       "key": "ov:aa6aff4e-3bd2-4e1c-9627-86d79fe8962c:LOT-0001",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "e7830cfbb56583ccc165913bbb02e478eaa66ea0159a19dc4dab766f9c526e47",
         "b23e1b67f42a66423855f1af33b03314134675adf6ac08556877a33ef7b9e2eb"
@@ -3735,7 +3736,7 @@
     "ov:26024460:LOT-0000": {
       "key": "ov:26024460:LOT-0000",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "929c47a651947fe893d54e6b6bacea9bb8e40ff0399e4fa5646c7db0744382e2"
       ],
@@ -3909,7 +3910,8 @@
       "last_seen": "2026-12-01T08:28:38.990982+01:00",
       "event_ids": [
         "9f685528dbed5a21490c6217c91b16fc988f11c255643ca2b32072e69a0516ba",
-        "ce227ffd6af0cb5326e7f76b7c421466ef4b02b4e4ca6da33b48bd9c40c6ac9f"
+        "ce227ffd6af0cb5326e7f76b7c421466ef4b02b4e4ca6da33b48bd9c40c6ac9f",
+        "2b992ccc408f87778ef35e136c923391459371d6d7c23247dd0fec9f3187bb23"
       ],
       "aliases": [
         "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7092890.html"
@@ -3932,7 +3934,7 @@
           "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26028330&lotId=LOT-0000",
           "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7092890.html#track=feed-callforbids"
         ],
-        "status": "in_feed",
+        "status": "not_in_feed",
         "version": "1",
         "source_status": "competition",
         "corrects": []
@@ -3944,7 +3946,8 @@
       "last_seen": "2026-12-01T08:28:38.990982+01:00",
       "event_ids": [
         "e7c591b4569c24ab8d53a7fee4cfc4af66f2f063f246e321a685f9551cc5507c",
-        "55fcaf9f8d74f504faa7eba84e0cd8741ba2fd550949bf35bcc09b0d01bd6801"
+        "55fcaf9f8d74f504faa7eba84e0cd8741ba2fd550949bf35bcc09b0d01bd6801",
+        "71e590045304af37f36c37a87a3998a3d9570879244291cc728b05a28312198c"
       ],
       "aliases": [
         "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7094091.html"
@@ -3967,7 +3970,7 @@
           "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26028210&lotId=LOT-0000",
           "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7094091.html#track=feed-callforbids"
         ],
-        "status": "in_feed",
+        "status": "not_in_feed",
         "version": "1",
         "source_status": "competition",
         "corrects": []
@@ -3976,10 +3979,11 @@
     "ov:2a3be38a-b0e0-46cd-b591-c514dcc046f7:LOT-0001": {
       "key": "ov:2a3be38a-b0e0-46cd-b591-c514dcc046f7:LOT-0001",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "8aaca274a7e36e72e0a7f79b60fcf90109ae336363b0a640e1ec6fee693f82de",
-        "ba5eefe9cb3daab3fa8365d101ca88490017b2d1e1d36d990674ee80692a332c"
+        "ba5eefe9cb3daab3fa8365d101ca88490017b2d1e1d36d990674ee80692a332c",
+        "0f78db507c857b516e107e64497e77081e525abe0728aadf4ce3d08f3e013669"
       ],
       "aliases": [
         "ov:2a3be38a-b0e0-46cd-b591-c514dcc046f7:LOT-0001"
@@ -3995,23 +3999,25 @@
         "location": "26388 Wilhelmshaven DE945",
         "procedure_id": "6cb53a74-6e9f-416e-960f-112b30d1aa19",
         "deadline": "2026-12-02T09:00:00+01:00",
-        "publication": "Tue, 10 Nov 2026 03:26:07 +0000",
-        "description": "Prüfen – Baustelleneinrichtung kann relevante Containerleistungen enthalten. Vergabestelle: Stadt Wilhelmshaven, FB 30 Rechtsamt, Zentrale Vergabestelle Erfüllungsort: 26388 Wilhelmshaven DE945 Angebotsfrist: 02.12.2026 09:00 Umfang der Leistung (ca.): Planungskoordination 13 Mon. BE-Plan - Fortschreibung 2 St BE-Plan - Plotten, Drucken und Liefern 2St Banwasser/ Baustrom - Koordination Logistikkoordination Flächenmanagement Beschilderung Flucht- und Rettungswege Wertstoffhof - Liefern und Einrichten, Vorhalten, Rückbau Zutrittskontroll-Container und Drehkreuz - Liefern, Aufstellen und betriebsfertiges Anschließen, Vorhalten , Rückbau Ausweiserstellung Videoüberwachung Liefern, Aufstellen und betriebsfertiges Anschließen, Vorhalten , Rückbau Bauzaun 300 m + Baumschutzzaun 234 m - Liefern, Aufstellen , Vorhalten , Rückbau Schranke Liefern, Aufstellen und betriebsfertiges Anschließen, Vorhalten , Rückbau Containeranlage Liefern, Aufstellen und betriebsfertiges Anschließen, Vorhalten Erweitern, Rückbau Bauaufzug-Liefern, Aufstellen und betriebsfertiges Anschließen, Vorhalten , Rückbau Beleuchtung Außengelände -Liefern, Aufstellen und betriebsfertiges Anschließen, Vorhalten , Rückbau Quellen: öffentlichevergabe.de, TED Suchgruppen: 2 Containeranlagen Originalbekanntmachung Originalbekanntmachung",
-        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=2a3be38a-b0e0-46cd-b591-c514dcc046f7&lotId=LOT-0001",
+        "publication": "Tue, 10 Nov 2026 00:00:00 +0000",
+        "description": "Prüfen – Baustelleneinrichtung kann relevante Containerleistungen enthalten. Vergabestelle: Stadt Wilhelmshaven, FB 30 Rechtsamt, Zentrale Vergabestelle Erfüllungsort: 26388 Wilhelmshaven DE945 Angebotsfrist: 02.12.2026 09:00 Umfang der Leistung (ca.): Planungskoordination 13 Mon. BE-Plan - Fortschreibung 2 St BE-Plan - Plotten, Drucken und Liefern 2St Banwasser/ Baustrom - Koordination Logistikkoordination Flächenmanagement Beschilderung Flucht- und Rettungswege Wertstoffhof - Liefern und Einrichten, Vorhalten, Rückbau Zutrittskontroll-Container und Drehkreuz - Liefern, Aufstellen und betriebsfertiges Anschließen, Vorhalten , Rückbau Ausweiserstellung Videoüberwachung Liefern, Aufstellen und betriebsfertiges Anschließen, Vorhalten , Rückbau Bauzaun 300 m + Baumschutzzaun 234 m - Liefern, Aufstellen , Vorhalten , Rückbau Schranke Liefern, Aufstellen und betriebsfertiges Anschließen, Vorhalten , Rückbau Containeranlage Liefern, Aufstellen und betriebsfertiges Anschließen, Vorhalten Erweitern, Rückbau Bauaufzug-Liefern, Aufstellen und betriebsfertiges Anschließen, Vorhalten , Rückbau Beleuchtung Außengelände -Liefern, Aufstellen und betriebsfertiges Anschließen, Vorhalten , Rückbau Quellen: TED Suchgruppen: 2 Containeranlagen Originalbekanntmachung",
+        "original_source": "https://ted.europa.eu/de/notice/-/detail/781559-2026",
         "sources": [
-          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=2a3be38a-b0e0-46cd-b591-c514dcc046f7&lotId=LOT-0001",
           "https://ted.europa.eu/de/notice/-/detail/781559-2026"
         ],
-        "status": "in_feed",
+        "status": "ted_only",
         "version": "01",
-        "source_status": "competition",
-        "corrects": []
+        "source_status": "Abgelaufen",
+        "corrects": [
+          "2f850761-a1f1-4974-9f01-9c0370b0379c"
+        ],
+        "rss_present": false
       }
     },
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/hessen/2026/11/002078006610.html": {
       "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/hessen/2026/11/002078006610.html",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "390326e3937e7fda2b3116b717af1ae17082d6020d3d66347f3b650d9190fbaf"
       ],
@@ -4041,7 +4047,7 @@
     "ov:6b200190-4f60-4ee9-9b25-c408a011c8db:LOT-0001": {
       "key": "ov:6b200190-4f60-4ee9-9b25-c408a011c8db:LOT-0001",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "03a11cb4b219758f79f1df841ddf4a4d0f1b5371b74927ac7e48a288f13f37bf",
         "78d94630783b4b22caac01d5feaf483fd09bf6c79310131523680ec62418fe06"
@@ -4076,7 +4082,7 @@
     "ov:534f7359-95c7-48b2-9564-4f1dc6287ec5:LOT-0000": {
       "key": "ov:534f7359-95c7-48b2-9564-4f1dc6287ec5:LOT-0000",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "1984772d4b7dac0f5d8dff4882c9ada122862bf92deae7c52432a9fc26a5a03b",
         "bf08b0236c65aa228129a4d085ac1289039e00d63f30407760123d79c911d9ce"
@@ -4111,7 +4117,7 @@
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7092486.html": {
       "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7092486.html",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "1410ced7dc0b65ed5a323fe2d94dab9f6d7b4e1d4717fb8b0eb56b67dc0a3ccc"
       ],
@@ -4141,7 +4147,7 @@
     "ov:953626b2-0fd5-40ab-8ddd-3d636fbf5a1b:LOT-0001": {
       "key": "ov:953626b2-0fd5-40ab-8ddd-3d636fbf5a1b:LOT-0001",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "a705d863ca06597480e716d6e92ec930111f090cd04beb34bba1285b9dd1d695",
         "5dd2bd29b85c8e344ca23815dec09b1e07652d7fa10bd92239c741ec57b907ba"
@@ -4176,7 +4182,7 @@
     "ov:a46776ba-82d2-47e8-83b6-cd54341f8608:LOT-0001": {
       "key": "ov:a46776ba-82d2-47e8-83b6-cd54341f8608:LOT-0001",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "6f42afd7ddc1b48df94d0d1d3e137cc218e766c83567b4d9d6fe837e9e2a7f37",
         "055ef1e02410b76cdb9e8e94b88e1e61c39f70a19136e1ce680f09b84393fd93"
@@ -4211,7 +4217,7 @@
     "ov:c494ac0a-d13e-471d-8ed2-89b7cd0bdd70:LOT-0000": {
       "key": "ov:c494ac0a-d13e-471d-8ed2-89b7cd0bdd70:LOT-0000",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "d773c8b7681783a2f6266c65ef1616aa166dd9c8cbcdff12770b867572164496",
         "82656de5fa07c68bb0df75ae9a5886390617b69d0b916ba57369034374597c97"
@@ -4246,7 +4252,7 @@
     "ov:0702e57e-931f-43b0-88e2-b54f687fafb0:LOT-0001": {
       "key": "ov:0702e57e-931f-43b0-88e2-b54f687fafb0:LOT-0001",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "fc05f0d1a4f5ca8930456e59bac17372134bdab9d5075a1a072f89624b14407c",
         "964f3bcb2bae414b042ccc0dadf76b8caf3a0f0019639204ae3451bf44cefb44"
@@ -4281,7 +4287,7 @@
     "ov:26019574:LOT-0000": {
       "key": "ov:26019574:LOT-0000",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "3e5e823806be38b1608d770e390a7fdbd1acec8ddf1f61cd3b4f105cc3a5d477"
       ],
@@ -4418,7 +4424,8 @@
       "first_seen": "2026-11-13T05:52:44Z",
       "last_seen": "2026-12-01T08:28:38.990982+01:00",
       "event_ids": [
-        "42e41108acdef243878c2ae69184013a3e4881fc30ebe85aaccb6ec44a27dee6"
+        "42e41108acdef243878c2ae69184013a3e4881fc30ebe85aaccb6ec44a27dee6",
+        "6bc222acdaa8a99cc788ebd078b2366f916ace9f25df604ab33a304170a2865d"
       ],
       "aliases": [
         "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport/2026/11/E69947548.html"
@@ -4440,7 +4447,7 @@
         "sources": [
           "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport/2026/11/E69947548.html#track=feed-callforbids"
         ],
-        "status": "in_feed"
+        "status": "not_in_feed"
       }
     },
     "ov:26032164:LOT-0000": {
@@ -4449,7 +4456,8 @@
       "last_seen": "2026-12-01T08:28:38.990982+01:00",
       "event_ids": [
         "aad1354387cf950e2c4d57598691c959db772bbe39f7617b7e2caf62dfabdbc1",
-        "085e6f0e2863bbb32a38dbe34c064c6ac6681e7ed290ba08aa946a068bb257bb"
+        "085e6f0e2863bbb32a38dbe34c064c6ac6681e7ed290ba08aa946a068bb257bb",
+        "5b0d55cd7d200ff115e496fb743520109cccccb71716088b15345c921933df3a"
       ],
       "aliases": [
         "ov:26032164:LOT-0000"
@@ -4471,7 +4479,7 @@
         "sources": [
           "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26032164&lotId=LOT-0000"
         ],
-        "status": "in_feed",
+        "status": "not_in_feed",
         "version": "2",
         "source_status": "competition",
         "corrects": [
@@ -4482,7 +4490,7 @@
     "ov:9fe424eb-8e43-47be-848a-016f66fe56cb:LOT-0001": {
       "key": "ov:9fe424eb-8e43-47be-848a-016f66fe56cb:LOT-0001",
       "first_seen": "2026-11-13T05:52:44Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "74250bcb557d439b2f367e45d8c59f17aee9d99a1515578b0ba5babb19f41ef1",
         "eb0ce95fbb61931543b7639de41c2762f77680b0476f0eea57f39c34637ecdb7"
@@ -4517,7 +4525,7 @@
     "ov:1aa87c32-db32-440b-bc68-14cc6b649ae4:LOT-0001": {
       "key": "ov:1aa87c32-db32-440b-bc68-14cc6b649ae4:LOT-0001",
       "first_seen": "2026-11-13T05:52:44Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "f279796da1b157c7e918688c716f123f06389bc2f91b893f15201ab2cb7895ad",
         "1ed385375947ec1ef4460d183002c2b7533ba847eaf89f2994db0d525242d2d8"
@@ -4552,7 +4560,7 @@
     "ov:4e29d2fe-a184-4617-a80c-61183d3d17ef:LOT-0000": {
       "key": "ov:4e29d2fe-a184-4617-a80c-61183d3d17ef:LOT-0000",
       "first_seen": "2026-11-13T05:52:44Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "dd551ee0609ba7dbfc81f50846f29c92204fdcbbf5832c918dae71d6367cb2f2",
         "2e7ed3c5f51b21b62e342d2de57417f2695550905505fd5ea855cd038f6399ec"
@@ -4588,7 +4596,7 @@
     "ov:5b64032f-0802-4c68-9d85-995276cbd586:LOT-0000": {
       "key": "ov:5b64032f-0802-4c68-9d85-995276cbd586:LOT-0000",
       "first_seen": "2026-11-13T05:52:44Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "7de47149a79c53d0d65b1c5b3f45b5b613a24f27daabd454783d35c5ef7aebe8",
         "4f9040243064ba04f1337b58375d3bfce3eec044972d245cfddfafd67995a753"
@@ -4625,7 +4633,8 @@
       "first_seen": "2026-11-14T05:43:32Z",
       "last_seen": "2026-12-01T08:28:38.990982+01:00",
       "event_ids": [
-        "762d1fabcac87c3652f10d966882b9ea2041574d4384768d40163e07a9653483"
+        "762d1fabcac87c3652f10d966882b9ea2041574d4384768d40163e07a9653483",
+        "712eb5005428bf29f1aa9b75bdfa32c86fd0f12a19c7c013930cf9cd1658bdd3"
       ],
       "aliases": [
         "ov:26033594:LOT-0000"
@@ -4647,7 +4656,7 @@
         "sources": [
           "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26033594&lotId=LOT-0000"
         ],
-        "status": "in_feed",
+        "status": "not_in_feed",
         "version": "1",
         "source_status": "competition",
         "corrects": []
@@ -4658,7 +4667,8 @@
       "first_seen": "2026-11-14T05:43:32Z",
       "last_seen": "2026-12-01T08:28:38.990982+01:00",
       "event_ids": [
-        "127f941c392ff4f236893571af7e8b00dfaf2db78cda7a351d4cff419fcdd9bd"
+        "127f941c392ff4f236893571af7e8b00dfaf2db78cda7a351d4cff419fcdd9bd",
+        "9d3e2084ab661d4d06ab6cb823ce4f3230bf56ced226416e23bf98f3446c3fb0"
       ],
       "aliases": [
         "ov:26036716:LOT-0000"
@@ -4680,7 +4690,7 @@
         "sources": [
           "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26036716&lotId=LOT-0000"
         ],
-        "status": "in_feed",
+        "status": "not_in_feed",
         "version": "1",
         "source_status": "competition",
         "corrects": []
@@ -4689,7 +4699,7 @@
     "ov:9cdcc3f1-e1cd-4571-b4f3-9d02e1155cbc:LOT-0000": {
       "key": "ov:9cdcc3f1-e1cd-4571-b4f3-9d02e1155cbc:LOT-0000",
       "first_seen": "2026-11-14T05:43:32Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "4d6449d58133ad6f723e99bca1b45a38c34a2976bb5840d98a86fc7107f35072"
       ],
@@ -4722,7 +4732,7 @@
     "ov:26037174:LOT-0000": {
       "key": "ov:26037174:LOT-0000",
       "first_seen": "2026-11-14T05:43:32Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "b90563084b75ac8e75ee47bae20cc4dad8ee5b9713db9e72dbf773490fa8f68a"
       ],
@@ -4755,7 +4765,7 @@
     "ov:26033648:LOT-0000": {
       "key": "ov:26033648:LOT-0000",
       "first_seen": "2026-11-14T05:43:32Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "54536d951fdf234693232de112347fec48b86c23ff993c3cc1a80c02d6fc6412"
       ],
@@ -4788,7 +4798,7 @@
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/11/a939ed7c-6a26-49f4-af7d-4553b4587f51.html": {
       "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/11/a939ed7c-6a26-49f4-af7d-4553b4587f51.html",
       "first_seen": "2026-11-14T05:43:32Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "eddbc6dc1fbc966f96027fcbad3e41d6fed060000665e375366e1e047994765b",
         "dd083d3137c2fd5c4d3b7793c3e6181e6be9c206d2dee868643813ad3389d2f1"
@@ -4823,7 +4833,7 @@
     "ov:cb514dd9-bf6b-44f7-ae2e-4e1bf6e7eb85:LOT-0001": {
       "key": "ov:cb514dd9-bf6b-44f7-ae2e-4e1bf6e7eb85:LOT-0001",
       "first_seen": "2026-11-14T05:43:32Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "969adf193be8daaaa9c01ce8202d89b4b962664d9fd509d8c8df43e70b2264cb",
         "ade33ec90a3fef36adfef4d540e89f3dd60ec328fa15188f81ca95dff45cef4d"
@@ -4858,7 +4868,7 @@
     "ov:66c91d10-2a39-4f68-b2c5-4bd1e999dd43:LOT-0000": {
       "key": "ov:66c91d10-2a39-4f68-b2c5-4bd1e999dd43:LOT-0000",
       "first_seen": "2026-11-14T05:43:32Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "41ccb9b1d098d19c6702a50c0be8318b1d6f291dbd2af149042b0d787ef759df",
         "32fbb84626b9c3aa365c354f0eefcb576a4a64b79eb9cdbd75b00aa282cfca45"
@@ -4893,7 +4903,7 @@
     "ov:dc147392-df33-43a8-b301-8cb7a57e9ddb:LOT-0001": {
       "key": "ov:dc147392-df33-43a8-b301-8cb7a57e9ddb:LOT-0001",
       "first_seen": "2026-11-15T05:45:49Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "4c0210257aafa83913d5aae6536ec8dd0abf072fe85c98fbd1bef2e82415cf7b",
         "bad6f0fec76760a18c9feac5bc6ff69314cd6370c9e543e21059596031923830",
@@ -4931,7 +4941,7 @@
     "ov:7a39f552-515d-4a0a-8c02-fb0b579f07c8:LOT-0001": {
       "key": "ov:7a39f552-515d-4a0a-8c02-fb0b579f07c8:LOT-0001",
       "first_seen": "2026-11-15T05:45:49Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "ff31dcb13ea6a1a8f02286cb8fe561434cf52d8144082da30dd3f7943a36003b",
         "576340a97650c985521412ffd32fd0271fcee345a4e29979849e2ffd6591887a"
@@ -4966,7 +4976,7 @@
     "ov:658b245b-31eb-4e65-877a-14dffc2dad0c:LOT-0000": {
       "key": "ov:658b245b-31eb-4e65-877a-14dffc2dad0c:LOT-0000",
       "first_seen": "2026-11-16T06:00:57Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "2308a20d3581e96d71236c0cf97700c870740d388eef326186143bee68bca275",
         "b2a5cd986cf21d119f8bca9cd8e2b7ac15cdbf639954118b7501b2e75b5e0155",
@@ -5002,7 +5012,7 @@
     "ov:7a2c535c-acf4-4c63-85fa-184260b4897f:LOT-0002": {
       "key": "ov:7a2c535c-acf4-4c63-85fa-184260b4897f:LOT-0002",
       "first_seen": "2026-11-16T06:00:57Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "0a501640470af7c6c02a71bc3a7c0d628bf4544981158b0ded382cd4ac3e479a",
         "fc7205d460478bc340c29ea26654f070f017f3a21f7836873fd66b7b9dbb07d1"
@@ -5037,7 +5047,7 @@
     "ov:26043018:LOT-0000": {
       "key": "ov:26043018:LOT-0000",
       "first_seen": "2026-11-17T05:54:50Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "84439d3a860dfa9f4a9044964e21a9b7876d56076dfd3793dc4d649d69342eba"
       ],
@@ -5139,7 +5149,7 @@
     "ov:26044154:LOT-0000": {
       "key": "ov:26044154:LOT-0000",
       "first_seen": "2026-11-18T05:56:31Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "6b22ae8dba338b3b5b74dda4f431bf46b2925dc1b6e111ddb0ec4dfe3c1c8eaf"
       ],
@@ -5172,7 +5182,7 @@
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7097819.html": {
       "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7097819.html",
       "first_seen": "2026-11-18T05:56:31Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "3e6d2e0b95d83e5e52c3defdb084ae7069096c05115e48b47f393a51f0606f65",
         "164e881e55269d712b5103be12964ec61b858a83cca36f7e4099a276e3fff51c"
@@ -5207,7 +5217,7 @@
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-gkd/2026/11/116254.html": {
       "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-gkd/2026/11/116254.html",
       "first_seen": "2026-11-18T05:56:31Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "2f7153f42596e8c0e5dd2b4f46c995bc7f9f1ac6617d8ee9c9f7a73bb4f011ee"
       ],
@@ -5237,7 +5247,7 @@
     "ov:af21dfb5-6ac7-496c-a1f6-541851313e5a:LOT-0000": {
       "key": "ov:af21dfb5-6ac7-496c-a1f6-541851313e5a:LOT-0000",
       "first_seen": "2026-11-18T05:56:31Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "a2343910c591270ab7a9fdee1012c0b9eedde335c45344062cf081b930d9b23c",
         "005430f5dd202ef8233ac7ab0fdfcee052d51eda7b88bf024b4417c74b22cf36"
@@ -5272,7 +5282,7 @@
     "ov:e409aa08-c4b6-48a8-9f84-bee8445acdb7:LOT-0001": {
       "key": "ov:e409aa08-c4b6-48a8-9f84-bee8445acdb7:LOT-0001",
       "first_seen": "2026-11-18T05:56:31Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "00714a6e99ac78c407b89d397fd2b1ccd468c565e1aa0bbd284054c8c450f272",
         "31b6584507c93978daf9e78ae80e0763b4c80005c3e3c71e250709f9f27c981c"
@@ -5307,7 +5317,7 @@
     "ov:23fdd53f-db10-4252-be29-afef59885aad:LOT-0001": {
       "key": "ov:23fdd53f-db10-4252-be29-afef59885aad:LOT-0001",
       "first_seen": "2026-11-19T05:55:36Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "128380fdc55b614cbd40379ccf9e36e234236698af47fccba12fccabeef5bdde",
         "9a8d541c5bcb5c735321174448ae7f9b61c80ec545af0272e68ee7159b666717"
@@ -5342,7 +5352,7 @@
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7099192.html": {
       "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7099192.html",
       "first_seen": "2026-11-19T05:55:36Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "b2e805c7244bced244f999ff28a08aa23f86f543198c4ec388e3c56d9fcdad9f",
         "af7a198d69dfd80a5edb4463018ca4fd702c30718357c0c2da74183a73004c4d"
@@ -5377,7 +5387,7 @@
     "ov:84fce2ca-bfda-47a4-a92d-44ec0aea50ee:LOT-0000": {
       "key": "ov:84fce2ca-bfda-47a4-a92d-44ec0aea50ee:LOT-0000",
       "first_seen": "2026-11-19T05:55:36Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "0cac73c8db56c55f8b3a6f3af47af37094bfd883e05fef4a9c6145080d172ef7",
         "c155a080aad94ce529c04a6acf60b8c45a1658c36af2611a1629a4c1a08dafa9"
@@ -5412,7 +5422,7 @@
     "ov:6b74f560-b67f-44e7-9317-699a4b1c06de:LOT-0001": {
       "key": "ov:6b74f560-b67f-44e7-9317-699a4b1c06de:LOT-0001",
       "first_seen": "2026-11-19T05:55:36Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "7fce46bbbd0792a946182f773db9bc69f4437508cdb58e8e81a8c4bc2f991a24",
         "84fb53230038a94364c61a9de2da95f87e339c44e9d668262db1a5d3dd2f5930"
@@ -5447,7 +5457,7 @@
     "ov:17db92d7-1507-498d-8f9f-30537617f33b:LOT-0000": {
       "key": "ov:17db92d7-1507-498d-8f9f-30537617f33b:LOT-0000",
       "first_seen": "2026-11-19T05:55:36Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "88ebe5de1004fbb6e62ca352666bdd5edc5acdaf6cfd606ecd8da8f574d93a61",
         "382db9a5a1422e354deaf9dd481b4f435e307363ec3d7fdbcf0953f0e569f429"
@@ -5482,7 +5492,7 @@
     "ov:cd73016f-857a-4d9f-bfb3-ab7ff7ca56d2:LOT-0001": {
       "key": "ov:cd73016f-857a-4d9f-bfb3-ab7ff7ca56d2:LOT-0001",
       "first_seen": "2026-11-19T05:55:36Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "3dab0c1f3e7ebebd29f4e726defd3095e440fc8d9ef1b998cf951723dce6e679",
         "62dceb8baac757810d75db16ba4156620bad069d4da7c307d5dc4dd80b9e5465",
@@ -5518,7 +5528,7 @@
     "ov:bd6a37bb-94f9-4a31-b137-cc159a88513f:LOT-0001": {
       "key": "ov:bd6a37bb-94f9-4a31-b137-cc159a88513f:LOT-0001",
       "first_seen": "2026-11-20T05:56:27Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "b3c4ee6e5f2dea8fb3e88d4df4d771d581c80aea2405bfffaedb14614cb0ab45",
         "d8861436d79dcb2a9b4879addf8f5a8f0b2e4b4402bd9ba13a1c498e1a5f4f77"
@@ -5553,7 +5563,7 @@
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7099112.html": {
       "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7099112.html",
       "first_seen": "2026-11-20T05:56:27Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "31aaaed9972e3da74068cf769a57ed40d7d8fa5095331a7492b7f5c333a58483",
         "3adc86f6bfc06c71d0162c71f62275cec24ce4cc7f9a43d8ed53feead62c52cc"
@@ -5588,7 +5598,7 @@
     "ov:205e2a4c-cbf5-4104-aa6b-e3e471018e5e:LOT-0001": {
       "key": "ov:205e2a4c-cbf5-4104-aa6b-e3e471018e5e:LOT-0001",
       "first_seen": "2026-11-20T05:56:27Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "b42bc5805fb8bcd3a3c107e535fddb2867e26276efc269e0dc00d1670e1fafee",
         "c8e2a787a8f3e01511c679f7b80bd360ca80118bb9b4d7bd0b38be10480bfb63"
@@ -5623,7 +5633,7 @@
     "ov:8b9e4109-00bc-462f-8d37-f5b8e745e3b7:LOT-0001": {
       "key": "ov:8b9e4109-00bc-462f-8d37-f5b8e745e3b7:LOT-0001",
       "first_seen": "2026-11-20T05:56:27Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "cbd169ba7b41a3ae777e70332b7ee24d85a54f17b5875e4653f98216e52ab238",
         "13f65d89b49cbd3c48d305a591706f2c7825569302e552ca71f67161e14be65a"
@@ -5658,7 +5668,7 @@
     "ov:f17b09ad-b024-4b0a-a68c-0aa71cb17441:LOT-0001": {
       "key": "ov:f17b09ad-b024-4b0a-a68c-0aa71cb17441:LOT-0001",
       "first_seen": "2026-11-20T05:56:27Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "7dee288560155fa5ef426c5457460f85448284e168aa24d57bf5fa8f4bb1972a",
         "3783046e52681722ca04296263fc08f5796042522eb2dda53bf15845055da158"
@@ -5693,7 +5703,7 @@
     "ov:3e78c319-55be-4152-8388-bc844ff04470:LOT-0001": {
       "key": "ov:3e78c319-55be-4152-8388-bc844ff04470:LOT-0001",
       "first_seen": "2026-11-20T05:56:27Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "6ed2bc82fd5aa285ce78fc1e95382b0c0836a704550618aa2aa971f601bf1039",
         "451ec0295efedc7af8acb31a082fcfc33aa91a56d406d78de86743db13a83f69"
@@ -5759,7 +5769,7 @@
     "ov:26067414:LOT-0000": {
       "key": "ov:26067414:LOT-0000",
       "first_seen": "2026-11-21T05:50:05Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "090e2e9c5fb176e5ad311b13205dda1c70d594305963f39def21ce9437f22416",
         "99af337edea00382fb5c2431d115de7333068e8f97d109aa18f003d68b91afb7"
@@ -5795,7 +5805,7 @@
     "ov:a199666c-bc31-4331-9380-56932af42463:LOT-0001": {
       "key": "ov:a199666c-bc31-4331-9380-56932af42463:LOT-0001",
       "first_seen": "2026-11-21T05:50:05Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "82f997905f1d2cd30e0afc60d80c2af6e6d0379d3ae20870c5e7fd7e156e44af",
         "51fc3330e73824e77ba465198e6ae7b9d0ef19c9f08730da37ff33906f8ad84b"
@@ -5830,7 +5840,7 @@
     "ov:0a86ad30-bbda-4492-9441-b1ccb350a874:LOT-0000": {
       "key": "ov:0a86ad30-bbda-4492-9441-b1ccb350a874:LOT-0000",
       "first_seen": "2026-11-21T05:50:05Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "9e7ec3c4c4f63da75c64ab07a3cd4769ebcb70cd797229058678cb56e24bef35",
         "345ae8bd639b8c9e2dabc5314f35bb8b8c4acf72bb99000ddc10c728b61666af"
@@ -5865,7 +5875,7 @@
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7102091.html": {
       "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7102091.html",
       "first_seen": "2026-11-21T05:50:05Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "9aa886fddbae2b19bfe56daf1c9bfd8804b397c6a4d79a43ef1c7ed78690d6c8",
         "3127f8c78f4d69005ab34040e44adea70356a5fe0410c6fb98069c8af3aadf3b"
@@ -5900,7 +5910,7 @@
     "ov:8a52c72b-10a1-4237-8d93-3e7a990dcf31:LOT-0001": {
       "key": "ov:8a52c72b-10a1-4237-8d93-3e7a990dcf31:LOT-0001",
       "first_seen": "2026-11-21T05:50:05Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "b1c43414927b90fb996dafa7fbabc2876bc00182218b4d76a49647bdc585ab98",
         "8712eb6d6db96216859eb127e180afe9a20cb0c1db77aa4bbddd568a4ae1ff8d"
@@ -5935,7 +5945,7 @@
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/11/bfabadb1-b2d4-4668-a2cc-321f284ebc78.html": {
       "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/11/bfabadb1-b2d4-4668-a2cc-321f284ebc78.html",
       "first_seen": "2026-11-21T05:50:05Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "d8865c09b2f7a1b3852d3c146eab383af564be08f884ece6f0a44c50cec4034f",
         "c4b1af72a47c5bea423c6f91bb0525e1c1db273a7bafa4f64657886900cd3a53",
@@ -5973,7 +5983,7 @@
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/11/8bb7b2ab-ef85-4ffe-b1ee-834cac6130e7.html": {
       "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/11/8bb7b2ab-ef85-4ffe-b1ee-834cac6130e7.html",
       "first_seen": "2026-11-21T05:50:05Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "ea330b6d30b266eeb2e6186a2bbf8693225123be4e1af88ff75eb3e92ffc1b36",
         "a7a1fd90d61a4f7f819da156108dca03779d8738b57fcd3b82a33bd45eb48a56"
@@ -6008,7 +6018,7 @@
     "ov:26071764:LOT-0000": {
       "key": "ov:26071764:LOT-0000",
       "first_seen": "2026-11-22T05:51:39Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "e3968381c12ede9e7f685d126adfeea062370eb9bde5e81f46413c6149f3f271"
       ],
@@ -6041,7 +6051,7 @@
     "ov:1d44d3e4-4daf-4a90-b648-8bf12e95683a:LOT-0001": {
       "key": "ov:1d44d3e4-4daf-4a90-b648-8bf12e95683a:LOT-0001",
       "first_seen": "2026-11-23T05:58:13Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "24ba62e475a47c6692770ee4ec5e123d71c522de7c6fb0c3d263d7b1b4b76940",
         "c07bcd3c77ed37ec5bed3e6c2050bcb872c55fdbc52611ff01180465090a99e3",
@@ -6081,7 +6091,7 @@
     "ov:cea8b49b-14c8-4757-8d90-d11dd96dd15c:LOT-0001": {
       "key": "ov:cea8b49b-14c8-4757-8d90-d11dd96dd15c:LOT-0001",
       "first_seen": "2026-11-23T05:58:13Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "efecb4f96bf368f188f7bc7b455432c6abd0dab07caab5420286c3ea667cd7bd",
         "e0235b86c2daa66ff50e8cca4d1cd80f6f4e1b43fce236cf0d81d1b13f6318a3"
@@ -6116,7 +6126,7 @@
     "ov:8063b203-dd0b-4b93-9729-21437d323f59:LOT-0001": {
       "key": "ov:8063b203-dd0b-4b93-9729-21437d323f59:LOT-0001",
       "first_seen": "2026-11-23T05:58:13Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "8ac417feaf9089a07bb7d7c25520228a746b5e9c8159e63b8250059c522b94db",
         "24f48708ec57f7502520bae49fd8d7f42d3136d0c64749628eec3fbd53870187"
@@ -6151,7 +6161,7 @@
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7104082.html": {
       "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7104082.html",
       "first_seen": "2026-11-24T05:55:09Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "8892d0faa73d641822853bdd5ca751b2f3ad08b92aef82086118022d9d5b003d",
         "beec3547663f44188cabad5ed4b0c6b6928d5c59e07befb70e27761370162df2"
@@ -6186,7 +6196,7 @@
     "ov:26074342:LOT-0000": {
       "key": "ov:26074342:LOT-0000",
       "first_seen": "2026-11-25T05:56:05Z",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "57d858aaf0f0e3fc0d1913376dffc2aaf402af8ce9ea76de5f5e9387f8d68c99"
       ],
@@ -6219,7 +6229,7 @@
     "ov:50c2a9b0-de7f-447a-ad49-8ec6eecd452a:LOT-0001": {
       "key": "ov:50c2a9b0-de7f-447a-ad49-8ec6eecd452a:LOT-0001",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "6e17bac277424a014204e4883c5039ec661aa9b76e55bbeb4acfbc6335d5d538",
         "2861d667b481479790c8e71026df9fd179f874184c7b430e953fe75d5645de57",
@@ -6257,7 +6267,7 @@
     "ov:e658a8e4-c64f-4eef-bf68-73a12323bbf6:LOT-0001": {
       "key": "ov:e658a8e4-c64f-4eef-bf68-73a12323bbf6:LOT-0001",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "97accc9aea47a350aa47da659d3b3d9141a9c6e467f4514e4ceda85b039ada09",
         "0b5a7156447cb1f2f84c9e63900492945d2ebe2ab98b7df9f37ae06d59e20da1"
@@ -6294,7 +6304,7 @@
     "ov:e658a8e4-c64f-4eef-bf68-73a12323bbf6:LOT-0002": {
       "key": "ov:e658a8e4-c64f-4eef-bf68-73a12323bbf6:LOT-0002",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "6720a94edd00ed14795a59f9d533f3de9f0b2856679c0b32164bc97a735fd626",
         "b09a5aff55438683f83fb21d6999ddf005542d2cf2cbd1aad659d40504aed0b5"
@@ -6331,7 +6341,7 @@
     "ov:e658a8e4-c64f-4eef-bf68-73a12323bbf6:LOT-0003": {
       "key": "ov:e658a8e4-c64f-4eef-bf68-73a12323bbf6:LOT-0003",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "66a5d2902fad3c3deb3e8c9a825fe05760bdb205c927605670565fd349a5be19",
         "94a5d99a0ac80a0457f6876110ceddadf02ca19c3bbbb03ffdfa58079cbca334"
@@ -6368,7 +6378,7 @@
     "ov:e658a8e4-c64f-4eef-bf68-73a12323bbf6:LOT-0004": {
       "key": "ov:e658a8e4-c64f-4eef-bf68-73a12323bbf6:LOT-0004",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "297274eeb61ac2ebdb75f9e92f8cad6e4052bf4027d46990a7b029d8bbaad306",
         "8ce1a7e804ab743aa249e6789688d474cf22977713b51cc8c3246c156cd0f9be"
@@ -6405,7 +6415,7 @@
     "ov:e658a8e4-c64f-4eef-bf68-73a12323bbf6:LOT-0005": {
       "key": "ov:e658a8e4-c64f-4eef-bf68-73a12323bbf6:LOT-0005",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "d7c93a2e806d7237d6da6506a98a0378cf5f175b7dcec2a42c1210649aa2e3da",
         "09b2051f6530e48054533bfcd41e4bbaba8c8bd3e85b58c6c83bb4a7cb145358"
@@ -6442,7 +6452,7 @@
     "ov:e658a8e4-c64f-4eef-bf68-73a12323bbf6:LOT-0006": {
       "key": "ov:e658a8e4-c64f-4eef-bf68-73a12323bbf6:LOT-0006",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "d9399d4d8fc9e2313ff762b804bf16f7f6acd51d0512d0188d2ee41e13443ac4",
         "6f64319a97906d7d1b19bc4d0f945494fb62199a7561b9f761fc68ce206f2769"
@@ -6479,7 +6489,7 @@
     "ov:e658a8e4-c64f-4eef-bf68-73a12323bbf6:LOT-0007": {
       "key": "ov:e658a8e4-c64f-4eef-bf68-73a12323bbf6:LOT-0007",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "2686609834ba530cb4d0b545e5b4b83164f1e4acc442920c45b1e937918b6f70",
         "6121bac711a371c053677cdf1963f4385f032ff76314e614821f9d7227922396"
@@ -6516,7 +6526,7 @@
     "ov:ea9923a2-00e6-45c4-b6bc-20df9fb53476:LOT-0000": {
       "key": "ov:ea9923a2-00e6-45c4-b6bc-20df9fb53476:LOT-0000",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "31160ab5ccfa8c079411bc436f20005f291a97d6c3b57a77acf06322b5c125db",
         "2b987903ac0a49bb3449c1d5353a43a999f23c1fe395c479cb5c174f1b75f8b6"
@@ -6550,7 +6560,7 @@
     "ov:23e3a1af-2e2b-4691-817f-1f80a845594d:LOT-0000": {
       "key": "ov:23e3a1af-2e2b-4691-817f-1f80a845594d:LOT-0000",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "214a7d37fce7f7ab86f141067632e70e2fe0cb07f67e6cd834bac1fa1ea2c3f5",
         "4f3bb8ba69257ab0fbb7beeb0137404a258f1b7143ff64dfd4cf7334194f1b7a"
@@ -6584,7 +6594,7 @@
     "ov:ea713167-21f1-4510-bd8b-5cc027906b4d:LOT-0000": {
       "key": "ov:ea713167-21f1-4510-bd8b-5cc027906b4d:LOT-0000",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "3a4870c6eeb0dece9d2ad6005176cd79233c4dcea4715d23b96cc7ae4febf73f",
         "f86a663d77e10c836d255fdee068312b57568c100fcb47f28866ca9b091def79"
@@ -6618,7 +6628,7 @@
     "ov:569c4c70-d0cb-4f6f-b82d-01da3b13c92e:LOT-0001": {
       "key": "ov:569c4c70-d0cb-4f6f-b82d-01da3b13c92e:LOT-0001",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "10f2a3e1d1308bfc150bbf4f60e1bbf7067fe60f77bc13a8903e47c5d30d7ff7",
         "814ae2ea43911f6c7340bb2d4cde2f529e60b92f61590b50c36ab196ae8bfbfd"
@@ -6652,7 +6662,7 @@
     "ov:6ac9a8ce-84e5-4274-874b-0bc3d659cd95:LOT-0001": {
       "key": "ov:6ac9a8ce-84e5-4274-874b-0bc3d659cd95:LOT-0001",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "a8f125f845a808e32c606c6bdb700ebf7bb6c1e55e972fe0c878a36d0ecbe417",
         "1b8d0f1a46c0824f1fdcfe75ea24854a08617069153580ac761760b66fc4feb8"
@@ -6686,7 +6696,7 @@
     "ov:f185f720-16d1-47d5-805b-97ec1f49c5f3:LOT-0000": {
       "key": "ov:f185f720-16d1-47d5-805b-97ec1f49c5f3:LOT-0000",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "1a5399678246a81c7a2973e4f58f0b63c19a5db828e2bd289efd73f8d74ad058"
       ],
@@ -6722,7 +6732,7 @@
     "ov:05776e8e-2cbc-494b-8f96-d6fce2b0048c:LOT-0001": {
       "key": "ov:05776e8e-2cbc-494b-8f96-d6fce2b0048c:LOT-0001",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "108b883807137c68db2f2d5df9263c70403d628b41e6496c7fa6e546fde15b10"
       ],
@@ -6756,7 +6766,7 @@
     "ov:8d0c9ce3-8444-4acf-9336-588f46992318:LOT-0001": {
       "key": "ov:8d0c9ce3-8444-4acf-9336-588f46992318:LOT-0001",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "ccdfa3982b06d2ec84d4815833db761580f4ba28838e44fc966c2ecc047c3e26"
       ],
@@ -6792,7 +6802,7 @@
     "ov:e048041e-0593-473f-aa49-c5e8fffef495:LOT-0001": {
       "key": "ov:e048041e-0593-473f-aa49-c5e8fffef495:LOT-0001",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "111b916dd9e2281aae181c58f8214878e0df322d5a20f6d8b49209b9808c87c4"
       ],
@@ -6828,7 +6838,7 @@
     "ov:aec6f851-74ec-4985-996e-4291639d82ba:LOT-0000": {
       "key": "ov:aec6f851-74ec-4985-996e-4291639d82ba:LOT-0000",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "82c6905d5946a0a64ac3775465519dcbc68da6e514d208e0a0a0677a22d3bae1"
       ],
@@ -6862,7 +6872,7 @@
     "ov:ec5f9dbc-e0a6-4ab7-8c87-4e9862910acb:LOT-0001": {
       "key": "ov:ec5f9dbc-e0a6-4ab7-8c87-4e9862910acb:LOT-0001",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "edbbcc981cb17aa80aeafdeed350967ffac9f202cc4beb91ed17e98a888dc57a",
         "a21b5c4a9ae46be86975735cca045f1b7722ec2a370316bea517033bc4818580"
@@ -6899,7 +6909,7 @@
     "ov:5416021e-65f5-4772-983c-f7b521099fa7:LOT-0000": {
       "key": "ov:5416021e-65f5-4772-983c-f7b521099fa7:LOT-0000",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "114056c7d6eb9d6948c62376722a9f97d8c50aee0a0c6f402d6c8522a90811ac"
       ],
@@ -6935,7 +6945,7 @@
     "ov:7a2c535c-acf4-4c63-85fa-184260b4897f:LOT-0001": {
       "key": "ov:7a2c535c-acf4-4c63-85fa-184260b4897f:LOT-0001",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "602c4613bc2c9c14bedc972abb4e68e47e93c15a85b2195708790680567dd3e1"
       ],
@@ -6969,7 +6979,7 @@
     "ov:7a2c535c-acf4-4c63-85fa-184260b4897f:LOT-0003": {
       "key": "ov:7a2c535c-acf4-4c63-85fa-184260b4897f:LOT-0003",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "1c9e25b5a50efc4f06c9f76a43d5b8224aee33aa8636adf241282852dc5f1bec"
       ],
@@ -7003,7 +7013,7 @@
     "ov:7a2c535c-acf4-4c63-85fa-184260b4897f:LOT-0004": {
       "key": "ov:7a2c535c-acf4-4c63-85fa-184260b4897f:LOT-0004",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "e32df5b14dc1dd0f26a5c1f7593328cd92522da4b7a1aaac0d84f00ddc3d3c33"
       ],
@@ -7037,7 +7047,7 @@
     "ov:18c6465f-123a-4ec9-90ff-45310d11def0:LOT-0000": {
       "key": "ov:18c6465f-123a-4ec9-90ff-45310d11def0:LOT-0000",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "069ee26a55db62f0f2090f0a46741ec94b24ad6f8c7bbbacc7fe8b14587b5535"
       ],
@@ -7073,7 +7083,7 @@
     "ov:208f75ab-a69d-4f54-85ec-891a3511993c:LOT-0000": {
       "key": "ov:208f75ab-a69d-4f54-85ec-891a3511993c:LOT-0000",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "d67e993d9919626f076282b93f9f7a95609d23616da19198457d6ee46810eb1d"
       ],
@@ -7107,9 +7117,10 @@
     "ov:4d71d25d-ca70-4dec-9a6f-1bcdc69d7155:LOT-0001": {
       "key": "ov:4d71d25d-ca70-4dec-9a6f-1bcdc69d7155:LOT-0001",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
-        "12719b6cf08ca50c9a8cd0ef841eae4db3821ca254ddcf975ef946e37b931f9e"
+        "12719b6cf08ca50c9a8cd0ef841eae4db3821ca254ddcf975ef946e37b931f9e",
+        "669fe0e14a047274abeb403ff7d758386afd7a2f05f46c3d1544d99395beec87"
       ],
       "aliases": [
         "ov:4d71d25d-ca70-4dec-9a6f-1bcdc69d7155:LOT-0001"
@@ -7125,25 +7136,25 @@
         "location": "86381 Krumbach (Schwaben) DE278",
         "procedure_id": "bbb7443b-690a-48e4-baaa-440574099287",
         "deadline": "2026-12-02T08:00:00+01:00",
-        "publication": "Wed, 25 Nov 2026 03:22:57 +0000",
-        "description": "Passend – Container-/Modulgebäude und Lieferung, Miete oder Errichtung im Titel. Vergabestelle: Stadt Krumbach (Schwaben) Erfüllungsort: 86381 Krumbach (Schwaben) DE278 Angebotsfrist: 02.12.2026 08:00 Gegenstand des Vertrags ist die Vermietung einer noch zu liefernden und zu montierenden, voll funktionsfähigen und betriebsbereiten Containeranlage als Interimsschulgebäude einschließlich der hierzu erforderlichen Planungsleistungen sowie der Rückbau und Abtransport dieser Containeranlage nach Ende der Mietzeit, jeweils für den Standort Mittelschule Krumbach, Talstraße 70, 86381 Krumbach (Schwaben). Zu den zu erbringenden Leistungen gehören insbesondere: - die Ausführungs-, Werkstatt- und Montageplanung sowie die erforderlichen Fachplanungen und Nachweise; - die Erwirkung einer vorhabenbezogenen Bauartgenehmigung (vBG, Art. 15 Abs. 2 Satz 1 Nr. 2 BayBO) für die angebotene Containeranlage, sofern keine allgemeine Bauartgenehmigung (aBG, Art. 15 Abs. 2 Satz 1 Nr. 1 BayBO) für die angebotene Bauart vorliegt. - die Lieferung und Montage einer in Teilen bis zu dreigeschossigen Containeranlage in U-Form mit insgesamt 31 Klassenzimmern, Neben- und Fachräumen, Verwaltungs- und Sanitärbereichen sowie Treppenhausmodulen; - die außenliegenden Konstruktionen (u. a. Zugangstreppen, Rampenanlagen für den barrierefreien Zugang, Glasvordach); - die vollständige Elektro- und HLS-Installation ab den in der Leistungsbeschreibung definierten Übergabepunkten; - die Baustelleneinrichtung für Montage und Rückbau, betriebsbereite Übergabe an den Auftraggeber einschließlich Einweisung und Dokumentation; - die Vermietung der Containeranlage für eine Grundmietzeit von 30 Monaten und eine ggf. erfolgende Verlängerung von 18 Monaten; - die Erhaltung des Mietgegenstands sowie deren Versicherung während der gesamten Mietzeit; - die Demontage, den Abtransport und die Rückgabe der Montagefläche nach Mietzeitende. Die Einzelheiten der geschuldeten Leistung ergeben sich abschließend aus der Leistungsbeschreibung nebst deren Anlagen sowie aus dem Vertrag. Quellen: öffentlichevergabe.de, TED Suchgruppen: 1 Miet-/Modulcontainer, 2 Containeranlagen, 4 Interimsgebäude Originalbekanntmachung Originalbekanntmachung",
-        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=4d71d25d-ca70-4dec-9a6f-1bcdc69d7155&lotId=LOT-0001",
+        "publication": "Wed, 25 Nov 2026 00:00:00 +0000",
+        "description": "Passend – Container-/Modulgebäude und Lieferung, Miete oder Errichtung im Titel. Vergabestelle: Stadt Krumbach (Schwaben) Erfüllungsort: 86381 Krumbach (Schwaben) DE278 Angebotsfrist: 02.12.2026 08:00 Gegenstand des Vertrags ist die Vermietung einer noch zu liefernden und zu montierenden, voll funktionsfähigen und betriebsbereiten Containeranlage als Interimsschulgebäude einschließlich der hierzu erforderlichen Planungsleistungen sowie der Rückbau und Abtransport dieser Containeranlage nach Ende der Mietzeit, jeweils für den Standort Mittelschule Krumbach, Talstraße 70, 86381 Krumbach (Schwaben). Zu den zu erbringenden Leistungen gehören insbesondere: - die Ausführungs-, Werkstatt- und Montageplanung sowie die erforderlichen Fachplanungen und Nachweise; - die Erwirkung einer vorhabenbezogenen Bauartgenehmigung (vBG, Art. 15 Abs. 2 Satz 1 Nr. 2 BayBO) für die angebotene Containeranlage, sofern keine allgemeine Bauartgenehmigung (aBG, Art. 15 Abs. 2 Satz 1 Nr. 1 BayBO) für die angebotene Bauart vorliegt. - die Lieferung und Montage einer in Teilen bis zu dreigeschossigen Containeranlage in U-Form mit insgesamt 31 Klassenzimmern, Neben- und Fachräumen, Verwaltungs- und Sanitärbereichen sowie Treppenhausmodulen; - die außenliegenden Konstruktionen (u. a. Zugangstreppen, Rampenanlagen für den barrierefreien Zugang, Glasvordach); - die vollständige Elektro- und HLS-Installation ab den in der Leistungsbeschreibung definierten Übergabepunkten; - die Baustelleneinrichtung für Montage und Rückbau, betriebsbereite Übergabe an den Auftraggeber einschließlich Einweisung und Dokumentation; - die Vermietung der Containeranlage für eine Grundmietzeit von 30 Monaten und eine ggf. erfolgende Verlängerung von 18 Monaten; - die Erhaltung des Mietgegenstands sowie deren Versicherung während der gesamten Mietzeit; - die Demontage, den Abtransport und die Rückgabe der Montagefläche nach Mietzeitende. Die Einzelheiten der geschuldeten Leistung ergeben sich abschließend aus der Leistungsbeschreibung nebst deren Anlagen sowie aus dem Vertrag. Quellen: TED Suchgruppen: 1 Miet-/Modulcontainer, 2 Containeranlagen, 4 Interimsgebäude Originalbekanntmachung",
+        "original_source": "https://ted.europa.eu/de/notice/-/detail/819701-2026",
         "sources": [
-          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=4d71d25d-ca70-4dec-9a6f-1bcdc69d7155&lotId=LOT-0001",
           "https://ted.europa.eu/de/notice/-/detail/819701-2026"
         ],
-        "status": "in_feed",
+        "status": "ted_only",
         "version": "01",
-        "source_status": "competition",
+        "source_status": "Abgelaufen",
         "corrects": [
           "dc147392-df33-43a8-b301-8cb7a57e9ddb"
-        ]
+        ],
+        "rss_present": false
       }
     },
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-gkd/2026/10/115781.html": {
       "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-gkd/2026/10/115781.html",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "ec7fdb9a3cfd2cf94c178bab236bcfd0893d32258e5de98b6d2337743e5cec82"
       ],
@@ -7173,7 +7184,7 @@
     "ov:54dea5c0-d83d-4069-b8fe-0d259964d60c:LOT-0001": {
       "key": "ov:54dea5c0-d83d-4069-b8fe-0d259964d60c:LOT-0001",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "abb2814bb5e57d0c776ae67a7d5211475a4a0dee698dc79a4912133e8c88527a"
       ],
@@ -7208,7 +7219,7 @@
     "ov:c9247a7a-ff97-4425-a180-c1505b76e501:LOT-0000": {
       "key": "ov:c9247a7a-ff97-4425-a180-c1505b76e501:LOT-0000",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "a572ce34a4e102a920716a50a61611d727f84d01c1a80fbf30f06facd48a3aa5"
       ],
@@ -7242,7 +7253,7 @@
     "ov:26078964:LOT-0000": {
       "key": "ov:26078964:LOT-0000",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "04e27ad6a7041fa133bdfcd764ae44634dc9dcd9923d1a29e435e5123f9f2695"
       ],
@@ -7275,7 +7286,7 @@
     "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0001": {
       "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0001",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "1e3cf804a37c58c0f2e6d1316f3441a60892872526aa658d2dd2347c7cac7420",
         "218185b05235e59f53d65dffb6c2585fa21f71c5d99a8ba0c83f5b722fb02b39"
@@ -7311,7 +7322,7 @@
     "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0002": {
       "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0002",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "92d4655d6bb1c59d95213efad80d7f0993524010e7c73225886f540420239064",
         "969901cc6057a50a31b94bd0e5facd143e9ab9feaac39f407a4485cf2c5c1994"
@@ -7347,7 +7358,7 @@
     "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0003": {
       "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0003",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "a430a436df5c171c226c1fdbf019bcd1de319159568f62deee3811947b75f2e0",
         "d648aa75b57b1a71add0f5072e93980d5f0ced98c93131bc154f142a0f267807"
@@ -7383,7 +7394,7 @@
     "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0004": {
       "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0004",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "02671ce7d6c6dcb06716ff84cc6f77dd6afe5621a960d054d3ebe48bb2161c32",
         "24822ef13c049e094bc5b2628905a58228f239c9215f28cbd4957c239e8939d0"
@@ -7419,7 +7430,7 @@
     "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0005": {
       "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0005",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "f5ff2d24d0fae674abc4c347b970d61d82aef6e4d7a45efa6e36264b43464d0b",
         "e35b2c82dca91553710a2fb5c3cbdf59fe207c274fec3ea18bb877df3f3fd4db"
@@ -7455,7 +7466,7 @@
     "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0006": {
       "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0006",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "743bdbdaa1f36dc33de825eafeb13b1fe2d8a9b9b9fd5b09ee6fc8887dee95d8",
         "19af2167cb544f206f9e280def930add73c87451784134907c78858902601f9b"
@@ -7491,7 +7502,7 @@
     "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0007": {
       "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0007",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "c50cf0833686bbbecf1c58ba06ff1f8a17de8b443cde1174be821a7b3710ae3e",
         "4bf228e6a3a509ece5655b132e77c72fda35c9667d0a6eeb08f3f995b9e4f3a9"
@@ -7527,7 +7538,7 @@
     "ov:26087516:LOT-0000": {
       "key": "ov:26087516:LOT-0000",
       "first_seen": "2026-11-29T18:57:45.932122+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "8dc3005d56e7c37326df8600da9d6edae7858bdda21da826638bc9d1fb490809"
       ],
@@ -7561,7 +7572,7 @@
     "ov:5eaca486-bc52-4953-89a2-03ed20986f6a:LOT-0000": {
       "key": "ov:5eaca486-bc52-4953-89a2-03ed20986f6a:LOT-0000",
       "first_seen": "2026-11-29T18:57:45.932122+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "1d7407ae49160333873fd126ab30f6c5183e5d7c97ef949f4f68831d378e7325"
       ],
@@ -7597,7 +7608,7 @@
     "ov:1fe4daf3-e51d-4464-bc58-7b12e22c6832:LOT-0000": {
       "key": "ov:1fe4daf3-e51d-4464-bc58-7b12e22c6832:LOT-0000",
       "first_seen": "2026-11-29T18:57:45.932122+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "7b492a9bf846014096fa1e9c31af4d22323f502b13d1416476113cdbefa75a2d"
       ],
@@ -7632,7 +7643,7 @@
     "ov:ca59273a-6a20-45ea-9b61-5b3df8915e51:LOT-0001": {
       "key": "ov:ca59273a-6a20-45ea-9b61-5b3df8915e51:LOT-0001",
       "first_seen": "2026-11-29T18:57:45.932122+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "e5812fe223d90c255987a0044de3c52091fbbcbc85b458478ef2a396ea3e3e38"
       ],
@@ -7666,7 +7677,7 @@
     "ov:ecd751de-4576-4d4c-b5f4-39e26d3144d4:LOT-0001": {
       "key": "ov:ecd751de-4576-4d4c-b5f4-39e26d3144d4:LOT-0001",
       "first_seen": "2026-11-30T07:29:00.597511+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "96d186068b5e38cd68ac83941b8ffed114a80df668b960052dfef838590a2520",
         "47b98e90ae1e574fd0f4c331d104a53cda9241478193d9ebe000ac3cb2fc3b10"
@@ -7703,7 +7714,7 @@
     "ov:a721bf82-7c09-4544-bbfd-73bc03480760:LOT-0000": {
       "key": "ov:a721bf82-7c09-4544-bbfd-73bc03480760:LOT-0000",
       "first_seen": "2026-11-30T07:29:00.597511+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "9a9ee3eb7eca22b55320a2347b3990617e3e0df622a9bd46a91def1aedff5763",
         "e453af7265f372d31c57a678e8e88e71d024cd2271f564a014fb434e01a7d50a"
@@ -7738,7 +7749,7 @@
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/910858.html": {
       "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/910858.html",
       "first_seen": "2026-12-01T08:28:38.990982+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "f0ee358c59e48ab736dd4f3ab9df87a83b24533a1f959db70e91e0d46462c313"
       ],
@@ -7768,37 +7779,42 @@
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7110384.html": {
       "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7110384.html",
       "first_seen": "2026-12-01T08:28:38.990982+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
-        "8549709c84658c22f9d84bdcf07839499d0a95df6426a8c5f0d11d41b4b43862"
+        "8549709c84658c22f9d84bdcf07839499d0a95df6426a8c5f0d11d41b4b43862",
+        "ea0a546df53d8ad1a9f995e1851033fbc31e9c0eac9f0779abf2d423da0d1659"
       ],
       "aliases": [
         "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7110384.html"
       ],
       "current": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7110384.html",
-        "notice_id": null,
-        "lot_id": null,
+        "notice_id": "26097128",
+        "lot_id": "LOT-0000",
         "rss_guid": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7110384.html",
         "title": "Fernleitung Auer Ring 11.BA",
         "rating": "Prüfen",
         "buyer": "Zweckverband Wasserwerke Westerzgebirge",
-        "location": "08280 Aue-Bad Schlema",
+        "location": "08280 Aue-Bad Schlema DED",
         "procedure_id": null,
-        "deadline": "18.12.2026 10:00",
-        "publication": "Mon, 30 Nov 2026 12:14:06 +0100",
-        "description": "Prüfen – Treffer aus den bestehenden service.bund.de-Suchfeeds. Vergabestelle: Zweckverband Wasserwerke Westerzgebirge Erfüllungsort: 08280 Aue-Bad Schlema Angebotsfrist: 18.12.2026 10:00 Erfüllungsort: 08280 Aue-Bad Schlema Vergabestelle: Zweckverband Wasserwerke Westerzgebirge Angebotsfrist: 18.12.2026 10:00 Veröffentlichungsende: 18.12.2026 10:00 Quellen: service.bund.de Suchgruppen: service.bund.de Originalbekanntmachung",
-        "original_source": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7110384.html#track=feed-callforbids",
+        "deadline": "2026-12-18T10:00:00+01:00",
+        "publication": "Tue, 01 Dec 2026 07:01:01 +0000",
+        "description": "Prüfen – Suchbegriff oder CPV passt; konkrete Raumcontainerleistung muss geprüft werden. Vergabestelle: Zweckverband Wasserwerke Westerzgebirge Erfüllungsort: 08280 Aue-Bad Schlema DED Angebotsfrist: 18.12.2026 10:00 a) Auftraggeber: Offizielle Bezeichnung: Zweckverband Wasserwerke Westerzgebirge; Straße, Hausnummer: Am Wasserwerk 14; Postleitzahl: 08340; Ort: Schwarzenberg; Land: DE; E-Mail: vergabe@wasserwerke.net b) Vergabeart: Öffentliche Ausschreibung c) Angebote können nur elektronisch abgegeben werden. d) Art des Auftrages: Bauvertrag als Einheitspreisvertrag e) Ort(e) der Ausführung: Offizielle Bezeichnung: Fernleitung Auer Ring 11.BA Kohlweg bis Muldenquerung; Straße, Hausnummer: Bockauer Talstraße; Postleitzahl: 08280; Ort: Aue-Bad Schlema ; Land: DE f) Art und Umfang der Leistung: • Titel 1 Besondere Leistungen: o Baustelleneinrichtung und -räumung, Bürowagen, Sanitärcontainer o Absperrschranken, Baustellenschild. o SiGeKo, Beweissicherung o Bestandsdokumentation • Titel 2 Verlegung TW-Fernleitung und Umverlegungen: o ca. 245 m Leitungsgraben DN 400 GGG (Tiefe 2,25–2,75 m o ca. 115 m Grabenverbreiterung (Doppelgraben) für Mitverlegung PE-HD da 280 o Bodenaustausch; Sperrriegel o Felsausbruch o ca. 245 m duktile Gussrohre DN 400 GGG PN 25 (BLS®/VRS®-T) o Formstücke MMK, MK, EU, GL o ca. 250 m Kabelschutzrohr PE-HD da 50 × 4,6 mm o CO2-Behandlung, Vakuum-Vorprüfung, Innendruckprüfung, Spülung und Desinfektion o Rückbau ca. 245 m Bestandsleitung DN 500 St/GGG o ca. 115 m PE 100-RC da 280 × 25,4 mm (SDR 11, PN 16), Ortungsdraht, Warnband o Rückbau von 115 m Stahlrohr bis DN 250 o ca. 150 m temporäre Interimsversorgung d 150 o Ausbau Schieberkreuz B 283 o Schieberkreuz Mulde:  2× T-Stück DN 400/80 PN 25 (BL 900 mm)  2× FF-Stück DN 400 (BL 200 mm)  1× doppelexzentrische Absperrklappe DN 400 PN 25  2× T-Stück DN 80/80  2× FF-Stück DN 80 (BL 450 mm)  5× Flanschkugelhahn DN 80 PN 25/40 (BL 280 mm)  Stahlkern-Flachdichtungen, 6× Teleskop-Einbaugarnitur, 6× starre (nicht höhenverstellbare) Straßenkappe Kl. D 400 in Pflasterfläche sowie Hinweisschildern. o 15 m Stahlbeton-Muffenrohr DN 500 2,50 m Tiefe inkl. Verbau o Auslaufbauwerk Steinsatz aus Wasserbausteinen • Titel 3 Zusatzleistungen im jeweiligen Abschnitt: o 500 m2 Rodung o Teilabbruch des Unteren und des Oberen Schachtes aus Stahlbeton o Abbruch Widerlager o Beräumen Stahlschutzrohrs DN 1000 und Einziehen von 12 m Medienrohr DN 400 o Neubau Widerlager o 20 m Steilhang-Zulage (ca. 60 % Neigung) o Querung B 283 o Doppelgleitschienenverbau > 3,50 m bis 6,20 m Tiefe o Nass-Kernbohrungen Ø 500 mm/Ø 400 mm) o 25 m3 Magerbetonverfüllung o 125 m Steilhang-Zulage (35 % – 42 % Neigung) o 30 m2 Großblocksteinmauer aufnehmen o 40 m Baustraße o 100 m2 Granitkleinpflaster aufnehmen und neu in Bögen/Schuppen verlegen o 500 m2 Gelände beräumen, Oberboden abtragen und wieder andecken o 500 m2 Asphaltdeckschicht fräsen, reinigen, Asphaltdeckschicht AC 11 D S (4 cm) herstellen o 1.000 m2 Gelände herrichten • Titel 4 Entsorgungskosten: o 200 t Stahlbeton bis Z 2 (ASN 17 01 01) o Bausubstanzgemische, Stahlschrott o 1.000 t überschüssigem und nicht wiedereinbaufähigem Bodenaushub (EBV BM-F2 / BM-F3 / DK I). g) Es werden keine Planungsleistungen gefordert h) Aufteilung in mehrere Lose: nein i) Ausführungsfristen: Beginn: 30.03.2027, Ende: 12.11.2027 j) Gegebenenfalls Angaben nach § 8 Absatz 2 Nummer 3 zur Nichtzulassung von Nebenangeboten: Entfällt, da Nebenangebote zugelassen sind. k) Gegebenenfalls Angaben nach § 8 Absatz 2 Nummer 4 zur Nichtzulassung der Abgabe mehrerer Hauptangebote: Die Abgabe mehrerer Hauptangebote ist nicht zugelassen. Die Abgabe mehrerer Hauptangebote ist nicht zugelassen. l) Stelle, bei der die Vergabeunterlagen angefordert werden können: Die Vergabeunterlagen werden auf der Vergabeplattform evergabe.de bereitgestellt. Ein unentgeltlicher Abruf ohne Registrierung ist möglich unter https://www.evergabe.de/unterlagen/3489883/zustellweg-auswaehlen. m) Kosten für Vervielfältigungen der Vergabeunterlagen: entfällt n) entfällt o) Frist für den Eingang der Angebote: 18.12.2026, 10:00 Uhr; Bindefrist: 19.03.2027 p) Elektronische Angebote sind auf der Vergabeplattform evergabe.de abzugeben. q) Angebote sind abzufassen in: Deutsch r) Zuschlagskriterien, sofern diese nicht in den Vergabeunterlagen genannt werden und gegebenenfalls deren Gewichtung: Die Zuschlagskriterien sind in den Vergabeunterlagen genannt. s) Eröffnungstermin: Datum: 18.12.2026, 10:00 Uhr; Ort: Schwarzenberg; Personen, die anwesend sein dürfen: Eine Abgabe des Angebotes ist nur in elektronischer Form möglich. Die Öffnung der Angebote wird von mindestens zwei Vertretern des Auftraggebers nach Ablauf der Angebotsfrist durchgeführt. t) Sicherheiten: Der Auftraggeber darf als Sicherheit 5% der Auftragssumme für die vertragsgemäße Erfüllung der Leistungen bis zur Abnahme sowie 3% der Bruttoabrechnungssumme für die vertragliche Erfüllung der Gewährleistung auf die Dauer von 4 Jahren, beginnend mit der Abnahme der Bauleistung, einbehalten. Der Einbehalt darf vom Auftragnehmer gegen Übergabe einer unbedingten, unbefristeten, unwiderruflichen, selbstschuldnerischen Bankbürgschaft eines in Deutschland zugelassenen Kreditversicherers oder Kreditinstitutes abgelöst werden. Vertragsstrafe: 0,15 % der Auftragssumme bei Überschreitung der Ausführungsfrist; bei Einzelfristen je 0,15 % der Auftragssumme. Die Vertragsstrafe wird auf insgesamt 5 % der Auftragssumme begrenzt. u) Finanzierungs- und Zahlungsbedingungen: Zahlungen richten sich nach § 16 VOB/B und den Besonderen Vertragsbedingungen v) Rechtsform einer Bietergemeinschaft: gesamtschuldnerisch haftend mit bevollmächtigtem Vertreter w) Verlangte Nachweise für die Beurteilung der Eignung: Präqualifizierte Unternehmen führen den Nachweis der Eignung durch den Eintrag in die Liste des Vereins für die Präqualifikation von Bauunternehmen (Präqualifikationsverzeichnis). Bei Einsatz von Nachunternehmen ist auf Verlangen nachzuweisen, dass die vorgesehenen Nachunternehmen präqualifiziert sind oder die Voraussetzung für die Präqualifikation erfüllen. Nicht präqualifizierte Unternehmen haben zum Nachweis der Eignung mit dem Angebot das ausgefüllte Formblatt „Eigenerklärung zur Eignung“ vorzulegen. Bei Einsatz von Nachunternehmen sind die Eigenerklärungen auch für die vorgesehenen Nachunternehmen abzugeben, es sei denn, die Nachunternehmen sind präqualifiziert. In diesem Fall reicht die Angabe der Nummer, unter der die Nachunternehmen in der Liste des Vereins für die Präqualifikation von Bauunternehmen (Präqualifikationsverzeichnis) geführt werden. Gelangt das Angebot in die engere Wahl, sind die Eigenerklärungen (auch die der Nachunternehmen) durch Vorlage der in der „Eigenerklärung zur Eignung“ genannten Bescheinigungen zuständiger Stellen zu bestätigen. Das Formblatt 124 „Eigenerklärung zur Eignung“ ist beim Ausschreibenden erhältlich. Darüber hinaus hat der Bieter zum Nachweis seiner Fachkunde folgende Angaben gemäß § 6 Abs. 3 Nr. 3 VOB/A zu machen: - Die Anforderungen vom DVGW mit Nachweis der DVGW-GW 301 Gruppe W2 für Gusseisen und PE arbeiten. Sollten Leistungen des Leistungsbildes von Nachunternehmern ausgeführt werden, so sind die entsprechenden zusätzlichen Nachweise auch für die Nachunternehmer zu erbringen. Firmen, die diese Nachweise nicht vorlegen, werden vom Wettbewerb ausgeschlossen. Bieter müssen vor Auftragsvergabe und während der Werkleistung die erforderliche Qualifikation (Fachkunde, Leistungsfähigkeit und Zuverlässigkeit) nachweisen. x) Vergabenachprüfstelle: Offizielle Bezeichnung: gemäß VOB/A §21, Landratsamt Erzgebirgskreis, Paulus-Jenisius-Str. 24, 09456 Annaberg-Buchholz; ; Bereich/Abteilung: gemäß Sächs. Vergabe G § 8 nach erfolgter Vorabstimmung und Rüge beim AG Landesdirektion Sachsen; Straße, Hausnummer: Altchemnitzer Straße 41; Postleitzahl: 09120; Ort: Chemnitz ; Land: DE Abbruch/ Rückbau,Straßenbau,Trinkwasserleitungen,Entsorgung von Abbruchmaterialien Quellen: öffentlichevergabe.de, service.bund.de Suchgruppen: 2 Containeranlagen Originalbekanntmachung Originalbekanntmachung",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26097128&lotId=LOT-0000",
         "sources": [
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26097128&lotId=LOT-0000",
           "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7110384.html#track=feed-callforbids"
         ],
-        "status": "in_feed"
+        "status": "in_feed",
+        "version": "1",
+        "source_status": "competition",
+        "corrects": []
       }
     },
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a0f78b19f3-48ed31b5521e51b1.html": {
       "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a0f78b19f3-48ed31b5521e51b1.html",
       "first_seen": "2026-12-01T08:28:38.990982+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "a7dae1c68136140203ce1ccd2938e36c43796fbe011dab89edf675e083090158"
       ],
@@ -7828,7 +7844,7 @@
     "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0001": {
       "key": "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0001",
       "first_seen": "2026-12-01T08:28:38.990982+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "8e7a7d84bc9a2f7b80d0145ce24ad22ff3951741a2b146e1f515347d3d42cc22"
       ],
@@ -7861,7 +7877,7 @@
     "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0002": {
       "key": "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0002",
       "first_seen": "2026-12-01T08:28:38.990982+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "0cd5d225ef1921bb8acd40cdb8643e7365c051fb7767e8443996681b4c8877c8"
       ],
@@ -7894,7 +7910,7 @@
     "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0003": {
       "key": "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0003",
       "first_seen": "2026-12-01T08:28:38.990982+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "bae069b555bbc46f057a9b5c0b16c72b35b3589108a3ea2b62c0c895f5fe3009"
       ],
@@ -7927,7 +7943,7 @@
     "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0004": {
       "key": "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0004",
       "first_seen": "2026-12-01T08:28:38.990982+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "6183c64aa212bddae559f65990c1d6c63d070914392b1c04d1e371590b72fbdf"
       ],
@@ -7960,7 +7976,7 @@
     "ov:22a17ab9-005c-4467-8353-5789c24dfcdd:LOT-0001": {
       "key": "ov:22a17ab9-005c-4467-8353-5789c24dfcdd:LOT-0001",
       "first_seen": "2026-12-01T08:28:38.990982+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "783e51ba2bf3502d168147cefbd533694bcd98fdedb55cf274a66de80a593473"
       ],
@@ -7995,7 +8011,7 @@
     "ov:a7704a9e-70d1-4597-8d5f-f87a0d5a7c17:LOT-0001": {
       "key": "ov:a7704a9e-70d1-4597-8d5f-f87a0d5a7c17:LOT-0001",
       "first_seen": "2026-12-01T08:28:38.990982+01:00",
-      "last_seen": "2026-12-01T08:28:38.990982+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
       "event_ids": [
         "ace1dfbc8036ac0113389b76b0cf2d2bc74c3f997018cd819ff256a68350dd8e"
       ],
@@ -8024,6 +8040,142 @@
         "source_status": "Aktuell",
         "corrects": [],
         "rss_present": false
+      }
+    },
+    "ov:db5e7c90-b3ec-4379-8cd9-11fa284775e1:LOT-0001": {
+      "key": "ov:db5e7c90-b3ec-4379-8cd9-11fa284775e1:LOT-0001",
+      "first_seen": "2026-12-02T11:54:28.353576+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
+      "event_ids": [
+        "38d272206126ff2d540c28f8324deab28d0e71d4e6db4d9471acfc3c31054449"
+      ],
+      "aliases": [
+        "ov:db5e7c90-b3ec-4379-8cd9-11fa284775e1:LOT-0001"
+      ],
+      "current": {
+        "key": "ov:db5e7c90-b3ec-4379-8cd9-11fa284775e1:LOT-0001",
+        "notice_id": "db5e7c90-b3ec-4379-8cd9-11fa284775e1",
+        "lot_id": "LOT-0001",
+        "rss_guid": "ov:db5e7c90-b3ec-4379-8cd9-11fa284775e1:LOT-0001",
+        "title": "Miete einer Containeranlage",
+        "rating": "Passend",
+        "buyer": "Gemeinde Zetel",
+        "location": "26340 Zetel DE94A",
+        "procedure_id": "b1000000-c0de-4000-a000-00d463484830",
+        "deadline": "2026-12-17T08:00:00+01:00",
+        "publication": "Tue, 01 Dec 2026 03:22:14 +0000",
+        "description": "Passend – Container-/Modulgebäude und Lieferung, Miete oder Errichtung im Titel. Vergabestelle: Gemeinde Zetel Erfüllungsort: 26340 Zetel DE94A Angebotsfrist: 17.12.2026 08:00 Gegenstand ist die Anmietung, Lieferung, Montage und der spätere Rückbau zweier mobiler Containeranlagen für die Grundschule Zetel über ca. 18 Monate während der Schulsanierung. Die Leistung umfasst insgesamt 30 Raumcontainer: C Containeranlage 1 12 Container mit zwei Klassenräumen, Flur und Sanitärräumen ● (Außenmaße ca. 24,50 m × 12,85 m × 2,90 m; lichte Raumhöhe mind. 2,50 m) ● Containeranlage 2 18 Container mit vier Klassenräumen samt Flur. ● (Außenmaße ca. 22,10 m × 12,15 m × 2,90 m; lichte Raumhöhe mind. 2,50 m) Die schlüsselfertige Bereitstellung beinhaltet Klimatechnik, Elektroheizung, EDV-Netzwerk, Sicherheitsbeleuchtung, vernetzte Rauchmelder, äußeren Blitzschutz sowie barrierefreie Rampen, Treppenpodeste und Fundamentausgleiche. Quellen: öffentlichevergabe.de, TED Suchgruppen: 2 Containeranlagen, 5 CPV 442111 Originalbekanntmachung Originalbekanntmachung",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=db5e7c90-b3ec-4379-8cd9-11fa284775e1&lotId=LOT-0001",
+        "sources": [
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=db5e7c90-b3ec-4379-8cd9-11fa284775e1&lotId=LOT-0001",
+          "https://ted.europa.eu/de/notice/-/detail/833013-2026"
+        ],
+        "status": "in_feed",
+        "version": "01",
+        "source_status": "competition",
+        "corrects": [
+          "803369"
+        ]
+      }
+    },
+    "ov:26097586:LOT-0000": {
+      "key": "ov:26097586:LOT-0000",
+      "first_seen": "2026-12-02T11:54:28.353576+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
+      "event_ids": [
+        "b2c77292af8c21a502cbbf5009c9e146b74918cc39fb7cc13860a32e94618de5"
+      ],
+      "aliases": [
+        "ov:26097586:LOT-0000"
+      ],
+      "current": {
+        "key": "ov:26097586:LOT-0000",
+        "notice_id": "26097586",
+        "lot_id": "LOT-0000",
+        "rss_guid": "ov:26097586:LOT-0000",
+        "title": "Container Zulassung",
+        "rating": "Prüfen",
+        "buyer": "Der Kreisausschuss, Hochbau- und Liegenschaftsamt",
+        "location": "65719 Hofheim am Taunus DE7",
+        "procedure_id": null,
+        "deadline": "2026-12-15T10:00:00+01:00",
+        "publication": "Tue, 01 Dec 2026 07:00:27 +0000",
+        "description": "Prüfen – Suchbegriff oder CPV passt; konkrete Raumcontainerleistung muss geprüft werden. Vergabestelle: Der Kreisausschuss, Hochbau- und Liegenschaftsamt Erfüllungsort: 65719 Hofheim am Taunus DE7 Angebotsfrist: 15.12.2026 10:00 Container Zulassung Quellen: öffentlichevergabe.de Suchgruppen: 5 CPV 442111 Originalbekanntmachung",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26097586&lotId=LOT-0000",
+        "sources": [
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26097586&lotId=LOT-0000"
+        ],
+        "status": "in_feed",
+        "version": "1",
+        "source_status": "competition",
+        "corrects": []
+      }
+    },
+    "ov:26097578:LOT-0000": {
+      "key": "ov:26097578:LOT-0000",
+      "first_seen": "2026-12-02T11:54:28.353576+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
+      "event_ids": [
+        "3c1ceca49b16f476a64368c45226cf3b2ebec6ceab28ca9d0d37d1ac41a105a7"
+      ],
+      "aliases": [
+        "ov:26097578:LOT-0000"
+      ],
+      "current": {
+        "key": "ov:26097578:LOT-0000",
+        "notice_id": "26097578",
+        "lot_id": "LOT-0000",
+        "rss_guid": "ov:26097578:LOT-0000",
+        "title": "Plasmagefäß-Kabinen",
+        "rating": "Prüfen",
+        "buyer": "Max-Planck-Institut für Plasmaphysik TI Greifswald",
+        "location": "17491 Greifswald DE8",
+        "procedure_id": null,
+        "deadline": "2027-01-07T10:00:00+01:00",
+        "publication": "Tue, 01 Dec 2026 07:00:41 +0000",
+        "description": "Prüfen – Suchbegriff oder CPV passt; konkrete Raumcontainerleistung muss geprüft werden. Vergabestelle: Max-Planck-Institut für Plasmaphysik TI Greifswald Erfüllungsort: 17491 Greifswald DE8 Angebotsfrist: 07.01.2027 10:00 Plasmagefäß-Kabinen Quellen: öffentlichevergabe.de Suchgruppen: 5 CPV 442111 Originalbekanntmachung",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26097578&lotId=LOT-0000",
+        "sources": [
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26097578&lotId=LOT-0000"
+        ],
+        "status": "in_feed",
+        "version": "1",
+        "source_status": "competition",
+        "corrects": []
+      }
+    },
+    "ov:7ae36f71-dbff-4262-accf-23926dafeb13:LOT-0000": {
+      "key": "ov:7ae36f71-dbff-4262-accf-23926dafeb13:LOT-0000",
+      "first_seen": "2026-12-02T11:54:28.353576+01:00",
+      "last_seen": "2026-12-02T11:54:28.353576+01:00",
+      "event_ids": [
+        "05b4b7f493ab28320bdee4306759cc5affc4c2e9d11bc3fb87104f8404baecd1"
+      ],
+      "aliases": [
+        "ov:7ae36f71-dbff-4262-accf-23926dafeb13:LOT-0000"
+      ],
+      "current": {
+        "key": "ov:7ae36f71-dbff-4262-accf-23926dafeb13:LOT-0000",
+        "notice_id": "7ae36f71-dbff-4262-accf-23926dafeb13",
+        "lot_id": "LOT-0000",
+        "rss_guid": "ov:7ae36f71-dbff-4262-accf-23926dafeb13:LOT-0000",
+        "title": "Interim 2 MRE als Miete",
+        "rating": "Prüfen",
+        "buyer": "Landeshauptstadt München, Baureferat",
+        "location": "80637 München DE212",
+        "procedure_id": "501ee85c-e3f2-4f90-9186-bc7b64b4312f",
+        "deadline": "2027-01-12T12:00:00+01:00",
+        "publication": "Tue, 01 Dec 2026 03:26:18 +0000",
+        "description": "Prüfen – Suchbegriff oder CPV passt; konkrete Raumcontainerleistung muss geprüft werden. Vergabestelle: Landeshauptstadt München, Baureferat Erfüllungsort: 80637 München DE212 Angebotsfrist: 12.01.2027 12:00 2-geschossige Containeranlage aus 12 Containern: 8 Stück ca. 6,00 m x 2,50 m x 3,00 m und 4 Stück ca. 5,00 m x 2,50 m x 3,00 m Quellen: öffentlichevergabe.de, TED Suchgruppen: 1 Miet-/Modulcontainer, 2 Containeranlagen, 4 Interimsgebäude Originalbekanntmachung Originalbekanntmachung",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=7ae36f71-dbff-4262-accf-23926dafeb13&lotId=LOT-0000",
+        "sources": [
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=7ae36f71-dbff-4262-accf-23926dafeb13&lotId=LOT-0000",
+          "https://ted.europa.eu/de/notice/-/detail/834882-2026"
+        ],
+        "status": "in_feed",
+        "version": "01",
+        "source_status": "competition",
+        "corrects": []
       }
     }
   },
@@ -31275,6 +31427,837 @@
       "report_required": false,
       "reported_at": null,
       "receipt_id": null
+    },
+    {
+      "id": "38d272206126ff2d540c28f8324deab28d0e71d4e6db4d9471acfc3c31054449",
+      "key": "ov:db5e7c90-b3ec-4379-8cd9-11fa284775e1:LOT-0001",
+      "kind": "correction",
+      "observed_at": "2026-12-02T11:54:28.353576+01:00",
+      "day": "2026-12-02",
+      "snapshot_id": "feed:dc3ff2493c3925b83de47e6af3d5d2ad5aa8e1c1fac50e508015a2e9fd8ee992",
+      "changed_fields": [
+        "buyer",
+        "corrects",
+        "deadline",
+        "description",
+        "key",
+        "location",
+        "lot_id",
+        "notice_id",
+        "original_source",
+        "procedure_id",
+        "publication",
+        "rating",
+        "rss_guid",
+        "source_status",
+        "sources",
+        "status",
+        "title",
+        "version"
+      ],
+      "before": null,
+      "after": {
+        "key": "ov:db5e7c90-b3ec-4379-8cd9-11fa284775e1:LOT-0001",
+        "notice_id": "db5e7c90-b3ec-4379-8cd9-11fa284775e1",
+        "lot_id": "LOT-0001",
+        "rss_guid": "ov:db5e7c90-b3ec-4379-8cd9-11fa284775e1:LOT-0001",
+        "title": "Miete einer Containeranlage",
+        "rating": "Passend",
+        "buyer": "Gemeinde Zetel",
+        "location": "26340 Zetel DE94A",
+        "procedure_id": "b1000000-c0de-4000-a000-00d463484830",
+        "deadline": "2026-12-17T08:00:00+01:00",
+        "publication": "Tue, 01 Dec 2026 03:22:14 +0000",
+        "description": "Passend – Container-/Modulgebäude und Lieferung, Miete oder Errichtung im Titel. Vergabestelle: Gemeinde Zetel Erfüllungsort: 26340 Zetel DE94A Angebotsfrist: 17.12.2026 08:00 Gegenstand ist die Anmietung, Lieferung, Montage und der spätere Rückbau zweier mobiler Containeranlagen für die Grundschule Zetel über ca. 18 Monate während der Schulsanierung. Die Leistung umfasst insgesamt 30 Raumcontainer: C Containeranlage 1 12 Container mit zwei Klassenräumen, Flur und Sanitärräumen ● (Außenmaße ca. 24,50 m × 12,85 m × 2,90 m; lichte Raumhöhe mind. 2,50 m) ● Containeranlage 2 18 Container mit vier Klassenräumen samt Flur. ● (Außenmaße ca. 22,10 m × 12,15 m × 2,90 m; lichte Raumhöhe mind. 2,50 m) Die schlüsselfertige Bereitstellung beinhaltet Klimatechnik, Elektroheizung, EDV-Netzwerk, Sicherheitsbeleuchtung, vernetzte Rauchmelder, äußeren Blitzschutz sowie barrierefreie Rampen, Treppenpodeste und Fundamentausgleiche. Quellen: öffentlichevergabe.de, TED Suchgruppen: 2 Containeranlagen, 5 CPV 442111 Originalbekanntmachung Originalbekanntmachung",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=db5e7c90-b3ec-4379-8cd9-11fa284775e1&lotId=LOT-0001",
+        "sources": [
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=db5e7c90-b3ec-4379-8cd9-11fa284775e1&lotId=LOT-0001",
+          "https://ted.europa.eu/de/notice/-/detail/833013-2026"
+        ],
+        "status": "in_feed",
+        "version": "01",
+        "source_status": "competition",
+        "corrects": [
+          "803369"
+        ]
+      },
+      "report_required": true,
+      "reported_at": null,
+      "receipt_id": null
+    },
+    {
+      "id": "b2c77292af8c21a502cbbf5009c9e146b74918cc39fb7cc13860a32e94618de5",
+      "key": "ov:26097586:LOT-0000",
+      "kind": "new",
+      "observed_at": "2026-12-02T11:54:28.353576+01:00",
+      "day": "2026-12-02",
+      "snapshot_id": "feed:dc3ff2493c3925b83de47e6af3d5d2ad5aa8e1c1fac50e508015a2e9fd8ee992",
+      "changed_fields": [
+        "buyer",
+        "corrects",
+        "deadline",
+        "description",
+        "key",
+        "location",
+        "lot_id",
+        "notice_id",
+        "original_source",
+        "publication",
+        "rating",
+        "rss_guid",
+        "source_status",
+        "sources",
+        "status",
+        "title",
+        "version"
+      ],
+      "before": null,
+      "after": {
+        "key": "ov:26097586:LOT-0000",
+        "notice_id": "26097586",
+        "lot_id": "LOT-0000",
+        "rss_guid": "ov:26097586:LOT-0000",
+        "title": "Container Zulassung",
+        "rating": "Prüfen",
+        "buyer": "Der Kreisausschuss, Hochbau- und Liegenschaftsamt",
+        "location": "65719 Hofheim am Taunus DE7",
+        "procedure_id": null,
+        "deadline": "2026-12-15T10:00:00+01:00",
+        "publication": "Tue, 01 Dec 2026 07:00:27 +0000",
+        "description": "Prüfen – Suchbegriff oder CPV passt; konkrete Raumcontainerleistung muss geprüft werden. Vergabestelle: Der Kreisausschuss, Hochbau- und Liegenschaftsamt Erfüllungsort: 65719 Hofheim am Taunus DE7 Angebotsfrist: 15.12.2026 10:00 Container Zulassung Quellen: öffentlichevergabe.de Suchgruppen: 5 CPV 442111 Originalbekanntmachung",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26097586&lotId=LOT-0000",
+        "sources": [
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26097586&lotId=LOT-0000"
+        ],
+        "status": "in_feed",
+        "version": "1",
+        "source_status": "competition",
+        "corrects": []
+      },
+      "report_required": true,
+      "reported_at": null,
+      "receipt_id": null
+    },
+    {
+      "id": "ea0a546df53d8ad1a9f995e1851033fbc31e9c0eac9f0779abf2d423da0d1659",
+      "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7110384.html",
+      "kind": "changed",
+      "observed_at": "2026-12-02T11:54:28.353576+01:00",
+      "day": "2026-12-02",
+      "snapshot_id": "feed:dc3ff2493c3925b83de47e6af3d5d2ad5aa8e1c1fac50e508015a2e9fd8ee992",
+      "changed_fields": [
+        "corrects",
+        "deadline",
+        "description",
+        "location",
+        "lot_id",
+        "notice_id",
+        "original_source",
+        "publication",
+        "source_status",
+        "sources",
+        "version"
+      ],
+      "before": {
+        "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7110384.html",
+        "notice_id": null,
+        "lot_id": null,
+        "rss_guid": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7110384.html",
+        "title": "Fernleitung Auer Ring 11.BA",
+        "rating": "Prüfen",
+        "buyer": "Zweckverband Wasserwerke Westerzgebirge",
+        "location": "08280 Aue-Bad Schlema",
+        "procedure_id": null,
+        "deadline": "18.12.2026 10:00",
+        "publication": "Mon, 30 Nov 2026 12:14:06 +0100",
+        "description": "Prüfen – Treffer aus den bestehenden service.bund.de-Suchfeeds. Vergabestelle: Zweckverband Wasserwerke Westerzgebirge Erfüllungsort: 08280 Aue-Bad Schlema Angebotsfrist: 18.12.2026 10:00 Erfüllungsort: 08280 Aue-Bad Schlema Vergabestelle: Zweckverband Wasserwerke Westerzgebirge Angebotsfrist: 18.12.2026 10:00 Veröffentlichungsende: 18.12.2026 10:00 Quellen: service.bund.de Suchgruppen: service.bund.de Originalbekanntmachung",
+        "original_source": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7110384.html#track=feed-callforbids",
+        "sources": [
+          "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7110384.html#track=feed-callforbids"
+        ],
+        "status": "in_feed"
+      },
+      "after": {
+        "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7110384.html",
+        "notice_id": "26097128",
+        "lot_id": "LOT-0000",
+        "rss_guid": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7110384.html",
+        "title": "Fernleitung Auer Ring 11.BA",
+        "rating": "Prüfen",
+        "buyer": "Zweckverband Wasserwerke Westerzgebirge",
+        "location": "08280 Aue-Bad Schlema DED",
+        "procedure_id": null,
+        "deadline": "2026-12-18T10:00:00+01:00",
+        "publication": "Tue, 01 Dec 2026 07:01:01 +0000",
+        "description": "Prüfen – Suchbegriff oder CPV passt; konkrete Raumcontainerleistung muss geprüft werden. Vergabestelle: Zweckverband Wasserwerke Westerzgebirge Erfüllungsort: 08280 Aue-Bad Schlema DED Angebotsfrist: 18.12.2026 10:00 a) Auftraggeber: Offizielle Bezeichnung: Zweckverband Wasserwerke Westerzgebirge; Straße, Hausnummer: Am Wasserwerk 14; Postleitzahl: 08340; Ort: Schwarzenberg; Land: DE; E-Mail: vergabe@wasserwerke.net b) Vergabeart: Öffentliche Ausschreibung c) Angebote können nur elektronisch abgegeben werden. d) Art des Auftrages: Bauvertrag als Einheitspreisvertrag e) Ort(e) der Ausführung: Offizielle Bezeichnung: Fernleitung Auer Ring 11.BA Kohlweg bis Muldenquerung; Straße, Hausnummer: Bockauer Talstraße; Postleitzahl: 08280; Ort: Aue-Bad Schlema ; Land: DE f) Art und Umfang der Leistung: • Titel 1 Besondere Leistungen: o Baustelleneinrichtung und -räumung, Bürowagen, Sanitärcontainer o Absperrschranken, Baustellenschild. o SiGeKo, Beweissicherung o Bestandsdokumentation • Titel 2 Verlegung TW-Fernleitung und Umverlegungen: o ca. 245 m Leitungsgraben DN 400 GGG (Tiefe 2,25–2,75 m o ca. 115 m Grabenverbreiterung (Doppelgraben) für Mitverlegung PE-HD da 280 o Bodenaustausch; Sperrriegel o Felsausbruch o ca. 245 m duktile Gussrohre DN 400 GGG PN 25 (BLS®/VRS®-T) o Formstücke MMK, MK, EU, GL o ca. 250 m Kabelschutzrohr PE-HD da 50 × 4,6 mm o CO2-Behandlung, Vakuum-Vorprüfung, Innendruckprüfung, Spülung und Desinfektion o Rückbau ca. 245 m Bestandsleitung DN 500 St/GGG o ca. 115 m PE 100-RC da 280 × 25,4 mm (SDR 11, PN 16), Ortungsdraht, Warnband o Rückbau von 115 m Stahlrohr bis DN 250 o ca. 150 m temporäre Interimsversorgung d 150 o Ausbau Schieberkreuz B 283 o Schieberkreuz Mulde:  2× T-Stück DN 400/80 PN 25 (BL 900 mm)  2× FF-Stück DN 400 (BL 200 mm)  1× doppelexzentrische Absperrklappe DN 400 PN 25  2× T-Stück DN 80/80  2× FF-Stück DN 80 (BL 450 mm)  5× Flanschkugelhahn DN 80 PN 25/40 (BL 280 mm)  Stahlkern-Flachdichtungen, 6× Teleskop-Einbaugarnitur, 6× starre (nicht höhenverstellbare) Straßenkappe Kl. D 400 in Pflasterfläche sowie Hinweisschildern. o 15 m Stahlbeton-Muffenrohr DN 500 2,50 m Tiefe inkl. Verbau o Auslaufbauwerk Steinsatz aus Wasserbausteinen • Titel 3 Zusatzleistungen im jeweiligen Abschnitt: o 500 m2 Rodung o Teilabbruch des Unteren und des Oberen Schachtes aus Stahlbeton o Abbruch Widerlager o Beräumen Stahlschutzrohrs DN 1000 und Einziehen von 12 m Medienrohr DN 400 o Neubau Widerlager o 20 m Steilhang-Zulage (ca. 60 % Neigung) o Querung B 283 o Doppelgleitschienenverbau > 3,50 m bis 6,20 m Tiefe o Nass-Kernbohrungen Ø 500 mm/Ø 400 mm) o 25 m3 Magerbetonverfüllung o 125 m Steilhang-Zulage (35 % – 42 % Neigung) o 30 m2 Großblocksteinmauer aufnehmen o 40 m Baustraße o 100 m2 Granitkleinpflaster aufnehmen und neu in Bögen/Schuppen verlegen o 500 m2 Gelände beräumen, Oberboden abtragen und wieder andecken o 500 m2 Asphaltdeckschicht fräsen, reinigen, Asphaltdeckschicht AC 11 D S (4 cm) herstellen o 1.000 m2 Gelände herrichten • Titel 4 Entsorgungskosten: o 200 t Stahlbeton bis Z 2 (ASN 17 01 01) o Bausubstanzgemische, Stahlschrott o 1.000 t überschüssigem und nicht wiedereinbaufähigem Bodenaushub (EBV BM-F2 / BM-F3 / DK I). g) Es werden keine Planungsleistungen gefordert h) Aufteilung in mehrere Lose: nein i) Ausführungsfristen: Beginn: 30.03.2027, Ende: 12.11.2027 j) Gegebenenfalls Angaben nach § 8 Absatz 2 Nummer 3 zur Nichtzulassung von Nebenangeboten: Entfällt, da Nebenangebote zugelassen sind. k) Gegebenenfalls Angaben nach § 8 Absatz 2 Nummer 4 zur Nichtzulassung der Abgabe mehrerer Hauptangebote: Die Abgabe mehrerer Hauptangebote ist nicht zugelassen. Die Abgabe mehrerer Hauptangebote ist nicht zugelassen. l) Stelle, bei der die Vergabeunterlagen angefordert werden können: Die Vergabeunterlagen werden auf der Vergabeplattform evergabe.de bereitgestellt. Ein unentgeltlicher Abruf ohne Registrierung ist möglich unter https://www.evergabe.de/unterlagen/3489883/zustellweg-auswaehlen. m) Kosten für Vervielfältigungen der Vergabeunterlagen: entfällt n) entfällt o) Frist für den Eingang der Angebote: 18.12.2026, 10:00 Uhr; Bindefrist: 19.03.2027 p) Elektronische Angebote sind auf der Vergabeplattform evergabe.de abzugeben. q) Angebote sind abzufassen in: Deutsch r) Zuschlagskriterien, sofern diese nicht in den Vergabeunterlagen genannt werden und gegebenenfalls deren Gewichtung: Die Zuschlagskriterien sind in den Vergabeunterlagen genannt. s) Eröffnungstermin: Datum: 18.12.2026, 10:00 Uhr; Ort: Schwarzenberg; Personen, die anwesend sein dürfen: Eine Abgabe des Angebotes ist nur in elektronischer Form möglich. Die Öffnung der Angebote wird von mindestens zwei Vertretern des Auftraggebers nach Ablauf der Angebotsfrist durchgeführt. t) Sicherheiten: Der Auftraggeber darf als Sicherheit 5% der Auftragssumme für die vertragsgemäße Erfüllung der Leistungen bis zur Abnahme sowie 3% der Bruttoabrechnungssumme für die vertragliche Erfüllung der Gewährleistung auf die Dauer von 4 Jahren, beginnend mit der Abnahme der Bauleistung, einbehalten. Der Einbehalt darf vom Auftragnehmer gegen Übergabe einer unbedingten, unbefristeten, unwiderruflichen, selbstschuldnerischen Bankbürgschaft eines in Deutschland zugelassenen Kreditversicherers oder Kreditinstitutes abgelöst werden. Vertragsstrafe: 0,15 % der Auftragssumme bei Überschreitung der Ausführungsfrist; bei Einzelfristen je 0,15 % der Auftragssumme. Die Vertragsstrafe wird auf insgesamt 5 % der Auftragssumme begrenzt. u) Finanzierungs- und Zahlungsbedingungen: Zahlungen richten sich nach § 16 VOB/B und den Besonderen Vertragsbedingungen v) Rechtsform einer Bietergemeinschaft: gesamtschuldnerisch haftend mit bevollmächtigtem Vertreter w) Verlangte Nachweise für die Beurteilung der Eignung: Präqualifizierte Unternehmen führen den Nachweis der Eignung durch den Eintrag in die Liste des Vereins für die Präqualifikation von Bauunternehmen (Präqualifikationsverzeichnis). Bei Einsatz von Nachunternehmen ist auf Verlangen nachzuweisen, dass die vorgesehenen Nachunternehmen präqualifiziert sind oder die Voraussetzung für die Präqualifikation erfüllen. Nicht präqualifizierte Unternehmen haben zum Nachweis der Eignung mit dem Angebot das ausgefüllte Formblatt „Eigenerklärung zur Eignung“ vorzulegen. Bei Einsatz von Nachunternehmen sind die Eigenerklärungen auch für die vorgesehenen Nachunternehmen abzugeben, es sei denn, die Nachunternehmen sind präqualifiziert. In diesem Fall reicht die Angabe der Nummer, unter der die Nachunternehmen in der Liste des Vereins für die Präqualifikation von Bauunternehmen (Präqualifikationsverzeichnis) geführt werden. Gelangt das Angebot in die engere Wahl, sind die Eigenerklärungen (auch die der Nachunternehmen) durch Vorlage der in der „Eigenerklärung zur Eignung“ genannten Bescheinigungen zuständiger Stellen zu bestätigen. Das Formblatt 124 „Eigenerklärung zur Eignung“ ist beim Ausschreibenden erhältlich. Darüber hinaus hat der Bieter zum Nachweis seiner Fachkunde folgende Angaben gemäß § 6 Abs. 3 Nr. 3 VOB/A zu machen: - Die Anforderungen vom DVGW mit Nachweis der DVGW-GW 301 Gruppe W2 für Gusseisen und PE arbeiten. Sollten Leistungen des Leistungsbildes von Nachunternehmern ausgeführt werden, so sind die entsprechenden zusätzlichen Nachweise auch für die Nachunternehmer zu erbringen. Firmen, die diese Nachweise nicht vorlegen, werden vom Wettbewerb ausgeschlossen. Bieter müssen vor Auftragsvergabe und während der Werkleistung die erforderliche Qualifikation (Fachkunde, Leistungsfähigkeit und Zuverlässigkeit) nachweisen. x) Vergabenachprüfstelle: Offizielle Bezeichnung: gemäß VOB/A §21, Landratsamt Erzgebirgskreis, Paulus-Jenisius-Str. 24, 09456 Annaberg-Buchholz; ; Bereich/Abteilung: gemäß Sächs. Vergabe G § 8 nach erfolgter Vorabstimmung und Rüge beim AG Landesdirektion Sachsen; Straße, Hausnummer: Altchemnitzer Straße 41; Postleitzahl: 09120; Ort: Chemnitz ; Land: DE Abbruch/ Rückbau,Straßenbau,Trinkwasserleitungen,Entsorgung von Abbruchmaterialien Quellen: öffentlichevergabe.de, service.bund.de Suchgruppen: 2 Containeranlagen Originalbekanntmachung Originalbekanntmachung",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26097128&lotId=LOT-0000",
+        "sources": [
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26097128&lotId=LOT-0000",
+          "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7110384.html#track=feed-callforbids"
+        ],
+        "status": "in_feed",
+        "version": "1",
+        "source_status": "competition",
+        "corrects": []
+      },
+      "report_required": true,
+      "reported_at": null,
+      "receipt_id": null
+    },
+    {
+      "id": "3c1ceca49b16f476a64368c45226cf3b2ebec6ceab28ca9d0d37d1ac41a105a7",
+      "key": "ov:26097578:LOT-0000",
+      "kind": "new",
+      "observed_at": "2026-12-02T11:54:28.353576+01:00",
+      "day": "2026-12-02",
+      "snapshot_id": "feed:dc3ff2493c3925b83de47e6af3d5d2ad5aa8e1c1fac50e508015a2e9fd8ee992",
+      "changed_fields": [
+        "buyer",
+        "corrects",
+        "deadline",
+        "description",
+        "key",
+        "location",
+        "lot_id",
+        "notice_id",
+        "original_source",
+        "publication",
+        "rating",
+        "rss_guid",
+        "source_status",
+        "sources",
+        "status",
+        "title",
+        "version"
+      ],
+      "before": null,
+      "after": {
+        "key": "ov:26097578:LOT-0000",
+        "notice_id": "26097578",
+        "lot_id": "LOT-0000",
+        "rss_guid": "ov:26097578:LOT-0000",
+        "title": "Plasmagefäß-Kabinen",
+        "rating": "Prüfen",
+        "buyer": "Max-Planck-Institut für Plasmaphysik TI Greifswald",
+        "location": "17491 Greifswald DE8",
+        "procedure_id": null,
+        "deadline": "2027-01-07T10:00:00+01:00",
+        "publication": "Tue, 01 Dec 2026 07:00:41 +0000",
+        "description": "Prüfen – Suchbegriff oder CPV passt; konkrete Raumcontainerleistung muss geprüft werden. Vergabestelle: Max-Planck-Institut für Plasmaphysik TI Greifswald Erfüllungsort: 17491 Greifswald DE8 Angebotsfrist: 07.01.2027 10:00 Plasmagefäß-Kabinen Quellen: öffentlichevergabe.de Suchgruppen: 5 CPV 442111 Originalbekanntmachung",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26097578&lotId=LOT-0000",
+        "sources": [
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26097578&lotId=LOT-0000"
+        ],
+        "status": "in_feed",
+        "version": "1",
+        "source_status": "competition",
+        "corrects": []
+      },
+      "report_required": true,
+      "reported_at": null,
+      "receipt_id": null
+    },
+    {
+      "id": "05b4b7f493ab28320bdee4306759cc5affc4c2e9d11bc3fb87104f8404baecd1",
+      "key": "ov:7ae36f71-dbff-4262-accf-23926dafeb13:LOT-0000",
+      "kind": "new",
+      "observed_at": "2026-12-02T11:54:28.353576+01:00",
+      "day": "2026-12-02",
+      "snapshot_id": "feed:dc3ff2493c3925b83de47e6af3d5d2ad5aa8e1c1fac50e508015a2e9fd8ee992",
+      "changed_fields": [
+        "buyer",
+        "corrects",
+        "deadline",
+        "description",
+        "key",
+        "location",
+        "lot_id",
+        "notice_id",
+        "original_source",
+        "procedure_id",
+        "publication",
+        "rating",
+        "rss_guid",
+        "source_status",
+        "sources",
+        "status",
+        "title",
+        "version"
+      ],
+      "before": null,
+      "after": {
+        "key": "ov:7ae36f71-dbff-4262-accf-23926dafeb13:LOT-0000",
+        "notice_id": "7ae36f71-dbff-4262-accf-23926dafeb13",
+        "lot_id": "LOT-0000",
+        "rss_guid": "ov:7ae36f71-dbff-4262-accf-23926dafeb13:LOT-0000",
+        "title": "Interim 2 MRE als Miete",
+        "rating": "Prüfen",
+        "buyer": "Landeshauptstadt München, Baureferat",
+        "location": "80637 München DE212",
+        "procedure_id": "501ee85c-e3f2-4f90-9186-bc7b64b4312f",
+        "deadline": "2027-01-12T12:00:00+01:00",
+        "publication": "Tue, 01 Dec 2026 03:26:18 +0000",
+        "description": "Prüfen – Suchbegriff oder CPV passt; konkrete Raumcontainerleistung muss geprüft werden. Vergabestelle: Landeshauptstadt München, Baureferat Erfüllungsort: 80637 München DE212 Angebotsfrist: 12.01.2027 12:00 2-geschossige Containeranlage aus 12 Containern: 8 Stück ca. 6,00 m x 2,50 m x 3,00 m und 4 Stück ca. 5,00 m x 2,50 m x 3,00 m Quellen: öffentlichevergabe.de, TED Suchgruppen: 1 Miet-/Modulcontainer, 2 Containeranlagen, 4 Interimsgebäude Originalbekanntmachung Originalbekanntmachung",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=7ae36f71-dbff-4262-accf-23926dafeb13&lotId=LOT-0000",
+        "sources": [
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=7ae36f71-dbff-4262-accf-23926dafeb13&lotId=LOT-0000",
+          "https://ted.europa.eu/de/notice/-/detail/834882-2026"
+        ],
+        "status": "in_feed",
+        "version": "01",
+        "source_status": "competition",
+        "corrects": []
+      },
+      "report_required": true,
+      "reported_at": null,
+      "receipt_id": null
+    },
+    {
+      "id": "0f78db507c857b516e107e64497e77081e525abe0728aadf4ce3d08f3e013669",
+      "key": "ov:2a3be38a-b0e0-46cd-b591-c514dcc046f7:LOT-0001",
+      "kind": "changed",
+      "observed_at": "2026-12-02T11:54:28.353576+01:00",
+      "day": "2026-12-02",
+      "snapshot_id": "feed:dc3ff2493c3925b83de47e6af3d5d2ad5aa8e1c1fac50e508015a2e9fd8ee992",
+      "changed_fields": [
+        "corrects",
+        "description",
+        "original_source",
+        "publication",
+        "rss_present",
+        "source_status",
+        "sources",
+        "status"
+      ],
+      "before": {
+        "key": "ov:2a3be38a-b0e0-46cd-b591-c514dcc046f7:LOT-0001",
+        "notice_id": "2a3be38a-b0e0-46cd-b591-c514dcc046f7",
+        "lot_id": "LOT-0001",
+        "rss_guid": "ov:2a3be38a-b0e0-46cd-b591-c514dcc046f7:LOT-0001",
+        "title": "Baubegleitende Planung Entsorgungslogistik Baustelleneinrichtung Containeranlage Bauaufzug",
+        "rating": "Prüfen",
+        "buyer": "Stadt Wilhelmshaven, FB 30 Rechtsamt, Zentrale Vergabestelle",
+        "location": "26388 Wilhelmshaven DE945",
+        "procedure_id": "6cb53a74-6e9f-416e-960f-112b30d1aa19",
+        "deadline": "2026-12-02T09:00:00+01:00",
+        "publication": "Tue, 10 Nov 2026 03:26:07 +0000",
+        "description": "Prüfen – Baustelleneinrichtung kann relevante Containerleistungen enthalten. Vergabestelle: Stadt Wilhelmshaven, FB 30 Rechtsamt, Zentrale Vergabestelle Erfüllungsort: 26388 Wilhelmshaven DE945 Angebotsfrist: 02.12.2026 09:00 Umfang der Leistung (ca.): Planungskoordination 13 Mon. BE-Plan - Fortschreibung 2 St BE-Plan - Plotten, Drucken und Liefern 2St Banwasser/ Baustrom - Koordination Logistikkoordination Flächenmanagement Beschilderung Flucht- und Rettungswege Wertstoffhof - Liefern und Einrichten, Vorhalten, Rückbau Zutrittskontroll-Container und Drehkreuz - Liefern, Aufstellen und betriebsfertiges Anschließen, Vorhalten , Rückbau Ausweiserstellung Videoüberwachung Liefern, Aufstellen und betriebsfertiges Anschließen, Vorhalten , Rückbau Bauzaun 300 m + Baumschutzzaun 234 m - Liefern, Aufstellen , Vorhalten , Rückbau Schranke Liefern, Aufstellen und betriebsfertiges Anschließen, Vorhalten , Rückbau Containeranlage Liefern, Aufstellen und betriebsfertiges Anschließen, Vorhalten Erweitern, Rückbau Bauaufzug-Liefern, Aufstellen und betriebsfertiges Anschließen, Vorhalten , Rückbau Beleuchtung Außengelände -Liefern, Aufstellen und betriebsfertiges Anschließen, Vorhalten , Rückbau Quellen: öffentlichevergabe.de, TED Suchgruppen: 2 Containeranlagen Originalbekanntmachung Originalbekanntmachung",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=2a3be38a-b0e0-46cd-b591-c514dcc046f7&lotId=LOT-0001",
+        "sources": [
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=2a3be38a-b0e0-46cd-b591-c514dcc046f7&lotId=LOT-0001",
+          "https://ted.europa.eu/de/notice/-/detail/781559-2026"
+        ],
+        "status": "in_feed",
+        "version": "01",
+        "source_status": "competition",
+        "corrects": []
+      },
+      "after": {
+        "key": "ov:2a3be38a-b0e0-46cd-b591-c514dcc046f7:LOT-0001",
+        "notice_id": "2a3be38a-b0e0-46cd-b591-c514dcc046f7",
+        "lot_id": "LOT-0001",
+        "rss_guid": "ov:2a3be38a-b0e0-46cd-b591-c514dcc046f7:LOT-0001",
+        "title": "Baubegleitende Planung Entsorgungslogistik Baustelleneinrichtung Containeranlage Bauaufzug",
+        "rating": "Prüfen",
+        "buyer": "Stadt Wilhelmshaven, FB 30 Rechtsamt, Zentrale Vergabestelle",
+        "location": "26388 Wilhelmshaven DE945",
+        "procedure_id": "6cb53a74-6e9f-416e-960f-112b30d1aa19",
+        "deadline": "2026-12-02T09:00:00+01:00",
+        "publication": "Tue, 10 Nov 2026 00:00:00 +0000",
+        "description": "Prüfen – Baustelleneinrichtung kann relevante Containerleistungen enthalten. Vergabestelle: Stadt Wilhelmshaven, FB 30 Rechtsamt, Zentrale Vergabestelle Erfüllungsort: 26388 Wilhelmshaven DE945 Angebotsfrist: 02.12.2026 09:00 Umfang der Leistung (ca.): Planungskoordination 13 Mon. BE-Plan - Fortschreibung 2 St BE-Plan - Plotten, Drucken und Liefern 2St Banwasser/ Baustrom - Koordination Logistikkoordination Flächenmanagement Beschilderung Flucht- und Rettungswege Wertstoffhof - Liefern und Einrichten, Vorhalten, Rückbau Zutrittskontroll-Container und Drehkreuz - Liefern, Aufstellen und betriebsfertiges Anschließen, Vorhalten , Rückbau Ausweiserstellung Videoüberwachung Liefern, Aufstellen und betriebsfertiges Anschließen, Vorhalten , Rückbau Bauzaun 300 m + Baumschutzzaun 234 m - Liefern, Aufstellen , Vorhalten , Rückbau Schranke Liefern, Aufstellen und betriebsfertiges Anschließen, Vorhalten , Rückbau Containeranlage Liefern, Aufstellen und betriebsfertiges Anschließen, Vorhalten Erweitern, Rückbau Bauaufzug-Liefern, Aufstellen und betriebsfertiges Anschließen, Vorhalten , Rückbau Beleuchtung Außengelände -Liefern, Aufstellen und betriebsfertiges Anschließen, Vorhalten , Rückbau Quellen: TED Suchgruppen: 2 Containeranlagen Originalbekanntmachung",
+        "original_source": "https://ted.europa.eu/de/notice/-/detail/781559-2026",
+        "sources": [
+          "https://ted.europa.eu/de/notice/-/detail/781559-2026"
+        ],
+        "status": "ted_only",
+        "version": "01",
+        "source_status": "Abgelaufen",
+        "corrects": [
+          "2f850761-a1f1-4974-9f01-9c0370b0379c"
+        ],
+        "rss_present": false
+      },
+      "report_required": true,
+      "reported_at": null,
+      "receipt_id": null
+    },
+    {
+      "id": "669fe0e14a047274abeb403ff7d758386afd7a2f05f46c3d1544d99395beec87",
+      "key": "ov:4d71d25d-ca70-4dec-9a6f-1bcdc69d7155:LOT-0001",
+      "kind": "changed",
+      "observed_at": "2026-12-02T11:54:28.353576+01:00",
+      "day": "2026-12-02",
+      "snapshot_id": "feed:dc3ff2493c3925b83de47e6af3d5d2ad5aa8e1c1fac50e508015a2e9fd8ee992",
+      "changed_fields": [
+        "description",
+        "original_source",
+        "publication",
+        "rss_present",
+        "source_status",
+        "sources",
+        "status"
+      ],
+      "before": {
+        "key": "ov:4d71d25d-ca70-4dec-9a6f-1bcdc69d7155:LOT-0001",
+        "notice_id": "4d71d25d-ca70-4dec-9a6f-1bcdc69d7155",
+        "lot_id": "LOT-0001",
+        "rss_guid": "ov:4d71d25d-ca70-4dec-9a6f-1bcdc69d7155:LOT-0001",
+        "title": "Stadt Krumbach (Schwaben) - Vermietung einer noch zu errichtenden Containeranlage inkl. Rückbau",
+        "rating": "Passend",
+        "buyer": "Stadt Krumbach (Schwaben)",
+        "location": "86381 Krumbach (Schwaben) DE278",
+        "procedure_id": "bbb7443b-690a-48e4-baaa-440574099287",
+        "deadline": "2026-12-02T08:00:00+01:00",
+        "publication": "Wed, 25 Nov 2026 03:22:57 +0000",
+        "description": "Passend – Container-/Modulgebäude und Lieferung, Miete oder Errichtung im Titel. Vergabestelle: Stadt Krumbach (Schwaben) Erfüllungsort: 86381 Krumbach (Schwaben) DE278 Angebotsfrist: 02.12.2026 08:00 Gegenstand des Vertrags ist die Vermietung einer noch zu liefernden und zu montierenden, voll funktionsfähigen und betriebsbereiten Containeranlage als Interimsschulgebäude einschließlich der hierzu erforderlichen Planungsleistungen sowie der Rückbau und Abtransport dieser Containeranlage nach Ende der Mietzeit, jeweils für den Standort Mittelschule Krumbach, Talstraße 70, 86381 Krumbach (Schwaben). Zu den zu erbringenden Leistungen gehören insbesondere: - die Ausführungs-, Werkstatt- und Montageplanung sowie die erforderlichen Fachplanungen und Nachweise; - die Erwirkung einer vorhabenbezogenen Bauartgenehmigung (vBG, Art. 15 Abs. 2 Satz 1 Nr. 2 BayBO) für die angebotene Containeranlage, sofern keine allgemeine Bauartgenehmigung (aBG, Art. 15 Abs. 2 Satz 1 Nr. 1 BayBO) für die angebotene Bauart vorliegt. - die Lieferung und Montage einer in Teilen bis zu dreigeschossigen Containeranlage in U-Form mit insgesamt 31 Klassenzimmern, Neben- und Fachräumen, Verwaltungs- und Sanitärbereichen sowie Treppenhausmodulen; - die außenliegenden Konstruktionen (u. a. Zugangstreppen, Rampenanlagen für den barrierefreien Zugang, Glasvordach); - die vollständige Elektro- und HLS-Installation ab den in der Leistungsbeschreibung definierten Übergabepunkten; - die Baustelleneinrichtung für Montage und Rückbau, betriebsbereite Übergabe an den Auftraggeber einschließlich Einweisung und Dokumentation; - die Vermietung der Containeranlage für eine Grundmietzeit von 30 Monaten und eine ggf. erfolgende Verlängerung von 18 Monaten; - die Erhaltung des Mietgegenstands sowie deren Versicherung während der gesamten Mietzeit; - die Demontage, den Abtransport und die Rückgabe der Montagefläche nach Mietzeitende. Die Einzelheiten der geschuldeten Leistung ergeben sich abschließend aus der Leistungsbeschreibung nebst deren Anlagen sowie aus dem Vertrag. Quellen: öffentlichevergabe.de, TED Suchgruppen: 1 Miet-/Modulcontainer, 2 Containeranlagen, 4 Interimsgebäude Originalbekanntmachung Originalbekanntmachung",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=4d71d25d-ca70-4dec-9a6f-1bcdc69d7155&lotId=LOT-0001",
+        "sources": [
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=4d71d25d-ca70-4dec-9a6f-1bcdc69d7155&lotId=LOT-0001",
+          "https://ted.europa.eu/de/notice/-/detail/819701-2026"
+        ],
+        "status": "in_feed",
+        "version": "01",
+        "source_status": "competition",
+        "corrects": [
+          "dc147392-df33-43a8-b301-8cb7a57e9ddb"
+        ]
+      },
+      "after": {
+        "key": "ov:4d71d25d-ca70-4dec-9a6f-1bcdc69d7155:LOT-0001",
+        "notice_id": "4d71d25d-ca70-4dec-9a6f-1bcdc69d7155",
+        "lot_id": "LOT-0001",
+        "rss_guid": "ov:4d71d25d-ca70-4dec-9a6f-1bcdc69d7155:LOT-0001",
+        "title": "Stadt Krumbach (Schwaben) - Vermietung einer noch zu errichtenden Containeranlage inkl. Rückbau",
+        "rating": "Passend",
+        "buyer": "Stadt Krumbach (Schwaben)",
+        "location": "86381 Krumbach (Schwaben) DE278",
+        "procedure_id": "bbb7443b-690a-48e4-baaa-440574099287",
+        "deadline": "2026-12-02T08:00:00+01:00",
+        "publication": "Wed, 25 Nov 2026 00:00:00 +0000",
+        "description": "Passend – Container-/Modulgebäude und Lieferung, Miete oder Errichtung im Titel. Vergabestelle: Stadt Krumbach (Schwaben) Erfüllungsort: 86381 Krumbach (Schwaben) DE278 Angebotsfrist: 02.12.2026 08:00 Gegenstand des Vertrags ist die Vermietung einer noch zu liefernden und zu montierenden, voll funktionsfähigen und betriebsbereiten Containeranlage als Interimsschulgebäude einschließlich der hierzu erforderlichen Planungsleistungen sowie der Rückbau und Abtransport dieser Containeranlage nach Ende der Mietzeit, jeweils für den Standort Mittelschule Krumbach, Talstraße 70, 86381 Krumbach (Schwaben). Zu den zu erbringenden Leistungen gehören insbesondere: - die Ausführungs-, Werkstatt- und Montageplanung sowie die erforderlichen Fachplanungen und Nachweise; - die Erwirkung einer vorhabenbezogenen Bauartgenehmigung (vBG, Art. 15 Abs. 2 Satz 1 Nr. 2 BayBO) für die angebotene Containeranlage, sofern keine allgemeine Bauartgenehmigung (aBG, Art. 15 Abs. 2 Satz 1 Nr. 1 BayBO) für die angebotene Bauart vorliegt. - die Lieferung und Montage einer in Teilen bis zu dreigeschossigen Containeranlage in U-Form mit insgesamt 31 Klassenzimmern, Neben- und Fachräumen, Verwaltungs- und Sanitärbereichen sowie Treppenhausmodulen; - die außenliegenden Konstruktionen (u. a. Zugangstreppen, Rampenanlagen für den barrierefreien Zugang, Glasvordach); - die vollständige Elektro- und HLS-Installation ab den in der Leistungsbeschreibung definierten Übergabepunkten; - die Baustelleneinrichtung für Montage und Rückbau, betriebsbereite Übergabe an den Auftraggeber einschließlich Einweisung und Dokumentation; - die Vermietung der Containeranlage für eine Grundmietzeit von 30 Monaten und eine ggf. erfolgende Verlängerung von 18 Monaten; - die Erhaltung des Mietgegenstands sowie deren Versicherung während der gesamten Mietzeit; - die Demontage, den Abtransport und die Rückgabe der Montagefläche nach Mietzeitende. Die Einzelheiten der geschuldeten Leistung ergeben sich abschließend aus der Leistungsbeschreibung nebst deren Anlagen sowie aus dem Vertrag. Quellen: TED Suchgruppen: 1 Miet-/Modulcontainer, 2 Containeranlagen, 4 Interimsgebäude Originalbekanntmachung",
+        "original_source": "https://ted.europa.eu/de/notice/-/detail/819701-2026",
+        "sources": [
+          "https://ted.europa.eu/de/notice/-/detail/819701-2026"
+        ],
+        "status": "ted_only",
+        "version": "01",
+        "source_status": "Abgelaufen",
+        "corrects": [
+          "dc147392-df33-43a8-b301-8cb7a57e9ddb"
+        ],
+        "rss_present": false
+      },
+      "report_required": true,
+      "reported_at": null,
+      "receipt_id": null
+    },
+    {
+      "id": "eb8c194d55be14676efd5ab25f4608705875b075213819a6958da96497743b29",
+      "key": "ov:2561d41f-74f2-4a6d-97f5-85887140de0c:LOT-0000",
+      "kind": "left_feed",
+      "observed_at": "2026-12-02T11:54:28.353576+01:00",
+      "day": "2026-12-02",
+      "snapshot_id": "feed:dc3ff2493c3925b83de47e6af3d5d2ad5aa8e1c1fac50e508015a2e9fd8ee992",
+      "changed_fields": [
+        "status"
+      ],
+      "before": {
+        "key": "ov:2561d41f-74f2-4a6d-97f5-85887140de0c:LOT-0000",
+        "notice_id": "2561d41f-74f2-4a6d-97f5-85887140de0c",
+        "lot_id": "LOT-0000",
+        "rss_guid": "ov:2561d41f-74f2-4a6d-97f5-85887140de0c:LOT-0000",
+        "title": "Heinrich-Seliger-Schule, Gestaltung der Außenanlage_Planungsleistungen",
+        "rating": "Prüfen",
+        "buyer": "Stadt Frankfurt am Main, Grünflächenamt",
+        "location": "60320 Frankfurt am Main DE712",
+        "procedure_id": "29208275-91bc-4f37-a3e3-2665bb0de620",
+        "deadline": "2026-12-01T12:00:00+01:00",
+        "publication": "Tue, 27 Oct 2026 03:10:13 +0000",
+        "description": "Prüfen – Suchbegriff oder CPV passt; konkrete Raumcontainerleistung muss geprüft werden. Vergabestelle: Stadt Frankfurt am Main, Grünflächenamt Erfüllungsort: 60320 Frankfurt am Main DE712 Angebotsfrist: 01.12.2026 12:00 Die Heinrich-Seliger-Schule im Frankfurter Stadtteil Dornbusch befindet sich derzeit in einer umfassenden baulichen Entwicklungsphase. Nach Abschluss einer Teilrückbauphase im Februar 2026 und einer weiteren Rückbauetappe einer temporären Containeranlage im Jahr 2027 ist auf der freigeräumten Fläche die Errichtung eines Erweiterungsbaus und eines Mensagebäudes vorgesehen. Im Zuge der Hochbaumaßnahmen sind die angrenzenden Freiflächen neu zu planen und zu gestalten. Zweck ist die Entwicklung einer funktionalen, nachhaltigen und gestalterisch hochwertigen Außenanlage unter besonderer Berücksichtigung schulischer Nutzungsanforderungen mit den Belangen von Barrierefreiheit, Sicherheit, Nachhaltigkeit sowie einer altersgerechten Gestaltung für Grundschulkinder. Gegenstand des Vergabeverfahrens ist die Beauftragung eines qualifizierten Landschaftsarchitekturbüros mit nachgewiesener Erfahrung in der Planung und Gestaltung von Schulfreianlagen, insbesondere im Bereich von Grundschulen. Es werden nach HOAI Objektplanung-Freianlagen die Leistungsphasen 1 bis 8 sowie Besondere Leistungen zur Übernahme der Entwicklungspflege in die Ausschreibungsunterlagen und die Erstellung von Rodungs- und Baumfällanträgen (optional) abgefragt. Es erfolgt eine stufenweise Beauftragung bis LP 5.1, da es zu zeitlichen Unterbrechungen zwischen den Planungen und der Ausführung kommen kann. Quellen: öffentlichevergabe.de Suchgruppen: 2 Containeranlagen Originalbekanntmachung",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=2561d41f-74f2-4a6d-97f5-85887140de0c&lotId=LOT-0000",
+        "sources": [
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=2561d41f-74f2-4a6d-97f5-85887140de0c&lotId=LOT-0000"
+        ],
+        "status": "in_feed",
+        "version": "01",
+        "source_status": "competition",
+        "corrects": []
+      },
+      "after": {
+        "key": "ov:2561d41f-74f2-4a6d-97f5-85887140de0c:LOT-0000",
+        "notice_id": "2561d41f-74f2-4a6d-97f5-85887140de0c",
+        "lot_id": "LOT-0000",
+        "rss_guid": "ov:2561d41f-74f2-4a6d-97f5-85887140de0c:LOT-0000",
+        "title": "Heinrich-Seliger-Schule, Gestaltung der Außenanlage_Planungsleistungen",
+        "rating": "Prüfen",
+        "buyer": "Stadt Frankfurt am Main, Grünflächenamt",
+        "location": "60320 Frankfurt am Main DE712",
+        "procedure_id": "29208275-91bc-4f37-a3e3-2665bb0de620",
+        "deadline": "2026-12-01T12:00:00+01:00",
+        "publication": "Tue, 27 Oct 2026 03:10:13 +0000",
+        "description": "Prüfen – Suchbegriff oder CPV passt; konkrete Raumcontainerleistung muss geprüft werden. Vergabestelle: Stadt Frankfurt am Main, Grünflächenamt Erfüllungsort: 60320 Frankfurt am Main DE712 Angebotsfrist: 01.12.2026 12:00 Die Heinrich-Seliger-Schule im Frankfurter Stadtteil Dornbusch befindet sich derzeit in einer umfassenden baulichen Entwicklungsphase. Nach Abschluss einer Teilrückbauphase im Februar 2026 und einer weiteren Rückbauetappe einer temporären Containeranlage im Jahr 2027 ist auf der freigeräumten Fläche die Errichtung eines Erweiterungsbaus und eines Mensagebäudes vorgesehen. Im Zuge der Hochbaumaßnahmen sind die angrenzenden Freiflächen neu zu planen und zu gestalten. Zweck ist die Entwicklung einer funktionalen, nachhaltigen und gestalterisch hochwertigen Außenanlage unter besonderer Berücksichtigung schulischer Nutzungsanforderungen mit den Belangen von Barrierefreiheit, Sicherheit, Nachhaltigkeit sowie einer altersgerechten Gestaltung für Grundschulkinder. Gegenstand des Vergabeverfahrens ist die Beauftragung eines qualifizierten Landschaftsarchitekturbüros mit nachgewiesener Erfahrung in der Planung und Gestaltung von Schulfreianlagen, insbesondere im Bereich von Grundschulen. Es werden nach HOAI Objektplanung-Freianlagen die Leistungsphasen 1 bis 8 sowie Besondere Leistungen zur Übernahme der Entwicklungspflege in die Ausschreibungsunterlagen und die Erstellung von Rodungs- und Baumfällanträgen (optional) abgefragt. Es erfolgt eine stufenweise Beauftragung bis LP 5.1, da es zu zeitlichen Unterbrechungen zwischen den Planungen und der Ausführung kommen kann. Quellen: öffentlichevergabe.de Suchgruppen: 2 Containeranlagen Originalbekanntmachung",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=2561d41f-74f2-4a6d-97f5-85887140de0c&lotId=LOT-0000",
+        "sources": [
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=2561d41f-74f2-4a6d-97f5-85887140de0c&lotId=LOT-0000"
+        ],
+        "status": "not_in_feed",
+        "version": "01",
+        "source_status": "competition",
+        "corrects": []
+      },
+      "report_required": false,
+      "reported_at": null,
+      "receipt_id": null
+    },
+    {
+      "id": "2b992ccc408f87778ef35e136c923391459371d6d7c23247dd0fec9f3187bb23",
+      "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7092890.html",
+      "kind": "left_feed",
+      "observed_at": "2026-12-02T11:54:28.353576+01:00",
+      "day": "2026-12-02",
+      "snapshot_id": "feed:dc3ff2493c3925b83de47e6af3d5d2ad5aa8e1c1fac50e508015a2e9fd8ee992",
+      "changed_fields": [
+        "status"
+      ],
+      "before": {
+        "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7092890.html",
+        "notice_id": "26028330",
+        "lot_id": "LOT-0000",
+        "rss_guid": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7092890.html",
+        "title": "Los 3 - Baumeisterarbeiten - Sanierung Kritzinger Villa",
+        "rating": "Prüfen",
+        "buyer": "Verbandsgemeinde Droyßiger-Zeitzer Forst",
+        "location": "06722 Droyßig DEE",
+        "procedure_id": null,
+        "deadline": "2026-12-01T09:00:00+01:00",
+        "publication": "Thu, 12 Nov 2026 07:01:13 +0000",
+        "description": "Prüfen – Suchbegriff oder CPV passt; konkrete Raumcontainerleistung muss geprüft werden. Vergabestelle: Verbandsgemeinde Droyßiger-Zeitzer Forst Erfüllungsort: 06722 Droyßig DEE Angebotsfrist: 01.12.2026 09:00 a) Öffentlicher Auftraggeber (Vergabestelle) Name und Anschrift: Verbandsgemeinde Droyßiger-Zeitzer Forst Zeitzer Straße 15 06722 Droyßig Telefon: Fax: E-Mail: ursula.fiedler@vgem-dzf.de Internet: b) Vergabeverfahren: Öffentliche Ausschreibung, VOB/A Vergabenummer: 26-06-188182-03 c) Angaben zum elektronischen Vergabeverfahren und zur Ver- und Entschlüsselung der Unterlagen Zugelassene Angebotsabgabe elektronisch in Textform mit fortgeschrittener/m Signatur/Siegel mit qualifizierter/m Signatur/Siegel d) Art des Auftrags Ausführung von Bauleistungen e) Ort der Ausführung 06722 Droyßig, Wilhelm-Kritzinger-Straße 1 f) Art und Umfang der Leistung, ggf. aufgeteilt nach Losen Art der Leistung: Los 3 - Baumeisterarbeiten Umfang der Leistung: Baustelleneinrichtung Bauzaun 120m Sanitärcontainer 1 St Bürocontainer 1 St Baustellenflächen befestigen 660 m2 Schutzmaßnahmen Treppenhaus pausch Betonarbeiten Einzelfundamente 8 St 1,00 - 1,20 x 1,00- 1,30 x 0,30 m Bodenplatte - Keller 110 m2 Deckensegmente Könensche Platte 20 m2 Aufzugsunterfahrt 8,5 m3 Bauwerksabdichtung 130 m2 Maurerarbeiten Sturzeinbauten: Ziegelflachstürze; Stahlbeton Stahlträger Anzahl der Öffnungen 10 St Öffnungen ausmauern 4 St Putzarbeiten Innendämmung - Kalziumsilikatplatten 200 m2 Innenputzarbeiten 400 m2 g) Angaben über den Zweck der baulichen Anlage oder des Auftrags, wenn auch Planungsleistungen gefordert werden Zweck der baulichen Anlage: Zweck des Auftrags: h) Aufteilung in Lose (Art und Umfang der Lose siehe Buchstabe f) Vergabe nach Losen: Nein i) Ausführungsfristen Beginn der Ausführung: 03.03.2027 Fertigstellung oder Dauer der Leistungen: 30.06.2027 weitere Fristen: Baustelleneinrichtung für gesamte Bauzeit j) Nebenangebote nicht zugelassen k) mehrere Hauptangebote nicht zugelassen l) Bereitstellung/Anforderung der Vergabeunterlagen Vergabeunterlagen werden elektronisch zur Verfügung gestellt unter: https://www.evergabe.de/unterlagen/54321-Tender-1a15e66e523-57324c73de98928b Maßnahmen zum Schutz vertraulicher Informationen: Nein Nachforderung: Fehlende Unterlagen, deren Vorlage mit dem Angebot gefordert war, werden nachgefordert o) Ablauf der Angebotsfrist am: 01.12.2026 um: 09:00 Uhr Ablauf der Bindefrist am: 18.01.2027 p) Adresse für elektronische Angebote (URL): https://www.evergabe.de Anschrift für schriftliche Angebote: -ENTFÄLLT- (es sind ausschließlich elektronische Angebote zugelassen) q) Sprache, in der die Angebote abgefasst sein müssen Deutsch r) Zuschlagskriterien nachfolgende Zuschlagskriterien, ggf. einschl. Gewichtung: Niedrigster Preis s) Eröffnungstermin Der Eröffnungstermin entfällt, es sind ausschließlich elektronische Angebote zugelassen. Ort: Verbandsgemeinde Droyßiger-Zeitzer Forst Zeitzer Straße 15 06722 Droyßig Personen, die bei der Eröffnung anwesend sein dürfen: t) geforderte Sicherheiten u) Wesentliche Finanzierungs- und Zahlungsbedingungen und/oder Hinweise auf die maßgeblichen Vorschriften, in denen sie enthalten sind v) Rechtsform der/Anforderung an Bietergemeinschaften gesamtschuldnerisch haftend mit bevollmächtigtem Vertreter w) Beurteilung der Eignung Präqualifizierte Unternehmen führen den Nachweis der Eignung durch den Eintrag in die Liste des Vereins für die Präqualifikation von Bauunternehmen e.V. (Präqualifikationsverzeichnis). Bei Einsatz von Nachunternehmen ist auf gesondertes Verlangen nachzuweisen, dass diese präqualifiziert sind oder die Voraussetzung für die Präqualifikation erfüllen. Nicht präqualifizierte Unternehmen haben als vorläufigen Nachweis der Eignung mit dem Angebot das ausgefüllte Formblatt ''Eigenerklärung zur Eignung'' vorzulegen. Bei Einsatz von Nachunternehmen sind auf gesondertes Verlangen die Eigenerklärungen auch für diese abzugeben. Sind die Nachunternehmen präqualifiziert, reicht die Angabe der Nummer, unter der diese in der Liste des Vereins für die Präqualifikation von Bauunternehmen e.V. (Präqualifikationsverzeichnis) geführt werden. Gelangt das Angebot in die engere Wahl, sind die Eigenerklärungen (auch die der Nachunternehmen) auf gesondertes Verlangen durch Vorlage der in der ''Eigenerklärung zur Eignung'' genannten Bescheinigungen zuständiger Stellen zu bestätigen. Bescheinigungen, die nicht in deutscher Sprache abgefasst sind, ist eine Übersetzung in die deutsche Sprache beizufügen. Das Formblatt 'Eigenerklärung zur Eignung' ist erhältlich: Siehe Vergabeunterlagen Darüber hinaus hat der Bieter zum Nachweis seiner Fachkunde folgende Angaben gemäß § 6a Abs. 3 VOB/A zu machen: x) Nachprüfung behaupteter Verstöße Nachprüfungsstelle (§ 21 VOB/A): Burgenlandkreis Schönburger Straße 41 06618 Naumburg y) Sonstige Angaben Eine Besichtigung des Objektes vor Angebotsabgabe wird empfohlen. Termine können unter Telefon 0170 6983458 Mo- Fr. von 8.00 bis 14.00 Uhr vereinbart werden. Die Nachforderung von Unterlagen erfolgt mit einer Frist von 5 Tagen. Unterlagen können nicht nur vom Bestbieter, sondern auch von nachfolgenden Bietern abgefordert werden. Baumeisterarbeiten Quellen: öffentlichevergabe.de, service.bund.de Suchgruppen: 2 Containeranlagen Originalbekanntmachung Originalbekanntmachung",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26028330&lotId=LOT-0000",
+        "sources": [
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26028330&lotId=LOT-0000",
+          "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7092890.html#track=feed-callforbids"
+        ],
+        "status": "in_feed",
+        "version": "1",
+        "source_status": "competition",
+        "corrects": []
+      },
+      "after": {
+        "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7092890.html",
+        "notice_id": "26028330",
+        "lot_id": "LOT-0000",
+        "rss_guid": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7092890.html",
+        "title": "Los 3 - Baumeisterarbeiten - Sanierung Kritzinger Villa",
+        "rating": "Prüfen",
+        "buyer": "Verbandsgemeinde Droyßiger-Zeitzer Forst",
+        "location": "06722 Droyßig DEE",
+        "procedure_id": null,
+        "deadline": "2026-12-01T09:00:00+01:00",
+        "publication": "Thu, 12 Nov 2026 07:01:13 +0000",
+        "description": "Prüfen – Suchbegriff oder CPV passt; konkrete Raumcontainerleistung muss geprüft werden. Vergabestelle: Verbandsgemeinde Droyßiger-Zeitzer Forst Erfüllungsort: 06722 Droyßig DEE Angebotsfrist: 01.12.2026 09:00 a) Öffentlicher Auftraggeber (Vergabestelle) Name und Anschrift: Verbandsgemeinde Droyßiger-Zeitzer Forst Zeitzer Straße 15 06722 Droyßig Telefon: Fax: E-Mail: ursula.fiedler@vgem-dzf.de Internet: b) Vergabeverfahren: Öffentliche Ausschreibung, VOB/A Vergabenummer: 26-06-188182-03 c) Angaben zum elektronischen Vergabeverfahren und zur Ver- und Entschlüsselung der Unterlagen Zugelassene Angebotsabgabe elektronisch in Textform mit fortgeschrittener/m Signatur/Siegel mit qualifizierter/m Signatur/Siegel d) Art des Auftrags Ausführung von Bauleistungen e) Ort der Ausführung 06722 Droyßig, Wilhelm-Kritzinger-Straße 1 f) Art und Umfang der Leistung, ggf. aufgeteilt nach Losen Art der Leistung: Los 3 - Baumeisterarbeiten Umfang der Leistung: Baustelleneinrichtung Bauzaun 120m Sanitärcontainer 1 St Bürocontainer 1 St Baustellenflächen befestigen 660 m2 Schutzmaßnahmen Treppenhaus pausch Betonarbeiten Einzelfundamente 8 St 1,00 - 1,20 x 1,00- 1,30 x 0,30 m Bodenplatte - Keller 110 m2 Deckensegmente Könensche Platte 20 m2 Aufzugsunterfahrt 8,5 m3 Bauwerksabdichtung 130 m2 Maurerarbeiten Sturzeinbauten: Ziegelflachstürze; Stahlbeton Stahlträger Anzahl der Öffnungen 10 St Öffnungen ausmauern 4 St Putzarbeiten Innendämmung - Kalziumsilikatplatten 200 m2 Innenputzarbeiten 400 m2 g) Angaben über den Zweck der baulichen Anlage oder des Auftrags, wenn auch Planungsleistungen gefordert werden Zweck der baulichen Anlage: Zweck des Auftrags: h) Aufteilung in Lose (Art und Umfang der Lose siehe Buchstabe f) Vergabe nach Losen: Nein i) Ausführungsfristen Beginn der Ausführung: 03.03.2027 Fertigstellung oder Dauer der Leistungen: 30.06.2027 weitere Fristen: Baustelleneinrichtung für gesamte Bauzeit j) Nebenangebote nicht zugelassen k) mehrere Hauptangebote nicht zugelassen l) Bereitstellung/Anforderung der Vergabeunterlagen Vergabeunterlagen werden elektronisch zur Verfügung gestellt unter: https://www.evergabe.de/unterlagen/54321-Tender-1a15e66e523-57324c73de98928b Maßnahmen zum Schutz vertraulicher Informationen: Nein Nachforderung: Fehlende Unterlagen, deren Vorlage mit dem Angebot gefordert war, werden nachgefordert o) Ablauf der Angebotsfrist am: 01.12.2026 um: 09:00 Uhr Ablauf der Bindefrist am: 18.01.2027 p) Adresse für elektronische Angebote (URL): https://www.evergabe.de Anschrift für schriftliche Angebote: -ENTFÄLLT- (es sind ausschließlich elektronische Angebote zugelassen) q) Sprache, in der die Angebote abgefasst sein müssen Deutsch r) Zuschlagskriterien nachfolgende Zuschlagskriterien, ggf. einschl. Gewichtung: Niedrigster Preis s) Eröffnungstermin Der Eröffnungstermin entfällt, es sind ausschließlich elektronische Angebote zugelassen. Ort: Verbandsgemeinde Droyßiger-Zeitzer Forst Zeitzer Straße 15 06722 Droyßig Personen, die bei der Eröffnung anwesend sein dürfen: t) geforderte Sicherheiten u) Wesentliche Finanzierungs- und Zahlungsbedingungen und/oder Hinweise auf die maßgeblichen Vorschriften, in denen sie enthalten sind v) Rechtsform der/Anforderung an Bietergemeinschaften gesamtschuldnerisch haftend mit bevollmächtigtem Vertreter w) Beurteilung der Eignung Präqualifizierte Unternehmen führen den Nachweis der Eignung durch den Eintrag in die Liste des Vereins für die Präqualifikation von Bauunternehmen e.V. (Präqualifikationsverzeichnis). Bei Einsatz von Nachunternehmen ist auf gesondertes Verlangen nachzuweisen, dass diese präqualifiziert sind oder die Voraussetzung für die Präqualifikation erfüllen. Nicht präqualifizierte Unternehmen haben als vorläufigen Nachweis der Eignung mit dem Angebot das ausgefüllte Formblatt ''Eigenerklärung zur Eignung'' vorzulegen. Bei Einsatz von Nachunternehmen sind auf gesondertes Verlangen die Eigenerklärungen auch für diese abzugeben. Sind die Nachunternehmen präqualifiziert, reicht die Angabe der Nummer, unter der diese in der Liste des Vereins für die Präqualifikation von Bauunternehmen e.V. (Präqualifikationsverzeichnis) geführt werden. Gelangt das Angebot in die engere Wahl, sind die Eigenerklärungen (auch die der Nachunternehmen) auf gesondertes Verlangen durch Vorlage der in der ''Eigenerklärung zur Eignung'' genannten Bescheinigungen zuständiger Stellen zu bestätigen. Bescheinigungen, die nicht in deutscher Sprache abgefasst sind, ist eine Übersetzung in die deutsche Sprache beizufügen. Das Formblatt 'Eigenerklärung zur Eignung' ist erhältlich: Siehe Vergabeunterlagen Darüber hinaus hat der Bieter zum Nachweis seiner Fachkunde folgende Angaben gemäß § 6a Abs. 3 VOB/A zu machen: x) Nachprüfung behaupteter Verstöße Nachprüfungsstelle (§ 21 VOB/A): Burgenlandkreis Schönburger Straße 41 06618 Naumburg y) Sonstige Angaben Eine Besichtigung des Objektes vor Angebotsabgabe wird empfohlen. Termine können unter Telefon 0170 6983458 Mo- Fr. von 8.00 bis 14.00 Uhr vereinbart werden. Die Nachforderung von Unterlagen erfolgt mit einer Frist von 5 Tagen. Unterlagen können nicht nur vom Bestbieter, sondern auch von nachfolgenden Bietern abgefordert werden. Baumeisterarbeiten Quellen: öffentlichevergabe.de, service.bund.de Suchgruppen: 2 Containeranlagen Originalbekanntmachung Originalbekanntmachung",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26028330&lotId=LOT-0000",
+        "sources": [
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26028330&lotId=LOT-0000",
+          "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7092890.html#track=feed-callforbids"
+        ],
+        "status": "not_in_feed",
+        "version": "1",
+        "source_status": "competition",
+        "corrects": []
+      },
+      "report_required": false,
+      "reported_at": null,
+      "receipt_id": null
+    },
+    {
+      "id": "71e590045304af37f36c37a87a3998a3d9570879244291cc728b05a28312198c",
+      "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7094091.html",
+      "kind": "left_feed",
+      "observed_at": "2026-12-02T11:54:28.353576+01:00",
+      "day": "2026-12-02",
+      "snapshot_id": "feed:dc3ff2493c3925b83de47e6af3d5d2ad5aa8e1c1fac50e508015a2e9fd8ee992",
+      "changed_fields": [
+        "status"
+      ],
+      "before": {
+        "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7094091.html",
+        "notice_id": "26028210",
+        "lot_id": "LOT-0000",
+        "rss_guid": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7094091.html",
+        "title": "Neubau Rettungswache Zittau - Los 54 Baustelleneinrichtung Büro- und Sanitärcontainer",
+        "rating": "Prüfen",
+        "buyer": "Landratsamt Görlitz",
+        "location": "02763 Zittau DED",
+        "procedure_id": null,
+        "deadline": "2026-12-01T10:30:00+01:00",
+        "publication": "Thu, 12 Nov 2026 07:00:41 +0000",
+        "description": "Prüfen – Baustelleneinrichtung kann relevante Containerleistungen enthalten. Vergabestelle: Landratsamt Görlitz Erfüllungsort: 02763 Zittau DED Angebotsfrist: 01.12.2026 10:30 a) Auftraggeber: Offizielle Bezeichnung: Landratsamt Görlitz; Bereich/Abteilung: Amt für Hoch- und Tiefbau; Straße, Hausnummer: Bahnhofstraße 24; Postleitzahl: 02826; Ort: Görlitz; Land: DE; Telefon: +49 35816635412; E-Mail: Birgit.Peikert@kreis-gr.de b) Vergabeart: Öffentliche Ausschreibung c) Angebote können schriftlich oder elektronisch abgegeben werden. d) Art des Auftrages: Bauauftrag e) Ort(e) der Ausführung: Offizielle Bezeichnung: Neubau Rettungswache Zittau; Straße, Hausnummer: Ostritzer Allee 3; Postleitzahl: 02763; Ort: Zittau; Land: DE f) Art und Umfang der Leistung: Los 54 Baustelleneinrichtung Büro- und Sanitärcontainer Für die Errichtung eines Gebäudekomplexes mit ca. 2.170 m2 Brutto-Grundfläch: Ausführung der Baustellen-Büro- und Sanitärcontainer als Mietlösung über den Vorhabenzeitraum Gebäudeerrichtung g) Es werden keine Planungsleistungen gefordert h) Aufteilung in mehrere Lose: nein i) Ausführungsfristen: Beginn: 05.04.2027, Ende: 28.02.2030 j) Gegebenenfalls Angaben nach § 8 Absatz 2 Nummer 3 zur Nichtzulassung von Nebenangeboten: Entfällt, da Nebenangebote zugelassen sind. k) Gegebenenfalls Angaben nach § 8 Absatz 2 Nummer 4 zur Nichtzulassung der Abgabe mehrerer Hauptangebote: Entfällt, da die Abgabe mehrerer Hauptangebote zugelassen ist. l) Stelle, bei der die Vergabeunterlagen angefordert werden können: Die Vergabeunterlagen werden auf der Vergabeplattform evergabe.de bereitgestellt. Ein unentgeltlicher Abruf ohne Registrierung ist möglich unter https://www.evergabe.de/unterlagen/3481367/zustellweg-auswaehlen. m) Kosten für Vervielfältigungen der Vergabeunterlagen: entfällt n) entfällt o) Frist für den Eingang der Angebote: 01.12.2026, 10:30 Uhr; Bindefrist: 31.12.2026 p) Elektronische Angebote sind auf der Vergabeplattform evergabe.de abzugeben. Schriftliche Angebote (Papierform) sind zu richten an: siehe Buchstabe a). q) Angebote sind abzufassen in: Deutsch r) Zuschlagskriterien, sofern diese nicht in den Vergabeunterlagen genannt werden und gegebenenfalls deren Gewichtung: Die Zuschlagskriterien sind in den Vergabeunterlagen genannt. s) Eröffnungstermin: Datum: 01.12.2026, 10:30 Uhr; Ort: Zi. 4.18 (4. OG Haus A); Personen, die anwesend sein dürfen: Bieter und deren Bevollmächtigte t) Sicherheiten: Vertragserfüllungsbürgschaft in Höhe von 5 v.H. der Auftragssumme bei einem Auftragswert über 250.000 €; Sicherheitsleistung für Mängelansprüche in Höhe von 3 v.H. der Abrechnungssumme einschl. Nachträge bei einem Abrechnungswert über 250.000 € u) Finanzierungs- und Zahlungsbedingungen: entsprechend § 16 VOB/B v) Rechtsform einer Bietergemeinschaft: gesamtschuldnerisch haftend mit bevollmächtigtem Vertreter w) Verlangte Nachweise für die Beurteilung der Eignung: Angaben nach § 6a Abs. 2 VOB/A x) Vergabenachprüfstelle: Offizielle Bezeichnung: Landesdirektion Sachsen; Straße, Hausnummer: Stauffenbergallee 2; Postleitzahl: 01099; Ort: Dresden; Land: DE; E-Mail: gabriele.bartsch@lds.sachsen.de Baustelleneinrichtungen/ Baustellensicherung/ Bauzäune,Container,WC-Container/ Miettoiletten Quellen: öffentlichevergabe.de, service.bund.de Suchgruppen: 2 Containeranlagen Originalbekanntmachung Originalbekanntmachung",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26028210&lotId=LOT-0000",
+        "sources": [
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26028210&lotId=LOT-0000",
+          "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7094091.html#track=feed-callforbids"
+        ],
+        "status": "in_feed",
+        "version": "1",
+        "source_status": "competition",
+        "corrects": []
+      },
+      "after": {
+        "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7094091.html",
+        "notice_id": "26028210",
+        "lot_id": "LOT-0000",
+        "rss_guid": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7094091.html",
+        "title": "Neubau Rettungswache Zittau - Los 54 Baustelleneinrichtung Büro- und Sanitärcontainer",
+        "rating": "Prüfen",
+        "buyer": "Landratsamt Görlitz",
+        "location": "02763 Zittau DED",
+        "procedure_id": null,
+        "deadline": "2026-12-01T10:30:00+01:00",
+        "publication": "Thu, 12 Nov 2026 07:00:41 +0000",
+        "description": "Prüfen – Baustelleneinrichtung kann relevante Containerleistungen enthalten. Vergabestelle: Landratsamt Görlitz Erfüllungsort: 02763 Zittau DED Angebotsfrist: 01.12.2026 10:30 a) Auftraggeber: Offizielle Bezeichnung: Landratsamt Görlitz; Bereich/Abteilung: Amt für Hoch- und Tiefbau; Straße, Hausnummer: Bahnhofstraße 24; Postleitzahl: 02826; Ort: Görlitz; Land: DE; Telefon: +49 35816635412; E-Mail: Birgit.Peikert@kreis-gr.de b) Vergabeart: Öffentliche Ausschreibung c) Angebote können schriftlich oder elektronisch abgegeben werden. d) Art des Auftrages: Bauauftrag e) Ort(e) der Ausführung: Offizielle Bezeichnung: Neubau Rettungswache Zittau; Straße, Hausnummer: Ostritzer Allee 3; Postleitzahl: 02763; Ort: Zittau; Land: DE f) Art und Umfang der Leistung: Los 54 Baustelleneinrichtung Büro- und Sanitärcontainer Für die Errichtung eines Gebäudekomplexes mit ca. 2.170 m2 Brutto-Grundfläch: Ausführung der Baustellen-Büro- und Sanitärcontainer als Mietlösung über den Vorhabenzeitraum Gebäudeerrichtung g) Es werden keine Planungsleistungen gefordert h) Aufteilung in mehrere Lose: nein i) Ausführungsfristen: Beginn: 05.04.2027, Ende: 28.02.2030 j) Gegebenenfalls Angaben nach § 8 Absatz 2 Nummer 3 zur Nichtzulassung von Nebenangeboten: Entfällt, da Nebenangebote zugelassen sind. k) Gegebenenfalls Angaben nach § 8 Absatz 2 Nummer 4 zur Nichtzulassung der Abgabe mehrerer Hauptangebote: Entfällt, da die Abgabe mehrerer Hauptangebote zugelassen ist. l) Stelle, bei der die Vergabeunterlagen angefordert werden können: Die Vergabeunterlagen werden auf der Vergabeplattform evergabe.de bereitgestellt. Ein unentgeltlicher Abruf ohne Registrierung ist möglich unter https://www.evergabe.de/unterlagen/3481367/zustellweg-auswaehlen. m) Kosten für Vervielfältigungen der Vergabeunterlagen: entfällt n) entfällt o) Frist für den Eingang der Angebote: 01.12.2026, 10:30 Uhr; Bindefrist: 31.12.2026 p) Elektronische Angebote sind auf der Vergabeplattform evergabe.de abzugeben. Schriftliche Angebote (Papierform) sind zu richten an: siehe Buchstabe a). q) Angebote sind abzufassen in: Deutsch r) Zuschlagskriterien, sofern diese nicht in den Vergabeunterlagen genannt werden und gegebenenfalls deren Gewichtung: Die Zuschlagskriterien sind in den Vergabeunterlagen genannt. s) Eröffnungstermin: Datum: 01.12.2026, 10:30 Uhr; Ort: Zi. 4.18 (4. OG Haus A); Personen, die anwesend sein dürfen: Bieter und deren Bevollmächtigte t) Sicherheiten: Vertragserfüllungsbürgschaft in Höhe von 5 v.H. der Auftragssumme bei einem Auftragswert über 250.000 €; Sicherheitsleistung für Mängelansprüche in Höhe von 3 v.H. der Abrechnungssumme einschl. Nachträge bei einem Abrechnungswert über 250.000 € u) Finanzierungs- und Zahlungsbedingungen: entsprechend § 16 VOB/B v) Rechtsform einer Bietergemeinschaft: gesamtschuldnerisch haftend mit bevollmächtigtem Vertreter w) Verlangte Nachweise für die Beurteilung der Eignung: Angaben nach § 6a Abs. 2 VOB/A x) Vergabenachprüfstelle: Offizielle Bezeichnung: Landesdirektion Sachsen; Straße, Hausnummer: Stauffenbergallee 2; Postleitzahl: 01099; Ort: Dresden; Land: DE; E-Mail: gabriele.bartsch@lds.sachsen.de Baustelleneinrichtungen/ Baustellensicherung/ Bauzäune,Container,WC-Container/ Miettoiletten Quellen: öffentlichevergabe.de, service.bund.de Suchgruppen: 2 Containeranlagen Originalbekanntmachung Originalbekanntmachung",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26028210&lotId=LOT-0000",
+        "sources": [
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26028210&lotId=LOT-0000",
+          "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7094091.html#track=feed-callforbids"
+        ],
+        "status": "not_in_feed",
+        "version": "1",
+        "source_status": "competition",
+        "corrects": []
+      },
+      "report_required": false,
+      "reported_at": null,
+      "receipt_id": null
+    },
+    {
+      "id": "6bc222acdaa8a99cc788ebd078b2366f916ace9f25df604ab33a304170a2865d",
+      "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport/2026/11/E69947548.html",
+      "kind": "left_feed",
+      "observed_at": "2026-12-02T11:54:28.353576+01:00",
+      "day": "2026-12-02",
+      "snapshot_id": "feed:dc3ff2493c3925b83de47e6af3d5d2ad5aa8e1c1fac50e508015a2e9fd8ee992",
+      "changed_fields": [
+        "status"
+      ],
+      "before": {
+        "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport/2026/11/E69947548.html",
+        "notice_id": null,
+        "lot_id": null,
+        "rss_guid": "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport/2026/11/E69947548.html",
+        "title": "Errichtung Container für die Grundschule, Schulstraße 16, 56379 Singhofen",
+        "rating": "Prüfen",
+        "buyer": "Verbandsgemeindeverwaltung Bad Ems - Nassau",
+        "location": "56179 Singhofen",
+        "procedure_id": null,
+        "deadline": "01.12.2026 11:00",
+        "publication": "Fri, 13 Nov 2026 00:00:00 +0100",
+        "description": "Prüfen – Treffer aus den bestehenden service.bund.de-Suchfeeds. Vergabestelle: Verbandsgemeindeverwaltung Bad Ems - Nassau Erfüllungsort: 56179 Singhofen Angebotsfrist: 01.12.2026 11:00 Erfüllungsort: 56179 Singhofen Vergabestelle: Verbandsgemeindeverwaltung Bad Ems - Nassau Angebotsfrist: 01.12.2026 11:00 Veröffentlichungsende: 05.02.2027 00:00 Quellen: service.bund.de Suchgruppen: service.bund.de Originalbekanntmachung",
+        "original_source": "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport/2026/11/E69947548.html#track=feed-callforbids",
+        "sources": [
+          "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport/2026/11/E69947548.html#track=feed-callforbids"
+        ],
+        "status": "in_feed"
+      },
+      "after": {
+        "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport/2026/11/E69947548.html",
+        "notice_id": null,
+        "lot_id": null,
+        "rss_guid": "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport/2026/11/E69947548.html",
+        "title": "Errichtung Container für die Grundschule, Schulstraße 16, 56379 Singhofen",
+        "rating": "Prüfen",
+        "buyer": "Verbandsgemeindeverwaltung Bad Ems - Nassau",
+        "location": "56179 Singhofen",
+        "procedure_id": null,
+        "deadline": "01.12.2026 11:00",
+        "publication": "Fri, 13 Nov 2026 00:00:00 +0100",
+        "description": "Prüfen – Treffer aus den bestehenden service.bund.de-Suchfeeds. Vergabestelle: Verbandsgemeindeverwaltung Bad Ems - Nassau Erfüllungsort: 56179 Singhofen Angebotsfrist: 01.12.2026 11:00 Erfüllungsort: 56179 Singhofen Vergabestelle: Verbandsgemeindeverwaltung Bad Ems - Nassau Angebotsfrist: 01.12.2026 11:00 Veröffentlichungsende: 05.02.2027 00:00 Quellen: service.bund.de Suchgruppen: service.bund.de Originalbekanntmachung",
+        "original_source": "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport/2026/11/E69947548.html#track=feed-callforbids",
+        "sources": [
+          "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport/2026/11/E69947548.html#track=feed-callforbids"
+        ],
+        "status": "not_in_feed"
+      },
+      "report_required": false,
+      "reported_at": null,
+      "receipt_id": null
+    },
+    {
+      "id": "5b0d55cd7d200ff115e496fb743520109cccccb71716088b15345c921933df3a",
+      "key": "ov:26032164:LOT-0000",
+      "kind": "left_feed",
+      "observed_at": "2026-12-02T11:54:28.353576+01:00",
+      "day": "2026-12-02",
+      "snapshot_id": "feed:dc3ff2493c3925b83de47e6af3d5d2ad5aa8e1c1fac50e508015a2e9fd8ee992",
+      "changed_fields": [
+        "status"
+      ],
+      "before": {
+        "key": "ov:26032164:LOT-0000",
+        "notice_id": "26032164",
+        "lot_id": "LOT-0000",
+        "rss_guid": "ov:26032164:LOT-0000",
+        "title": "Öffentliche Zweiraum-WC Anlage Aalter Allee",
+        "rating": "Prüfen",
+        "buyer": "Stadt Rotenburg (Wümme)",
+        "location": "27356 Rotenburg (Wümme) DE9",
+        "procedure_id": null,
+        "deadline": "2026-12-02T10:00:00+01:00",
+        "publication": "Thu, 26 Nov 2026 07:00:53 +0000",
+        "description": "Prüfen – Suchbegriff oder CPV passt; konkrete Raumcontainerleistung muss geprüft werden. Vergabestelle: Stadt Rotenburg (Wümme) Erfüllungsort: 27356 Rotenburg (Wümme) DE9 Angebotsfrist: 02.12.2026 10:00 Öffentliche Zweiraum-WC Anlage Aalter Allee Öffentliche Zweiraum-WC Anlage Aalter Allee Quellen: öffentlichevergabe.de Suchgruppen: 5 CPV 442111 Originalbekanntmachung",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26032164&lotId=LOT-0000",
+        "sources": [
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26032164&lotId=LOT-0000"
+        ],
+        "status": "in_feed",
+        "version": "2",
+        "source_status": "competition",
+        "corrects": [
+          "1"
+        ]
+      },
+      "after": {
+        "key": "ov:26032164:LOT-0000",
+        "notice_id": "26032164",
+        "lot_id": "LOT-0000",
+        "rss_guid": "ov:26032164:LOT-0000",
+        "title": "Öffentliche Zweiraum-WC Anlage Aalter Allee",
+        "rating": "Prüfen",
+        "buyer": "Stadt Rotenburg (Wümme)",
+        "location": "27356 Rotenburg (Wümme) DE9",
+        "procedure_id": null,
+        "deadline": "2026-12-02T10:00:00+01:00",
+        "publication": "Thu, 26 Nov 2026 07:00:53 +0000",
+        "description": "Prüfen – Suchbegriff oder CPV passt; konkrete Raumcontainerleistung muss geprüft werden. Vergabestelle: Stadt Rotenburg (Wümme) Erfüllungsort: 27356 Rotenburg (Wümme) DE9 Angebotsfrist: 02.12.2026 10:00 Öffentliche Zweiraum-WC Anlage Aalter Allee Öffentliche Zweiraum-WC Anlage Aalter Allee Quellen: öffentlichevergabe.de Suchgruppen: 5 CPV 442111 Originalbekanntmachung",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26032164&lotId=LOT-0000",
+        "sources": [
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26032164&lotId=LOT-0000"
+        ],
+        "status": "not_in_feed",
+        "version": "2",
+        "source_status": "competition",
+        "corrects": [
+          "1"
+        ]
+      },
+      "report_required": false,
+      "reported_at": null,
+      "receipt_id": null
+    },
+    {
+      "id": "712eb5005428bf29f1aa9b75bdfa32c86fd0f12a19c7c013930cf9cd1658bdd3",
+      "key": "ov:26033594:LOT-0000",
+      "kind": "left_feed",
+      "observed_at": "2026-12-02T11:54:28.353576+01:00",
+      "day": "2026-12-02",
+      "snapshot_id": "feed:dc3ff2493c3925b83de47e6af3d5d2ad5aa8e1c1fac50e508015a2e9fd8ee992",
+      "changed_fields": [
+        "status"
+      ],
+      "before": {
+        "key": "ov:26033594:LOT-0000",
+        "notice_id": "26033594",
+        "lot_id": "LOT-0000",
+        "rss_guid": "ov:26033594:LOT-0000",
+        "title": "Errichtung Container für die Grundschule, Schulstraße 16, 56379 Singhofen",
+        "rating": "Passend",
+        "buyer": "Verbandsgemeindeverwaltung Bad Ems - Nassau",
+        "location": "56130 Bad Ems DEB",
+        "procedure_id": null,
+        "deadline": "2026-12-01T11:00:00+01:00",
+        "publication": "Fri, 13 Nov 2026 07:00:07 +0000",
+        "description": "Passend – Container-/Modulgebäude und Lieferung, Miete oder Errichtung im Titel. Vergabestelle: Verbandsgemeindeverwaltung Bad Ems - Nassau Erfüllungsort: 56130 Bad Ems DEB Angebotsfrist: 01.12.2026 11:00 Errichtung einer Containeranlage Errichtung Container für die Grundschule, Schulstraße 16, 56379 Singhofen Quellen: öffentlichevergabe.de Suchgruppen: 2 Containeranlagen Originalbekanntmachung",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26033594&lotId=LOT-0000",
+        "sources": [
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26033594&lotId=LOT-0000"
+        ],
+        "status": "in_feed",
+        "version": "1",
+        "source_status": "competition",
+        "corrects": []
+      },
+      "after": {
+        "key": "ov:26033594:LOT-0000",
+        "notice_id": "26033594",
+        "lot_id": "LOT-0000",
+        "rss_guid": "ov:26033594:LOT-0000",
+        "title": "Errichtung Container für die Grundschule, Schulstraße 16, 56379 Singhofen",
+        "rating": "Passend",
+        "buyer": "Verbandsgemeindeverwaltung Bad Ems - Nassau",
+        "location": "56130 Bad Ems DEB",
+        "procedure_id": null,
+        "deadline": "2026-12-01T11:00:00+01:00",
+        "publication": "Fri, 13 Nov 2026 07:00:07 +0000",
+        "description": "Passend – Container-/Modulgebäude und Lieferung, Miete oder Errichtung im Titel. Vergabestelle: Verbandsgemeindeverwaltung Bad Ems - Nassau Erfüllungsort: 56130 Bad Ems DEB Angebotsfrist: 01.12.2026 11:00 Errichtung einer Containeranlage Errichtung Container für die Grundschule, Schulstraße 16, 56379 Singhofen Quellen: öffentlichevergabe.de Suchgruppen: 2 Containeranlagen Originalbekanntmachung",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26033594&lotId=LOT-0000",
+        "sources": [
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26033594&lotId=LOT-0000"
+        ],
+        "status": "not_in_feed",
+        "version": "1",
+        "source_status": "competition",
+        "corrects": []
+      },
+      "report_required": false,
+      "reported_at": null,
+      "receipt_id": null
+    },
+    {
+      "id": "9d3e2084ab661d4d06ab6cb823ce4f3230bf56ced226416e23bf98f3446c3fb0",
+      "key": "ov:26036716:LOT-0000",
+      "kind": "left_feed",
+      "observed_at": "2026-12-02T11:54:28.353576+01:00",
+      "day": "2026-12-02",
+      "snapshot_id": "feed:dc3ff2493c3925b83de47e6af3d5d2ad5aa8e1c1fac50e508015a2e9fd8ee992",
+      "changed_fields": [
+        "status"
+      ],
+      "before": {
+        "key": "ov:26036716:LOT-0000",
+        "notice_id": "26036716",
+        "lot_id": "LOT-0000",
+        "rss_guid": "ov:26036716:LOT-0000",
+        "title": "Errichtung Container für die Grundschule, Schulstraße 16, 56379 Singhofen",
+        "rating": "Passend",
+        "buyer": "Verbandsgemeindeverwaltung Bad Ems - Nassau",
+        "location": "56179 Singhofen DEB",
+        "procedure_id": null,
+        "deadline": "2026-12-01T11:00:00+01:00",
+        "publication": "Fri, 13 Nov 2026 07:00:21 +0000",
+        "description": "Passend – Container-/Modulgebäude und Lieferung, Miete oder Errichtung im Titel. Vergabestelle: Verbandsgemeindeverwaltung Bad Ems - Nassau Erfüllungsort: 56179 Singhofen DEB Angebotsfrist: 01.12.2026 11:00 Errichtung einer Containeranlage Errichtung Container für die Grundschule, Schulstraße 16, 56379 Singhofen Quellen: öffentlichevergabe.de Suchgruppen: 2 Containeranlagen Originalbekanntmachung",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26036716&lotId=LOT-0000",
+        "sources": [
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26036716&lotId=LOT-0000"
+        ],
+        "status": "in_feed",
+        "version": "1",
+        "source_status": "competition",
+        "corrects": []
+      },
+      "after": {
+        "key": "ov:26036716:LOT-0000",
+        "notice_id": "26036716",
+        "lot_id": "LOT-0000",
+        "rss_guid": "ov:26036716:LOT-0000",
+        "title": "Errichtung Container für die Grundschule, Schulstraße 16, 56379 Singhofen",
+        "rating": "Passend",
+        "buyer": "Verbandsgemeindeverwaltung Bad Ems - Nassau",
+        "location": "56179 Singhofen DEB",
+        "procedure_id": null,
+        "deadline": "2026-12-01T11:00:00+01:00",
+        "publication": "Fri, 13 Nov 2026 07:00:21 +0000",
+        "description": "Passend – Container-/Modulgebäude und Lieferung, Miete oder Errichtung im Titel. Vergabestelle: Verbandsgemeindeverwaltung Bad Ems - Nassau Erfüllungsort: 56179 Singhofen DEB Angebotsfrist: 01.12.2026 11:00 Errichtung einer Containeranlage Errichtung Container für die Grundschule, Schulstraße 16, 56379 Singhofen Quellen: öffentlichevergabe.de Suchgruppen: 2 Containeranlagen Originalbekanntmachung",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26036716&lotId=LOT-0000",
+        "sources": [
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26036716&lotId=LOT-0000"
+        ],
+        "status": "not_in_feed",
+        "version": "1",
+        "source_status": "competition",
+        "corrects": []
+      },
+      "report_required": false,
+      "reported_at": null,
+      "receipt_id": null
     }
   ],
   "snapshots": [
@@ -31541,6 +32524,17 @@
       "ted_status": "complete",
       "ted_through": "2026-11-30",
       "rss_entries": 131
+    },
+    {
+      "id": "feed:dc3ff2493c3925b83de47e6af3d5d2ad5aa8e1c1fac50e508015a2e9fd8ee992",
+      "observed_at": "2026-12-02T11:54:28.353576+01:00",
+      "day": "2026-12-02",
+      "entries": 155,
+      "ov_status": "complete",
+      "through": "2026-12-01",
+      "ted_status": "complete",
+      "ted_through": "2026-12-01",
+      "rss_entries": 126
     }
   ],
   "receipts": [
