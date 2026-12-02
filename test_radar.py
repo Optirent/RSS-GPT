@@ -65,6 +65,10 @@ class RadarTests(unittest.TestCase):
             original=initial_state();original['last_day']='2026-11-09'
             (p/'data/radar-state.json').write_text(json.dumps(original))
             item=row(source='service.bund.de')
+            # Keep the fixture open regardless of when this test runs.
+            deadline=dt.datetime.now(BERLIN)+dt.timedelta(days=30)
+            item['deadline']=deadline.isoformat()
+            item['service_body']='Angebotsfrist: '+deadline.strftime('%d.%m.%Y %H:%M')
             item['url']='https://www.service.bund.de/IMPORTE/Ausschreibungen/test.html'
             def service_update(state,urls,now,feed):
                 state['service'][canonical_key({'link':item['url']})]=item
