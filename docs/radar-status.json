@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03T08:35:14.261119+01:00",
-  "updated_at_display": "03.12.2026 08:35 CET",
+  "updated_at": "2026-12-03T09:07:08.328665+01:00",
+  "updated_at_display": "03.12.2026 09:07 CET",
   "through": "2026-12-02",
   "ov_target_through": "2026-12-02",
   "ov_status": "complete",
@@ -23,15 +23,6 @@
     "TED"
   ],
   "imports": [
-    {
-      "period": "2026-11-29",
-      "source_period": "2026-11-29",
-      "notices": 477,
-      "sha256": [
-        "7fc75fa10e2698d9178a28919bc389092d6bf9a43e8424cfbd3b2c31b6bdb8b9",
-        "c2f863cadfd30f258c1722b42187632ac44f18af9822c9823bac65ab7834fc10"
-      ]
-    },
     {
       "period": "2026-11-30",
       "source_period": "2026-11-30",
