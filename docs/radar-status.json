@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-02T11:54:28.353576+01:00",
-  "updated_at_display": "02.12.2026 11:54 CET",
-  "through": "2026-12-01",
-  "ov_target_through": "2026-12-01",
+  "updated_at": "2026-12-03T08:35:14.261119+01:00",
+  "updated_at_display": "03.12.2026 08:35 CET",
+  "through": "2026-12-02",
+  "ov_target_through": "2026-12-02",
   "ov_status": "complete",
   "ov_error": null,
   "ted_status": "complete",
   "ted_error": null,
-  "ted_through": "2026-12-01",
-  "ted_imported": 19,
+  "ted_through": "2026-12-02",
+  "ted_imported": 31,
   "bootstrap_since": "2026-09-01",
-  "items": 126,
+  "items": 129,
   "new_items": 4,
-  "new_passend": 1,
-  "new_pruefen": 3,
+  "new_passend": 0,
+  "new_pruefen": 4,
   "passend": 5,
-  "pruefen": 121,
+  "pruefen": 124,
   "cross_source_duplicates_merged": 17,
   "sources": [
     "service.bund.de",
@@ -23,15 +23,6 @@
     "TED"
   ],
   "imports": [
-    {
-      "period": "2026-11-28",
-      "source_period": "2026-11-28",
-      "notices": 490,
-      "sha256": [
-        "ec97866c6fa411e0a390f59619849224b876631f244c555ebf32c62532ca52ad",
-        "52c38c39f25231a11c2696572248ce930b41a2ff3febf0e5276facc9f9d6cb5d"
-      ]
-    },
     {
       "period": "2026-11-29",
       "source_period": "2026-11-29",
@@ -57,6 +48,15 @@
       "sha256": [
         "650bec29b6e0f8725fc7076ebeb024bb301290211f0b1ca5271159593daf34a4",
         "e3d9e3643c2aa24c539c4883521ffb7b0b12c58e099dfa1c25d04e50955aa6eb"
+      ]
+    },
+    {
+      "period": "2026-12-02",
+      "source_period": "2026-12-02",
+      "notices": 1354,
+      "sha256": [
+        "7d7b7489b6b7ab868e5d8885bd8da013680d6c01d1bd0ac458d77c9cdd2de124",
+        "6c0d3b3c998aad2c982b045feb8a32dd1fc0734595532b5067c0ddf90e5faec5"
       ]
     }
   ],

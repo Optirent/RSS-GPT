@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "day": "2026-12-02",
+  "day": "2026-12-03",
   "seen_guids": [
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a0f78b19f3-48ed31b5521e51b1.html",
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a1a13d184c-239cde9d5f6a243e.html",
@@ -118,6 +118,7 @@
     "ov:2a50eb37-64f6-4385-b27a-f5c2e9237613:LOT-0001",
     "ov:2f850761-a1f1-4974-9f01-9c0370b0379c:LOT-0001",
     "ov:38d7a957-2ca7-4865-aaed-1f1436846f48:LOT-0000",
+    "ov:3a839008-0959-48be-b169-0261a27bec58:LOT-0001",
     "ov:3e78c319-55be-4152-8388-bc844ff04470:LOT-0001",
     "ov:408e7791-39e8-4175-a5a3-b0c10996c79d:LOT-0001",
     "ov:411f0632-24c2-4bb8-919a-579b77d65a17:LOT-0001",
@@ -136,6 +137,7 @@
     "ov:534f7359-95c7-48b2-9564-4f1dc6287ec5:LOT-0000",
     "ov:549e10f2-34f8-4c49-bc9a-475cc99d2a03:LOT-0001",
     "ov:569c4c70-d0cb-4f6f-b82d-01da3b13c92e:LOT-0001",
+    "ov:57265709-8f8a-439f-8e87-80f6e97c8f19:LOT-0001",
     "ov:5b64032f-0802-4c68-9d85-995276cbd586:LOT-0000",
     "ov:5eaca486-bc52-4953-89a2-03ed20986f6a:LOT-0000",
     "ov:5fda3942-dc08-410c-9251-8b9ac0b2160c:LOT-0000",
@@ -174,6 +176,7 @@
     "ov:7ae36f71-dbff-4262-accf-23926dafeb13:LOT-0000",
     "ov:8063b203-dd0b-4b93-9729-21437d323f59:LOT-0001",
     "ov:84fce2ca-bfda-47a4-a92d-44ec0aea50ee:LOT-0000",
+    "ov:8606b2b0-10b9-416d-aaa3-8bd05fb89e41:LOT-0001",
     "ov:87694897-bdf7-438c-a566-ed16b2ec2432:LOT-0000",
     "ov:8a52c72b-10a1-4237-8d93-3e7a990dcf31:LOT-0001",
     "ov:8b592038-7a3a-4cd1-a55d-89ed393d9908:LOT-0001",
@@ -188,6 +191,7 @@
     "ov:9cdcc3f1-e1cd-4571-b4f3-9d02e1155cbc:LOT-0000",
     "ov:9fe424eb-8e43-47be-848a-016f66fe56cb:LOT-0001",
     "ov:a199666c-bc31-4331-9380-56932af42463:LOT-0001",
+    "ov:a1abbc5e-cd3a-400d-b025-3c1936874d10:LOT-0000",
     "ov:a1ea3674-c222-4637-8ff1-244b359fd6a6:LOT-0001",
     "ov:a46776ba-82d2-47e8-83b6-cd54341f8608:LOT-0001",
     "ov:a6fed95c-2db7-4359-80e8-7eaacef1f6b8:LOT-0000",
@@ -229,9 +233,9 @@
     "ov:ffee114f-ac01-46ab-9aab-30cb8f6320ba:LOT-0000"
   ],
   "new_guids": [
-    "ov:26097578:LOT-0000",
-    "ov:26097586:LOT-0000",
-    "ov:7ae36f71-dbff-4262-accf-23926dafeb13:LOT-0000",
-    "ov:db5e7c90-b3ec-4379-8cd9-11fa284775e1:LOT-0001"
+    "ov:3a839008-0959-48be-b169-0261a27bec58:LOT-0001",
+    "ov:57265709-8f8a-439f-8e87-80f6e97c8f19:LOT-0001",
+    "ov:8606b2b0-10b9-416d-aaa3-8bd05fb89e41:LOT-0001",
+    "ov:a1abbc5e-cd3a-400d-b025-3c1936874d10:LOT-0000"
   ]
 }
