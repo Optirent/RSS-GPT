@@ -112,3 +112,16 @@ produktive Workflow verwendet ausschließlich `radar.py`.
 Der erste GitHub-Abruf scheiterte an leerem XML für Bekanntmachung 772071-2026. Der Import verwendet jetzt bei unlesbarem Einzeldokument das amtliche TED-Tagespaket und prüft Dateiname, Inhalt und Bekanntmachungs-ID. Der [produktive Lauf 45585824684](https://github.com/Optirent/RSS-GPT/actions/runs/45585824684) importierte 97 TED-Bekanntmachungen vollständig bis zum 24.11.2026 und veröffentlichte den Datenstand `259c90b72`. Alle 115 zuvor offenen Ereignisse und sämtliche Meldebestätigungen blieben erhalten. Nach dem Import sind 196 Ereignisse offen; Ereignisse sind keine Anzahl neuer Verfahren. 62 Tests bestanden. Die tägliche Berichtsaufgabe zeigt den TED-Quellenstatus ausdrücklich an.
 
 Bei einem künftigen Quellfehler werden keine Teilmengen als vollständig markiert; `ted_status` und `ted_error` nennen den Zustand und der Import wird später wiederholt.
+
+## Quellenprüfung und Meldeabgleich
+
+Nach der Veröffentlichung prüft die Action zusätzlich, ob der Stand vom heutigen
+Berliner Kalendertag stammt und TED und öffentlichevergabe.de mindestens bis zum
+Vortag vollständig sind. Andernfalls schlägt die Action fehl, während der mit
+Warnhinweis veröffentlichte Teilstand und alle offenen Ereignisse erhalten bleiben.
+Der Chat-Bericht und die GitHub-Historie sind getrennte Systeme. Ein erfasster oder
+in einem Berichtsentwurf aufgeführter Treffer gilt erst nach einer nachweislichen
+Zustellung und einer ereignisbezogenen Quittung als gemeldet. Die tägliche
+Berichtsautomation muss diese Quittungen nach Zustellung zurückschreiben; diese
+Verbindung ist derzeit nicht implementiert. Alte offene Ereignisse dürfen nicht
+allein wegen ihres Alters oder einer ähnlichen Meldung pauschal quittiert werden.

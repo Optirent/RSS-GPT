@@ -8,6 +8,7 @@ on:
       - 'main.py'
       - 'radar.py'
       - 'radar_history.py'
+      - 'check_radar_health.py'
       - 'ted.py'
       - 'data/radar-receipts/*.json'
       - 'oeffentlichevergabe.py'
@@ -80,3 +81,5 @@ jobs:
           done
           echo "Pages publication was not confirmed within five minutes."
           exit 1
+      - name: Verify source freshness
+        run: python check_radar_health.py
