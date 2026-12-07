@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-03T09:07:08.328665+01:00",
-  "updated_at_display": "03.12.2026 09:07 CET",
-  "through": "2026-12-02",
-  "ov_target_through": "2026-12-02",
+  "updated_at": "2026-12-07T05:52:36.041581+01:00",
+  "updated_at_display": "07.12.2026 05:52 CET",
+  "through": "2026-12-06",
+  "ov_target_through": "2026-12-06",
   "ov_status": "complete",
   "ov_error": null,
   "ted_status": "complete",
   "ted_error": null,
-  "ted_through": "2026-12-02",
-  "ted_imported": 31,
+  "ted_through": "2026-12-06",
+  "ted_imported": 47,
   "bootstrap_since": "2026-09-01",
-  "items": 129,
-  "new_items": 4,
-  "new_passend": 0,
-  "new_pruefen": 4,
+  "items": 131,
+  "new_items": 12,
+  "new_passend": 1,
+  "new_pruefen": 11,
   "passend": 5,
-  "pruefen": 124,
-  "cross_source_duplicates_merged": 17,
+  "pruefen": 126,
+  "cross_source_duplicates_merged": 19,
   "sources": [
     "service.bund.de",
     "öffentlichevergabe.de",
@@ -48,6 +48,42 @@
       "sha256": [
         "7d7b7489b6b7ab868e5d8885bd8da013680d6c01d1bd0ac458d77c9cdd2de124",
         "6c0d3b3c998aad2c982b045feb8a32dd1fc0734595532b5067c0ddf90e5faec5"
+      ]
+    },
+    {
+      "period": "2026-12-03",
+      "source_period": "2026-12-03",
+      "notices": 1104,
+      "sha256": [
+        "8abaebe5be69eb80a3f97d66bc980a4f214587b90feea6685a0cf6532646fbd9",
+        "29ff5c204bef26353a7647ff494f6cfb3cabf452e3b738680667034da16c6a28"
+      ]
+    },
+    {
+      "period": "2026-12-04",
+      "source_period": "2026-12-04",
+      "notices": 1213,
+      "sha256": [
+        "c353530d24607bed9a09a7c6a80f5f57f3e51a5466593f7e476fee22f94e01c5",
+        "7cd25709670a528e3b4952961328b0cff48044da508190fbd873d1dbe5ab6f83"
+      ]
+    },
+    {
+      "period": "2026-12-05",
+      "source_period": "2026-12-05",
+      "notices": 422,
+      "sha256": [
+        "51aa02501459eedbf54b42d5b214f9c80f9d7d9ed85ea6bd7f6a1ca0e4de64a0",
+        "c4adc180cf81c467f4bf843e21d0313e5a1cb323e324cf33570e1702c0dc5c26"
+      ]
+    },
+    {
+      "period": "2026-12-06",
+      "source_period": "2026-12-06",
+      "notices": 600,
+      "sha256": [
+        "0e082d1d50882ef6dc205da00e625a10854af60032dcf19ae28ee86272574299",
+        "991859fde1a63eada7eb55e4bb95568c1dff5e58df99f5813e1b463cc4817240"
       ]
     }
   ],
