@@ -133,12 +133,21 @@ def capture(history, rows, observed_at, snapshot_id, metadata=None):
         raise ValueError('Cannot replay observations out of order')
     day = stamp.astimezone(BERLIN).date().isoformat()
     rows = copy.deepcopy(rows)
+    original_keys = {r['key'] for r in rows}
+    proposals = {}
     for row in rows:
         aliases = [r for r in history['records'].values()
                    if row['rss_guid'] in r['aliases'] and
                    (not r['current'].get('lot_id') or r['current']['lot_id'] == row.get('lot_id'))]
         if row['key'] not in history['records'] and len(aliases) == 1:
-            row['key'] = aliases[0]['key']
+            target = aliases[0]['key']
+            if target not in original_keys:
+                proposals.setdefault(target, []).append(row)
+    # An explicit current identity takes priority over an old RSS alias.
+    # Ambiguous aliases stay separate, preserving every notice and lot.
+    for target, candidates in proposals.items():
+        if len(candidates) == 1:
+            candidates[0]['key'] = target
     current = {r['key'] for r in rows}
     if len(current) != len(rows):
         raise ValueError('Duplicate identities')

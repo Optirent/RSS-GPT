@@ -102,6 +102,23 @@ class HistoryTests(unittest.TestCase):
         self.assertEqual(len(self.h['records']), 1)
         self.assertEqual(self.h['events'][-1]['kind'], 'changed')
 
+    def test_alias_collision_keeps_both_notice_ids_and_open_events(self):
+        alias = 'https://service.bund.de/a'
+        self.capture([sample(rss_guid=alias)])
+        old_event = self.h['events'][0]['id']
+        other = sample(key='ov:n2:LOT-0001', notice_id='n2', rss_guid=alias)
+        self.capture([other, sample()], 26)
+        self.assertEqual(set(self.h['records']), {'ov:n1:LOT-0001', 'ov:n2:LOT-0001'})
+        self.assertIn(old_event, {event['id'] for event in h.delta(self.h)['pending_events']})
+        self.assertEqual(self.h['records']['ov:n2:LOT-0001']['current']['notice_id'], 'n2')
+
+    def test_multiple_candidates_for_old_alias_remain_separate(self):
+        alias = 'https://service.bund.de/a'
+        self.capture([sample(rss_guid=alias)])
+        self.capture([sample(key='ov:n2:LOT-0001', notice_id='n2', rss_guid=alias),
+                      sample(key='ov:n3:LOT-0001', notice_id='n3', rss_guid=alias)], 26)
+        self.assertEqual(set(self.h['records']), {'ov:n1:LOT-0001', 'ov:n2:LOT-0001', 'ov:n3:LOT-0001'})
+
     def test_ids_normalize_tracking_subreport_and_lots(self):
         self.assertEqual(h.identity('ov:ABC:lot-0001', []), ('ov:abc:LOT-0001','abc','LOT-0001'))
         self.assertEqual(h.identity('https://www.service.bund.de/subreport15/x?utm_x=y', [])[0],
