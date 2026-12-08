@@ -1035,7 +1035,9 @@
         "source_status": "Abgelaufen",
         "corrects": [],
         "rss_present": false
-      }
+      },
+      "seen_at": "2026-12-08T12:20:26.016Z",
+      "seen_id": "radar-web:ccfb1ca8-1e97-4ee4-b98e-8b68848e93cc"
     },
     {
       "id": "5f0be9a84c7d28951103c6f1812bde0cec0ad9d2d8ea15d876c1e481d8bf7584",
@@ -14033,51 +14035,6 @@
       }
     },
     {
-      "id": "ec376d2044fde943ee0d07b58e3756558973b6107957103c00057ab307e1cd7b",
-      "key": "ov:fd4d6423-1432-4812-a5a2-ee6765985bb0:LOT-0001",
-      "kind": "changed",
-      "observed_at": "2026-12-08T11:15:36.189484+01:00",
-      "day": "2026-12-08",
-      "snapshot_id": "feed:c43642ec6feee795ac31ee49e5063b976f7d7d6978e17aafc5376c48cde2fafd",
-      "changed_fields": [
-        "description",
-        "original_source",
-        "publication",
-        "rss_present",
-        "source_status",
-        "sources",
-        "status"
-      ],
-      "report_required": true,
-      "reported_at": null,
-      "receipt_id": null,
-      "current_status": "ted_only",
-      "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T13:13:16.041636+01:00",
-      "after": {
-        "key": "ov:fd4d6423-1432-4812-a5a2-ee6765985bb0:LOT-0001",
-        "notice_id": "fd4d6423-1432-4812-a5a2-ee6765985bb0",
-        "lot_id": "LOT-0001",
-        "rss_guid": "ov:fd4d6423-1432-4812-a5a2-ee6765985bb0:LOT-0001",
-        "title": "BLB NRW Münster / Amtsgericht Münster - Geb. 4 / Baustelleneinrichtung / 060-26-00301",
-        "rating": "Prüfen",
-        "buyer": "Bau- und Liegenschaftsbetrieb NRW Münster",
-        "location": "48149 Münster DEA33",
-        "procedure_id": "ee8e74e0-b46b-49e1-9d68-f00aba65fea3",
-        "deadline": "2026-12-08T09:30:00+01:00",
-        "publication": "Fri, 06 Nov 2026 00:00:00 +0000",
-        "original_source": "https://ted.europa.eu/de/notice/-/detail/773117-2026",
-        "sources": [
-          "https://ted.europa.eu/de/notice/-/detail/773117-2026"
-        ],
-        "status": "ted_only",
-        "version": "01",
-        "source_status": "Abgelaufen",
-        "corrects": [],
-        "rss_present": false
-      }
-    },
-    {
       "id": "5f0be9a84c7d28951103c6f1812bde0cec0ad9d2d8ea15d876c1e481d8bf7584",
       "key": "ov:05776e8e-2cbc-494b-8f96-d6fce2b0048c:LOT-0001",
       "kind": "changed",
@@ -14212,9 +14169,9 @@
   ],
   "counts": {
     "daily_events": 29,
-    "pending_events": 270,
+    "pending_events": 269,
     "captured_entities": 255,
-    "seen_events": 1,
+    "seen_events": 2,
     "new_rss_entries": 0,
     "new_entities": 0,
     "identified_procedures_among_new": 0,
