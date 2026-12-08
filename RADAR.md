@@ -52,15 +52,15 @@ mit Suche und den Einstufungsfiltern „Passend“ und „Prüfen“ zur Verfüg
 Ein Datensatz kann mehrere Ereignisse haben. Die Verfahrenskennung kann fehlen,
 und LOT-0000 kann das Gesamtverfahren bezeichnen. Die Ansicht ist rein lesend.
 Die Quellenstatuszeile weist unvollständige Abrufe aus. Die Daten werden je
-Ansicht geladen; bei einem Fehler bleibt die Ansicht mit einer Fehlermeldung
-und der Möglichkeit zum erneuten Laden erreichbar. Dazu ist JavaScript
-erforderlich. Die vorhandenen JSON- und RSS-Dateien bleiben direkt abrufbar.
+Ansicht geladen. Bei einem Fehler zeigt die Ansicht die betroffene Datei
+und bietet erneutes Laden an. Die Ansichten benötigen JavaScript. Die
+vorhandenen JSON- und RSS-Dateien bleiben direkt abrufbar.
 `docs/radar-status.json` enthält zusätzlich die Anzahl zusammengeführter Dubletten
 und Details zu Abruffehlern.
 
 ## Aktualisierung
 
-- Täglich 05:00 UTC (06:00 MEZ / 07:00 MESZ); GitHub kann geplante Läufe verzögert starten.
+- Täglich 05:17 UTC (06:17 MEZ / 07:17 MESZ). GitHub kann geplante Läufe verzögert starten.
 - öffentlichevergabe.de liefert abgeschlossene Veröffentlichungstage, daher bis
   zum Vortag. service.bund.de wird zusätzlich direkt abgefragt.
 - Erstimport ab 01.09.2026. Ältere noch offene Verfahren können fehlen.
@@ -71,9 +71,10 @@ und Details zu Abruffehlern.
 - Stimmen Tagesübersicht und XML-Details nicht überein, wird automatisch der
   vollständige Monat abgerufen und erneut auf Vollständigkeit geprüft. Schlägt auch
   diese Prüfung fehl, bleiben Feed und Abrufstand unverändert.
-- Alle Quellen müssen erfolgreich abrufbar und syntaktisch gültig sein.
-  Bei Fehlern bricht der Lauf vor der Veröffentlichung ab; der letzte gute Feed
-  und sein Datenstand bleiben erhalten. Der Fehler ist in GitHub Actions sichtbar.
+- Bei einem abgefangenen Quellfehler bleibt der letzte verifizierte Stand
+  dieser Quelle erhalten. Erfolgreich aktualisierte Quellen können
+  veröffentlicht werden. Der Quellenstatus kennzeichnet den Teilstand,
+  und die Aktualitätsprüfung in GitHub Actions meldet den Ausfall.
 - Nach dem Commit der Daten fordert der Workflow ausdrücklich einen GitHub-Pages-
   Build an und prüft dessen Erfolg. So wird auch ein vom Workflow erzeugter Commit
   veröffentlicht, ohne von einem weiteren Push-Auslöser abhängig zu sein.
