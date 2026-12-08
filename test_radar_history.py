@@ -86,6 +86,76 @@ class HistoryTests(unittest.TestCase):
             h.acknowledge(self.h, [self.h['events'][0]['id'], 'unknown'], 'R', 'proof', '2026-11-26T08:00:00Z')
         self.assertEqual(self.h, before)
 
+    def test_seen_snapshot_keeps_later_revision_and_new_lot_open(self):
+        self.capture([sample()])
+        first = self.h['events'][0]['id']
+        snapshot = h.delta(self.h)
+        selection = dict(snapshot_commit='a' * 40, mode='all', event_ids=[first])
+        run = dict(created_at='2026-11-26T09:00:00+01:00', id=123,
+                   actor={'login': 'reader'}, html_url='https://github.com/example/repo/actions/runs/123')
+        self.capture([sample(deadline='2027-01-01'),
+                      sample(key='ov:n1:LOT-0002', rss_guid='ov:n1:LOT-0002', lot_id='LOT-0002')], 26)
+        self.assertEqual(h.confirm_seen(self.h, selection, snapshot, run), 1)
+        self.assertEqual(h.confirm_seen(self.h, selection, snapshot, run), 0)
+        self.assertEqual(h.confirm_seen(self.h, selection, snapshot, dict(run, id=124)), 0)
+        self.assertEqual(len(self.h['seen_receipts']), 1)
+        self.assertEqual(self.h['events'][0]['seen_at'], run['created_at'])
+        self.assertIsNone(self.h['events'][0]['reported_at'])
+        self.assertEqual(self.h['receipts'], [])
+        self.assertEqual({e['id'] for e in h.delta(self.h)['pending_events']},
+                         {e['id'] for e in self.h['events'][1:]})
+        self.assertEqual(len(self.h['records']), 2)
+
+        h.acknowledge(self.h, [first], 'report', 'delivered message', '2026-11-26T09:01:00+01:00')
+        self.assertEqual(self.h['events'][0]['receipt_id'], 'report')
+        self.assertEqual(self.h['events'][0]['seen_id'], 'github-actions:123')
+        h.validate(self.h)
+
+    def test_seen_single_then_bulk_overlap_and_unchanged_return(self):
+        second = sample(key='ov:n1:LOT-0002', rss_guid='ov:n1:LOT-0002', lot_id='LOT-0002')
+        self.capture([sample(), second])
+        snapshot = h.delta(self.h)
+        first, other = (event['id'] for event in snapshot['pending_events'])
+        selection = dict(snapshot_commit='b' * 40, mode='single', event_ids=[first])
+        run = dict(created_at='2026-11-26T09:00:00+01:00', id=123,
+                   actor={'login': 'reader'}, html_url='https://github.com/example/repo/actions/runs/123')
+        self.assertEqual(h.confirm_seen(self.h, selection, snapshot, run), 1)
+        self.assertEqual([e['id'] for e in h.delta(self.h)['pending_events']], [other])
+        bulk = dict(snapshot_commit=selection['snapshot_commit'], mode='all',
+                    event_ids_sha256=h.digest(sorted([first, other])))
+        self.assertEqual(h.confirm_seen(self.h, bulk, snapshot, dict(run, id=124)), 1)
+        self.assertEqual(self.h['events'][0]['seen_id'], 'github-actions:123')
+        self.assertEqual(self.h['events'][1]['seen_id'], 'github-actions:124')
+        self.capture([], 26)
+        self.capture([sample(), second], 27)
+        self.assertEqual(h.delta(self.h)['pending_events'], [])
+        self.assertEqual(len(self.h['records']), 2)
+        h.validate(self.h)
+
+    def test_seen_rejects_partial_bulk_unknown_duplicate_and_pre_observation(self):
+        self.capture([sample(),
+                      sample(key='ov:n1:LOT-0002', rss_guid='ov:n1:LOT-0002', lot_id='LOT-0002')])
+        snapshot = h.delta(self.h)
+        first, other = (event['id'] for event in snapshot['pending_events'])
+        run = dict(created_at='2026-11-26T09:00:00+01:00', id=123,
+                   actor={'login': 'reader'}, html_url='https://github.com/example/repo/actions/runs/123')
+        before = copy.deepcopy(self.h)
+        for mode, ids, metadata in (
+            ('all', [first], run),
+            ('all', [first, other, '0' * 64], run),
+            ('single', [first, first], run),
+            ('single', ['0' * 64], run),
+            ('single', [], run),
+            ('all', [first, other], dict(run, created_at='2026-11-24T08:00:00Z')),
+        ):
+            with self.subTest(mode=mode, ids=ids), self.assertRaises(ValueError):
+                h.confirm_seen(self.h, dict(snapshot_commit='c' * 40, mode=mode, event_ids=ids), snapshot, metadata)
+            self.assertEqual(self.h, before)
+        with self.assertRaises(ValueError):
+            h.confirm_seen(self.h, dict(snapshot_commit='c' * 40, mode='all',
+                                        event_ids_sha256=h.digest([first])), snapshot, run)
+        self.assertEqual(self.h, before)
+
     def test_explicit_correction_not_counted_as_new(self):
         self.capture([sample()])
         self.capture([sample(key='ov:n2:LOT-0001', notice_id='n2', rss_guid='ov:n2:LOT-0001', corrects=['n1'])], 26)

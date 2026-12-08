@@ -14,8 +14,10 @@ werden nicht zusammengeführt. Freitext-Lose werden nicht erfunden.
 
 - `daily_events`: alle Ereignisse des letzten Erfassungstags (Europe/Berlin),
   auch bei mehreren Läufen an diesem Tag. Am nächsten Tag beginnt nur diese Liste neu.
-- `pending_events`: sämtliche meldepflichtigen Ereignisse ohne Zustellbestätigung,
-  unabhängig von Alter, Frist, Einstufung und aktuellem Feed-Vorkommen.
+- `pending_events`: sämtliche meldepflichtigen Ereignisse ohne Gesehen- oder
+  Zustellbestätigung, unabhängig von Alter, Frist, Einstufung und aktuellem
+  Feed-Vorkommen. Wenn entweder `seen_at` oder `reported_at` vorliegt,
+  entfällt das Ereignis aus der offenen Liste.
 - Zähler für RSS-Neueinträge, normalisierte neue Datensätze, identifizierte
   Verfahrenskennungen und explizite Los-IDs. Unbekannte Verfahrenskennungen werden
   separat ausgewiesen; LOT-0000 belegt keine Anzahl fachlicher Lose.
@@ -60,6 +62,35 @@ fehlgeschlagene Zustellungen sind keine Belege. Der aufrufende Berichtsprozess
 muss den Nachweis prüfen; das Python-Programm kann Chat-Zustellung nicht selbst
 bestätigen. Bei fehlenden Schreibrechten bleiben Ereignisse offen. Der nächste
 Bericht gleicht sie gegen tatsächlich vorhandene frühere Berichte ab.
+
+## Gesehen-Bestätigung
+
+Unter „Offene Meldungen“ kann man ein einzelnes Ereignis oder die gesamte offene
+Liste bestätigen. Der Radar gleicht die Auswahl beim Klick mit der Tagesdatei an
+einem festen Commit des Hauptzweigs ab. Hat sich die Sammelauswahl inzwischen
+geändert, aktualisiert der Radar die Liste und bittet um erneute Auswahl.
+Die Sammelbestätigung umfasst auch Einträge, die Suche oder Filter ausblenden.
+
+Der Dialog erstellt die GitHub-Eingabe mit Commit, Auswahlmodus und den exakten
+Ereignis-IDs. Bei sehr großen Listen bindet ein SHA-256-Prüfwert dieselbe exakte
+ID-Liste innerhalb des GitHub-Eingabelimits. Den Inhalt im Workflow
+[OPTIRENT Meldungen als gesehen bestätigen](https://github.com/Optirent/RSS-GPT/actions/workflows/radar-seen.yml)
+unter „Run workflow“, Zweig `main`, ins Feld `selection` übernehmen und den Lauf
+starten. GitHub verlangt einen angemeldeten Benutzer mit Schreibzugriff.
+
+Der Workflow prüft die IDs gegen den gepinnten Hauptzweig-Stand. Sein von GitHub
+belegter Erstellungszeitpunkt, die Run-ID, der GitHub-Benutzer und der Lauf-Link
+werden mit der Auswahl in `seen_receipts` erfasst. `seen_at` und `seen_id`
+verweisen am Ereignis auf die erste Gesehen-Bestätigung. Wiederholungen und
+überlappende Auswahlen erhalten die erste Bestätigung. `reported_at` und
+`receipt_id` werden weiterhin ausschließlich über separat belegte
+Chat-Zustellungen gesetzt. Bestehende Zustellbestätigungen bleiben gültig.
+
+Der Workflow speichert Historie und Tagesdatei in einem Commit und fordert einen
+Pages-Build an. Er braucht keinen Quellenabruf. Ein später erfasstes Ereignis hat
+eine eigene ID und bleibt offen. Aktiver RSS-Bestand und Archiv bleiben verfügbar.
+Die tägliche Berichtsautomation verwendet `pending_events` aus demselben zentralen
+Datenstand und braucht Gesehen-Bestätigungen daher nicht selbst zu quittieren.
 
 ## Migration am 25.11.2026
 

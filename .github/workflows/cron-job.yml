@@ -15,6 +15,7 @@ on:
       - 'optirent_filter.py'
       - 'test_*.py'
       - 'requirements.txt'
+      - 'scripts/publish-radar-pages.sh'
       - '.github/workflows/cron-job.yml'
   schedule:
     # Avoid GitHub Actions' peak load at the start of the hour.
@@ -22,7 +23,7 @@ on:
 
 concurrency:
   group: optirent-rss-refresh
-  cancel-in-progress: false
+  queue: max
 
 permissions:
   contents: write
@@ -62,24 +63,6 @@ jobs:
       - name: Publish and verify GitHub Pages
         env:
           GH_TOKEN: ${{ github.token }}
-        run: |
-          expected_commit=$(git rev-parse HEAD)
-          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
-          for attempt in $(seq 1 60); do
-            build=$(gh api "repos/$GITHUB_REPOSITORY/pages/builds/latest")
-            build_commit=$(echo "$build" | jq -r .commit)
-            build_status=$(echo "$build" | jq -r .status)
-            if [ "$build_commit" = "$expected_commit" ] && [ "$build_status" = "built" ]; then
-              echo "Published $expected_commit"
-              exit 0
-            fi
-            if [ "$build_commit" = "$expected_commit" ] && [ "$build_status" = "errored" ]; then
-              echo "$build" | jq .error
-              exit 1
-            fi
-            sleep 5
-          done
-          echo "Pages publication was not confirmed within five minutes."
-          exit 1
+        run: bash scripts/publish-radar-pages.sh
       - name: Verify source freshness
         run: python check_radar_health.py

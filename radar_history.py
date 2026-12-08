@@ -1,4 +1,4 @@
-"""Append-only observations and explicit, event-level delivery receipts.
+"""Append-only observations, delivery receipts and user confirmations.
 
 RSS remains the public inventory; absence from it does not mean cancellation.
 Only a receipt with evidence changes captured events to reported events.
@@ -25,6 +25,8 @@ FEED = 'docs/optirent-ausschreibungen.xml'
 HISTORY = 'docs/optirent-ausschreibungen-historie.json'
 DELTA = 'docs/optirent-ausschreibungen-neu.json'
 BERLIN = ZoneInfo('Europe/Berlin')
+EVENT_ID = re.compile(r'[0-9a-f]{64}')
+COMMIT_ID = re.compile(r'[0-9a-f]{40}')
 
 
 def clean(value):
@@ -114,12 +116,21 @@ def validate(history):
     receipts = {r['report_id']: r for r in history['receipts']}
     if len(receipts) != len(history['receipts']):
         raise ValueError('Duplicate receipt IDs')
+    confirmations = history.get('seen_receipts', [])
+    seen = {r['seen_id']: r for r in confirmations}
+    if len(seen) != len(confirmations):
+        raise ValueError('Duplicate user confirmation IDs')
     for e in events:
         if e['key'] not in records or e['id'] not in records[e['key']]['event_ids']:
             raise ValueError('Missing history record')
         if e['reported_at'] and (e['receipt_id'] not in receipts or
                                 e['id'] not in receipts[e['receipt_id']]['event_ids']):
             raise ValueError('Reported event has no receipt')
+        seen_id = e.get('seen_id')
+        if e.get('seen_at') or seen_id:
+            if (seen_id not in seen or e['id'] not in seen[seen_id]['event_ids']
+                    or e.get('seen_at') != seen[seen_id]['seen_at']):
+                raise ValueError('Seen event has no matching user confirmation')
 
 
 def capture(history, rows, observed_at, snapshot_id, metadata=None):
@@ -214,11 +225,72 @@ def acknowledge(history, event_ids, report_id, evidence, reported_at):
         events[eid].update(reported_at=reported_at, receipt_id=report_id)
 
 
+def is_pending(event):
+    return event['report_required'] and not (event['reported_at'] or event.get('seen_at'))
+
+
+def confirm_seen(history, selection, snapshot_delta, run):
+    """Apply exactly the IDs the user selected from an immutable published queue."""
+    snapshot_commit = selection['snapshot_commit']
+    if not COMMIT_ID.fullmatch(snapshot_commit):
+        raise ValueError('Expected an immutable snapshot commit')
+    snapshot_pending = snapshot_delta['pending_events']
+    open_ids = {event['id'] for event in snapshot_pending if is_pending(event)}
+    if (snapshot_delta['schema'] != 1 or len(open_ids) != len(snapshot_pending)
+            or len(open_ids) != snapshot_delta['counts']['pending_events']):
+        raise ValueError('Snapshot does not contain a complete open queue')
+    mode = selection['mode']
+    if 'event_ids' in selection:
+        event_ids = selection['event_ids']
+        if not isinstance(event_ids, list) or not event_ids or any(
+            not isinstance(eid, str) or not EVENT_ID.fullmatch(eid) for eid in event_ids
+        ) or len(set(event_ids)) != len(event_ids):
+            raise ValueError('Expected explicit, distinct event IDs')
+        selected = set(event_ids)
+    elif (mode == 'all' and open_ids
+          and selection.get('event_ids_sha256') == digest(sorted(open_ids))):
+        # A digest binds the same exact sorted ID list when GitHub's input is too small.
+        selected = open_ids
+    else:
+        raise ValueError('Expected a non-empty event selection matching the snapshot')
+    if mode == 'single':
+        if len(selected) != 1 or not selected <= open_ids:
+            raise ValueError('Single confirmation must select one open event from the snapshot')
+    elif mode != 'all' or selected != open_ids:
+        raise ValueError('Bulk confirmation must match the open IDs of the snapshot exactly')
+
+    events = {e['id']: e for e in history['events']}
+    if not selected <= events.keys() or any(not events[eid]['report_required'] for eid in selected):
+        raise ValueError('Selection contains an unknown or non-reportable event')
+    seen_at = run['created_at']
+    stamp = dt.datetime.fromisoformat(seen_at)
+    if stamp.tzinfo is None or any(
+        stamp < dt.datetime.fromisoformat(events[eid]['observed_at']) for eid in selected
+    ):
+        raise ValueError('Expected a proven confirmation time after observation')
+    receipt = dict(seen_id=f"github-actions:{run['id']}", event_ids=sorted(selected),
+                   seen_at=seen_at, snapshot_commit=snapshot_commit,
+                   actor=run['actor']['login'], evidence=run['html_url'])
+    existing = next((r for r in history.get('seen_receipts', [])
+                     if r['seen_id'] == receipt['seen_id']), None)
+    if existing is not None:
+        if existing != receipt:
+            raise ValueError('Conflicting user confirmation')
+        return 0
+    unseen = [events[eid] for eid in selected if not events[eid].get('seen_at')]
+    if not unseen:
+        return 0
+    history.setdefault('seen_receipts', []).append(receipt)
+    for event in unseen:
+        event.update(seen_at=seen_at, seen_id=receipt['seen_id'])
+    return len(unseen)
+
+
 def delta(history):
     latest = history['snapshots'][-1] if history['snapshots'] else None
     day = latest['day'] if latest else None
     daily = [e for e in history['events'] if e['day'] == day]
-    pending = [e for e in history['events'] if e['report_required'] and e['reported_at'] is None]
+    pending = [e for e in history['events'] if is_pending(e)]
     new = [e for e in daily if e['kind'] == 'new']
     procedures = {e['after'].get('procedure_id') for e in new} - {None, ''}
     def compact(event):
@@ -231,6 +303,7 @@ def delta(history):
     return dict(schema=1, day=day, snapshot=latest, daily_events=list(map(compact,daily)),
                 pending_events=list(map(compact,pending)), counts=dict(daily_events=len(daily),
                 pending_events=len(pending), captured_entities=len(history['records']),
+                seen_events=sum(bool(e.get('seen_at')) for e in history['events']),
                 new_rss_entries=len({e['after']['rss_guid'] for e in new if e['after'].get('rss_present',True)}),
                 new_entities=len(new), identified_procedures_among_new=len(procedures),
                 new_with_unknown_procedure=sum(not e['after'].get('procedure_id') for e in new),
@@ -239,7 +312,7 @@ def delta(history):
                 migration=history.get('migration'),
                 limitations=['LOT-0000 is a source lot ID, not evidence of separate specialist lots.',
                              'Feed absence is not cancellation; procedure IDs may be unknown.',
-                             'Captured is not reported. Unknown historical delivery remains pending.'])
+                             'User confirmations close open events without recording report delivery.'])
 
 
 def payloads(history):
@@ -279,13 +352,27 @@ def migrate(root, base=BASE, head='HEAD'):
     return history
 
 
+def apply_seen_dispatch(history, root, selection, run):
+    commit = selection['snapshot_commit']
+    if not COMMIT_ID.fullmatch(commit):
+        raise ValueError('Expected an immutable snapshot commit')
+    if run['event'] != 'workflow_dispatch' or run['head_branch'] != 'main':
+        raise ValueError('Expected an authenticated GitHub Actions dispatch on main')
+    git = ['git', '-C', str(root)]
+    subprocess.run([*git, 'merge-base', '--is-ancestor', commit, 'HEAD'], check=True)
+    snapshot = json.loads(subprocess.check_output([*git, 'show', f'{commit}:{DELTA}']))
+    return confirm_seen(history, selection, snapshot, run)
+
+
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument('command', choices=['migrate', 'ack'])
+    p.add_argument('command', choices=['migrate', 'ack', 'seen'])
     p.add_argument('--root', type=Path, default=Path('.'))
     p.add_argument('--base', default=BASE)
     p.add_argument('--head', default='HEAD')
     p.add_argument('--receipt', type=Path)
+    p.add_argument('--event', type=Path)
+    p.add_argument('--run', type=Path)
     args = p.parse_args()
     path = args.root / HISTORY
     if args.command == 'migrate':
@@ -295,7 +382,16 @@ def main():
     else:
         history = json.loads(path.read_text(encoding='utf-8'))
         validate(history)
-        acknowledge(history, **json.loads(args.receipt.read_text(encoding='utf-8')))
+        if args.command == 'ack':
+            acknowledge(history, **json.loads(args.receipt.read_text(encoding='utf-8')))
+        else:
+            event = json.loads(args.event.read_text(encoding='utf-8'))
+            selection = json.loads(event['inputs']['selection'])
+            run = json.loads(args.run.read_text(encoding='utf-8'))
+            applied = apply_seen_dispatch(history, args.root, selection, run)
+            print(f'{applied} Ereignisse neu als gesehen bestätigt.')
+            if not applied:
+                return
     for name, data in payloads(history).items():
         target = args.root / name
         target.parent.mkdir(parents=True, exist_ok=True)

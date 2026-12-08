@@ -45,12 +45,14 @@ mit Suche und den Einstufungsfiltern „Passend“ und „Prüfen“ zur Verfüg
 |---|---|
 | Neue Ausschreibungen | Nur Neuaufnahmen (`kind: new`) des letzten erfassten Berliner Kalendertags aus `daily_events`. |
 | Alle aktiven Ausschreibungen | Veröffentlichter RSS-Bestand, einschließlich Einträgen mit Status „Prüfen“. |
-| Noch nicht gemeldete Ausschreibungen | Vollständige Liste `pending_events`, einschließlich abgelaufener, verschwundener und TED-only-Einträge. |
+| Offene Meldungen | Vollständige Liste `pending_events`, einschließlich abgelaufener, verschwundener und TED-only-Einträge. |
 | Änderungen und Berichtigungen | Historische Ereignisse `changed` und `correction` mit verfügbaren Vorher-/Nachherwerten. |
 | Archiv (Historie) | Alle erfassten Bekanntmachungs-/Losdatensätze mit ihrem Verlauf, einschließlich später verschwundener Einträge. |
 
 Ein Datensatz kann mehrere Ereignisse haben. Die Verfahrenskennung kann fehlen,
-und LOT-0000 kann das Gesamtverfahren bezeichnen. Die Ansicht ist rein lesend.
+und LOT-0000 kann das Gesamtverfahren bezeichnen. „Offene Meldungen“ bietet
+Einzel- und Sammelbestätigung über den angemeldeten GitHub-Workflow.
+Die Schritte und die Speicherung sind in [HISTORY.md](HISTORY.md) dokumentiert.
 Die Quellenstatuszeile weist unvollständige Abrufe aus. Die Daten werden je
 Ansicht geladen. Bei einem Fehler zeigt die Ansicht die betroffene Datei
 und bietet erneutes Laden an. Die Ansichten benötigen JavaScript. Die

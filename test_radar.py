@@ -202,13 +202,14 @@ class RadarTests(unittest.TestCase):
         page = page_html(status).decode('utf-8')
         for value, label in (
             ('neu', 'Neue Ausschreibungen'), ('aktiv', 'Alle aktiven Ausschreibungen'),
-            ('offen', 'Noch nicht gemeldete Ausschreibungen'),
+            ('offen', 'Offene Meldungen'),
             ('aenderungen', 'Änderungen und Berichtigungen'), ('archiv', 'Archiv (Historie)'),
         ):
             self.assertIn(f'<option value="{value}">{label}</option>', page)
         self.assertIn(f'datetime="{NOW.isoformat()}">&lt;08:00&gt;', page)
         self.assertIn('Vollständig bis 2026-11-04', page)
         self.assertIn('letzter vollständiger Stand 2026-11-03', page)
+        self.assertIn('Alle offenen Meldungen als gesehen markieren', page)
         self.assertIn('letzter verfügbarer Bestand', page)
 
     def test_rss_escapes_untrusted_text(self):

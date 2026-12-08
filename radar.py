@@ -311,6 +311,11 @@ PAGE = Template(r'''<!doctype html>
   input, select, button { font: inherit; color: inherit; background: white; padding: .6rem;
     border: 1px solid #8198a3; border-radius: .35rem; min-width: 0; width: 100%; box-sizing: border-box }
   button { cursor: pointer; width: auto }
+  button:disabled { cursor: wait; opacity: .65 }
+  dialog { width: min(32rem, calc(100% - 3rem)); box-sizing: border-box; color: inherit;
+    border: 1px solid #8198a3; border-radius: .55rem; padding: 1.25rem }
+  dialog::backdrop { background: rgb(23 52 66 / 45%) }
+  dialog textarea { box-sizing: border-box; width: 100%; font: .85rem/1.5 monospace }
   :focus-visible { outline: 3px solid #007898; outline-offset: 3px }
   article { padding: 1.1rem; background: white; border: 1px solid #cbdce4;
     border-radius: .55rem; margin: .85rem 0; overflow-wrap: anywhere }
@@ -342,7 +347,7 @@ PAGE = Template(r'''<!doctype html>
       <select id="scope">
         <option value="neu">Neue Ausschreibungen</option>
         <option value="aktiv">Alle aktiven Ausschreibungen</option>
-        <option value="offen">Noch nicht gemeldete Ausschreibungen</option>
+        <option value="offen">Offene Meldungen</option>
         <option value="aenderungen">Änderungen und Berichtigungen</option>
         <option value="archiv">Archiv (Historie)</option>
       </select>
@@ -359,6 +364,8 @@ PAGE = Template(r'''<!doctype html>
     <h2 id="heading"></h2>
     <p id="scope-note"></p>
     <p id="count" role="status"></p>
+    <button id="seen-all" type="button" hidden>Alle offenen Meldungen als gesehen markieren</button>
+    <p id="seen-status" role="status" hidden></p>
     <p id="error" class="warning" role="alert" hidden></p>
     <button id="retry" type="button" hidden>Erneut laden</button>
     <div id="results"></div>
@@ -367,6 +374,19 @@ PAGE = Template(r'''<!doctype html>
     „Prüfen“ umfasst unter anderem unklare Leistungen, Vorinformationen und Einträge ohne gesicherte Frist.
     Maßgeblich sind die Originalunterlagen.
   </footer>
+  <dialog id="seen-dialog" aria-labelledby="seen-title" aria-describedby="seen-summary">
+    <h2 id="seen-title">Als gesehen bestätigen</h2>
+    <p id="seen-summary"></p>
+    <p>Kopieren Sie die Auswahl, öffnen Sie GitHub und melden Sie sich mit Schreibzugriff an.
+      Wählen Sie „Run workflow“, fügen Sie die Auswahl in das Feld „selection“ ein und starten Sie den Workflow auf „main“.</p>
+    <label>Auswahl für GitHub <textarea id="seen-selection" rows="3" readonly spellcheck="false"></textarea></label>
+    <p><button id="seen-copy" type="button">Auswahl kopieren</button>
+      <a href="https://github.com/Optirent/RSS-GPT/actions/workflows/radar-seen.yml"
+        target="_blank" rel="noopener noreferrer">Workflow auf GitHub öffnen</a></p>
+    <p id="seen-copy-status" role="status"></p>
+    <p>Wenn der GitHub-Lauf erfolgreich ist, laden Sie diese Seite neu.</p>
+    <button id="seen-cancel" type="button" autofocus>Schließen</button>
+  </dialog>
 </main>
 <script>
 const feedFile = 'optirent-ausschreibungen.xml';
@@ -388,7 +408,7 @@ const views = {
   neu: {file: deltaFile, unit: 'Neuaufnahmen'},
   aktiv: {file: feedFile, unit: 'Feed-Einträge'},
   offen: {file: deltaFile, unit: 'offene Meldeereignisse',
-    note: 'Alle Ereignisse ohne erfasste Zustellbestätigung, einschließlich abgelaufener und nicht im RSS-Feed enthaltener Einträge. Das Anzeigen ändert den Meldestatus nicht.'},
+    note: 'Ereignisse ohne Gesehen- oder Zustellbestätigung, einschließlich abgelaufener Einträge und Einträge außerhalb des RSS-Feeds.'},
   aenderungen: {file: historyFile, unit: 'Änderungs- und Berichtigungsereignisse',
     note: 'Erfasste Änderungen und Berichtigungen aus der Historie, einschließlich bereits gemeldeter Ereignisse.'},
   archiv: {file: historyFile, unit: 'Bekanntmachungs-/Losdatensätze',
@@ -398,6 +418,8 @@ const views = {
 const byId = id => document.getElementById(id);
 const scope = byId('scope'), search = byId('search'), rating = byId('rating');
 const results = byId('results'), count = byId('count'), error = byId('error'), retry = byId('retry');
+const seenAll = byId('seen-all'), seenStatus = byId('seen-status'), seenDialog = byId('seen-dialog');
+const seenSelection = byId('seen-selection'), seenCopyStatus = byId('seen-copy-status');
 const snapshot = byId('snapshot').dateTime;
 const berlinDate = new Intl.DateTimeFormat('sv-SE', {timeZone: 'Europe/Berlin'});
 const dateTime = new Intl.DateTimeFormat('de-DE', {
@@ -407,6 +429,8 @@ const sourceCache = new Map();
 let activeView;
 let visibleCards = [];
 let requestNumber = 0;
+let openQueue;
+let checkingQueue = false;
 
 if (berlinDate.format(new Date(snapshot)) < berlinDate.format(new Date())) byId('stale').hidden = false;
 
@@ -499,6 +523,70 @@ function load(file) {
   return sourceCache.get(file);
 }
 
+async function currentQueue() {
+  const options = {cache: 'no-store', signal: AbortSignal.timeout(15000)};
+  const tip = await fetch('https://api.github.com/repos/Optirent/RSS-GPT/branches/main?check=' + Date.now(), options);
+  if (!tip.ok) throw new Error('GitHub HTTP ' + tip.status);
+  const commit = (await tip.json()).commit?.sha;
+  if (!/^[0-9a-f]{40}$/.test(commit)) throw new Error('Ungültiger GitHub-Datenstand');
+  const response = await fetch('https://raw.githubusercontent.com/Optirent/RSS-GPT/' + commit
+    + '/docs/' + deltaFile, options);
+  if (!response.ok) throw new Error('Tagesdatei HTTP ' + response.status);
+  const data = readJson(await response.json(), deltaFile);
+  const ids = new Set(data.pending_events.map(event => event.id));
+  if (data.pending_events.some(event => !/^[0-9a-f]{64}$/.test(event.id)
+    || !event.report_required || event.reported_at || event.seen_at)) {
+    throw new Error('Ungültige offene Ereignisse im GitHub-Datenstand');
+  }
+  return {commit, data, ids};
+}
+
+function seenMessage(message) {
+  seenStatus.textContent = message;
+  seenStatus.hidden = !message;
+}
+
+async function prepareSeen(event) {
+  if (checkingQueue || !openQueue) return;
+  const viewRequest = requestNumber;
+  const displayed = openQueue;
+  checkingQueue = seenAll.disabled = true;
+  seenMessage('Offene Meldungen werden mit GitHub abgeglichen …');
+  try {
+    const {commit, data, ids} = await currentQueue();
+    if (viewRequest !== requestNumber) return;
+    const selectionChanged = event ? !ids.has(event.id)
+      : displayed.length !== ids.size || displayed.some(entry => !ids.has(entry.id));
+    if (selectionChanged) {
+      sourceCache.set(deltaFile, Promise.resolve(data));
+      await show();
+      if (activeView === 'offen') seenMessage('Die offene Liste wurde aktualisiert. Bitte prüfen Sie die Auswahl und klicken Sie erneut.');
+      return;
+    }
+    const selected = event ? [event.id] : [...ids].sort();
+    const selection = {snapshot_commit: commit, mode: event ? 'single' : 'all', event_ids: selected};
+    let payload = JSON.stringify(selection);
+    if (payload.length > 65000) {
+      const bytes = new TextEncoder().encode(JSON.stringify(selected));
+      const hash = new Uint8Array(await crypto.subtle.digest('SHA-256', bytes));
+      const fingerprint = Array.from(hash, byte => byte.toString(16).padStart(2, '0')).join('');
+      if (viewRequest !== requestNumber) return;
+      payload = JSON.stringify({snapshot_commit: commit, mode: 'all', event_ids_sha256: fingerprint});
+    }
+    byId('seen-summary').textContent = event
+      ? 'Diese Meldung als gesehen bestätigen? „' + event.after.title + '“'
+      : selected.length + ' offene Meldungen als gesehen bestätigen? Die Auswahl umfasst auch Treffer außerhalb der aktuellen Filter.';
+    seenSelection.value = payload;
+    seenCopyStatus.textContent = '';
+    seenMessage('');
+    seenDialog.showModal();
+  } catch (problem) {
+    if (viewRequest === requestNumber) seenMessage('Auswahl nicht verfügbar. ' + problem.message);
+  } finally {
+    checkingQueue = seenAll.disabled = false;
+  }
+}
+
 function element(tag, text) {
   const node = document.createElement(tag);
   if (text) node.textContent = text;
@@ -557,9 +645,10 @@ function eventName(event) {
 }
 
 function eventState(event) {
-  if (event.reported_at) return 'Gemeldet am ' + stamp(event.reported_at);
-  if (event.report_required) return 'Noch nicht gemeldet';
-  return 'Ohne Meldepflicht';
+  const states = [];
+  if (event.seen_at) states.push('Gesehen am ' + stamp(event.seen_at));
+  if (event.reported_at) states.push('Gemeldet am ' + stamp(event.reported_at));
+  return states.join(' · ') || (event.report_required ? 'Offen' : 'Ohne Meldepflicht');
 }
 
 function windowStatus(row, currentStatus) {
@@ -697,6 +786,9 @@ async function show() {
   const selection = views[view];
   const request = ++requestNumber;
   activeView = null;
+  openQueue = null;
+  seenAll.hidden = true;
+  seenMessage('');
   visibleCards = [];
   results.replaceChildren();
   error.hidden = retry.hidden = true;
@@ -716,8 +808,19 @@ async function show() {
         : 'Es wurde noch kein Erfassungstag gespeichert.';
     }
     const fragment = document.createDocumentFragment();
+    if (view === 'offen') {
+      openQueue = data.pending_events;
+      seenAll.hidden = !openQueue.length;
+    }
     visibleCards = rows.map(({row, event, record, history}) => {
       const card = renderCard(row, event, record, history);
+      if (view === 'offen') {
+        const button = element('button', 'Als gesehen markieren');
+        button.type = 'button';
+        button.setAttribute('aria-label', 'Als gesehen markieren: ' + row.title);
+        button.addEventListener('click', () => prepareSeen(event));
+        card.append(button);
+      }
       fragment.append(card);
       return {card, row, searchText: normalize(card.textContent)};
     });
@@ -744,6 +847,18 @@ rating.addEventListener('change', filter);
 scope.addEventListener('change', () => { location.hash = scope.value; });
 byId('filters').addEventListener('submit', event => event.preventDefault());
 retry.addEventListener('click', show);
+seenAll.addEventListener('click', () => prepareSeen());
+byId('seen-cancel').addEventListener('click', () => seenDialog.close());
+byId('seen-copy').addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText(seenSelection.value);
+    seenCopyStatus.textContent = 'Auswahl kopiert.';
+  } catch {
+    seenSelection.select();
+    seenCopyStatus.textContent = 'Auswahl markiert. Bitte manuell kopieren.';
+  }
+});
+seenDialog.addEventListener('close', () => { seenSelection.value = ''; });
 window.addEventListener('hashchange', syncView);
 byId('filters').hidden = false;
 syncView();

@@ -1,0 +1,54 @@
+name: OPTIRENT Meldungen als gesehen bestätigen
+
+on:
+  workflow_dispatch:
+    inputs:
+      selection:
+        description: Auswahl aus dem Radar in das Feld selection einfügen
+        required: true
+        type: string
+
+concurrency:
+  group: optirent-rss-refresh
+  queue: max
+
+permissions:
+  actions: read
+  contents: write
+  pages: write
+
+jobs:
+  confirm:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out main and snapshot history
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          filter: blob:none
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - name: Validate selection and apply confirmation
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" > "$RUNNER_TEMP/radar-run.json"
+          python radar_history.py seen --event "$GITHUB_EVENT_PATH" --run "$RUNNER_TEMP/radar-run.json"
+      - name: Save confirmation and open queue together
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/optirent-ausschreibungen-historie.json docs/optirent-ausschreibungen-neu.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Confirm OPTIRENT events seen (run $GITHUB_RUN_ID)"
+            git push origin HEAD:main
+          fi
+      - name: Publish and verify GitHub Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/publish-radar-pages.sh
