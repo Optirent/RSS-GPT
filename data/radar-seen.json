@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "day": "2026-12-07",
+  "day": "2026-12-08",
   "seen_guids": [
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a0f78b19f3-48ed31b5521e51b1.html",
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a1a13d184c-239cde9d5f6a243e.html",
@@ -244,18 +244,5 @@
     "ov:fd4d6423-1432-4812-a5a2-ee6765985bb0:LOT-0001",
     "ov:ffee114f-ac01-46ab-9aab-30cb8f6320ba:LOT-0000"
   ],
-  "new_guids": [
-    "https://www.service.bund.de/IMPORTE/Ausschreibungen/aumass/2026/12/AV293876-A.html",
-    "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/12/7114498.html",
-    "ov:01a235e4-dec1-4f14-bc8f-95f28e8af903:LOT-0001",
-    "ov:10a1b80a-ad60-4d0d-8e6c-34f2eb3a242a:LOT-0001",
-    "ov:26109094:LOT-0000",
-    "ov:29c4bb5b-8f74-4c6d-a0af-79b2f5f3b45e:LOT-0001",
-    "ov:48cfa7a0-8f08-491d-a2ff-2d6fc5f1260d:LOT-0000",
-    "ov:4b830427-43dd-49cd-af60-f84ff2d572b6:LOT-0000",
-    "ov:5f9b88e9-f661-4936-a68e-83d61f95f749:LOT-0001",
-    "ov:5f9b88e9-f661-4936-a68e-83d61f95f749:LOT-0002",
-    "ov:77110a05-b867-4c3b-957f-f203025d6710:LOT-0000",
-    "ov:ac0347db-0f38-4487-abc9-5850cf5ba3e1:LOT-0001"
-  ]
+  "new_guids": []
 }

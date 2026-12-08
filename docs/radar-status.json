@@ -1,64 +1,30 @@
 {
-  "updated_at": "2026-12-07T05:52:36.041581+01:00",
-  "updated_at_display": "07.12.2026 05:52 CET",
-  "through": "2026-12-06",
-  "ov_target_through": "2026-12-06",
+  "updated_at": "2026-12-08T05:32:22.226178+01:00",
+  "updated_at_display": "08.12.2026 05:32 CET",
+  "through": "2026-12-07",
+  "ov_target_through": "2026-12-07",
   "ov_status": "complete",
   "ov_error": null,
+  "service_status": "stale",
+  "service_error": "HTTPError: HTTP Error 404: Not Found",
   "ted_status": "complete",
   "ted_error": null,
-  "ted_through": "2026-12-06",
-  "ted_imported": 47,
+  "ted_through": "2026-12-07",
+  "ted_imported": 11,
   "bootstrap_since": "2026-09-01",
-  "items": 131,
-  "new_items": 12,
-  "new_passend": 1,
-  "new_pruefen": 11,
-  "passend": 5,
-  "pruefen": 126,
-  "cross_source_duplicates_merged": 19,
+  "items": 111,
+  "new_items": 0,
+  "new_passend": 0,
+  "new_pruefen": 0,
+  "passend": 4,
+  "pruefen": 107,
+  "cross_source_duplicates_merged": 18,
   "sources": [
     "service.bund.de",
     "öffentlichevergabe.de",
     "TED"
   ],
   "imports": [
-    {
-      "period": "2026-11-30",
-      "source_period": "2026-11-30",
-      "notices": 66,
-      "sha256": [
-        "3b07da0a74ed13145e2e4ab71742fe227e728afb2083395df2b5921b8e41fdb0",
-        "fd472f5587344e6e6c9a4d5f9c55e4d19189a7ccf63160294411874e51d3bc5b"
-      ]
-    },
-    {
-      "period": "2026-12-01",
-      "source_period": "2026-12-01",
-      "notices": 976,
-      "sha256": [
-        "650bec29b6e0f8725fc7076ebeb024bb301290211f0b1ca5271159593daf34a4",
-        "e3d9e3643c2aa24c539c4883521ffb7b0b12c58e099dfa1c25d04e50955aa6eb"
-      ]
-    },
-    {
-      "period": "2026-12-02",
-      "source_period": "2026-12-02",
-      "notices": 1354,
-      "sha256": [
-        "7d7b7489b6b7ab868e5d8885bd8da013680d6c01d1bd0ac458d77c9cdd2de124",
-        "6c0d3b3c998aad2c982b045feb8a32dd1fc0734595532b5067c0ddf90e5faec5"
-      ]
-    },
-    {
-      "period": "2026-12-03",
-      "source_period": "2026-12-03",
-      "notices": 1104,
-      "sha256": [
-        "8abaebe5be69eb80a3f97d66bc980a4f214587b90feea6685a0cf6532646fbd9",
-        "29ff5c204bef26353a7647ff494f6cfb3cabf452e3b738680667034da16c6a28"
-      ]
-    },
     {
       "period": "2026-12-04",
       "source_period": "2026-12-04",
@@ -85,11 +51,21 @@
         "0e082d1d50882ef6dc205da00e625a10854af60032dcf19ae28ee86272574299",
         "991859fde1a63eada7eb55e4bb95568c1dff5e58df99f5813e1b463cc4817240"
       ]
+    },
+    {
+      "period": "2026-12-07",
+      "source_period": "2026-12-07",
+      "notices": 85,
+      "sha256": [
+        "52e54ef651d4722b7b88809e0dd840e053348b036418704c7dacc8f93a4a7cf9",
+        "94c87b2e4bf2c29a9bf5fb9794d81627ebb2f89a33686395f0ba36f3c6318a31"
+      ]
     }
   ],
   "limitations": [
     "Not a complete pre-September-2026 active inventory",
     "Uncertain cross-source duplicates remain separate",
-    "Not all withdrawal notices carry explicit lot outcomes"
+    "Not all withdrawal notices carry explicit lot outcomes",
+    "service.bund.de import is stale; prior service state was preserved"
   ]
 }
