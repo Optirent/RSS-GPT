@@ -38,10 +38,25 @@ von öffentlichevergabe.de. Die bisherige RSS-Adresse bleibt erhalten:
 
 https://optirent.github.io/RSS-GPT/optirent-ausschreibungen.xml
 
-Die Startseite zeigt dieselben Chancen mit Suche und Einstufungsfilter.
-`docs/radar-status.json` nennt den letzten erfolgreichen Abruf und die Anzahl der
-zusammengeführten Dubletten. Automatisch als nicht passend bewertete Einträge
-werden nicht in den gemeinsamen RSS-Feed aufgenommen.
+Auf der [Radar-Startseite](https://optirent.github.io/RSS-GPT/) stehen fünf Ansichten
+mit Suche und den Einstufungsfiltern „Passend“ und „Prüfen“ zur Verfügung.
+
+| Ansicht | Datenbasis |
+|---|---|
+| Neue Ausschreibungen | Nur Neuaufnahmen (`kind: new`) des letzten erfassten Berliner Kalendertags aus `daily_events`. |
+| Alle aktiven Ausschreibungen | Veröffentlichter RSS-Bestand, einschließlich Einträgen mit Status „Prüfen“. |
+| Noch nicht gemeldete Ausschreibungen | Vollständige Liste `pending_events`, einschließlich abgelaufener, verschwundener und TED-only-Einträge. |
+| Änderungen und Berichtigungen | Historische Ereignisse `changed` und `correction` mit verfügbaren Vorher-/Nachherwerten. |
+| Archiv (Historie) | Alle erfassten Bekanntmachungs-/Losdatensätze mit ihrem Verlauf, einschließlich später verschwundener Einträge. |
+
+Ein Datensatz kann mehrere Ereignisse haben. Die Verfahrenskennung kann fehlen,
+und LOT-0000 kann das Gesamtverfahren bezeichnen. Die Ansicht ist rein lesend.
+Die Quellenstatuszeile weist unvollständige Abrufe aus. Die Daten werden je
+Ansicht geladen; bei einem Fehler bleibt die Ansicht mit einer Fehlermeldung
+und der Möglichkeit zum erneuten Laden erreichbar. Dazu ist JavaScript
+erforderlich. Die vorhandenen JSON- und RSS-Dateien bleiben direkt abrufbar.
+`docs/radar-status.json` enthält zusätzlich die Anzahl zusammengeführter Dubletten
+und Details zu Abruffehlern.
 
 ## Aktualisierung
 
@@ -100,6 +115,10 @@ python -m pip install -r requirements.txt
 python -m unittest discover -p 'test_*.py' -v
 python radar.py
 ```
+
+`python radar.py --render-page` erstellt die Startseite aus dem vorhandenen
+Abrufstatus ohne Quellabruf. Zum lokalen Ansehen die Dateien beispielsweise
+mit `python -m http.server 8000 --directory docs` bereitstellen.
 
 Quelle: https://oeffentlichevergabe.de/documentation/swagger-ui/opendata/index.html
 

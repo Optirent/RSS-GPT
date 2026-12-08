@@ -28,6 +28,7 @@ import zipfile
 
 import feedparser
 from bs4 import BeautifulSoup
+from jinja2 import Template
 from oeffentlichevergabe import BERLIN, NS, clean, txt, parse_notice, relevance
 from optirent_filter import canonical_key, keep_entry, offer_deadline, source_content
 import radar_history
@@ -290,20 +291,484 @@ def rss_bytes(rows, now, source_warning=''):
     if len({r['guid'] for r in rows})!=len(rows):raise ValueError('Duplicate RSS identities')
     return data
 
-def page_html(rows, status, new_guids=()):
-    e=html.escape
-    warning=('<p role="alert"><strong>Achtung:</strong> Der aktuelle eForms-Import ist fehlgeschlagen. '
-             'öffentlichevergabe.de ist nur bis zum '+e(str(status['through']))
-             +' vollständig importiert.</p>'
-             if status.get('ov_status')=='stale' else '')
-    if status.get('ted_status')=='stale':
-        warning += ('<p role="alert"><strong>Achtung:</strong> TED konnte nicht vollständig '
-                    'abgerufen werden. Letzter vollständiger Stand: '+e(str(status.get('ted_through') or 'unbekannt'))+'.</p>')
-    if status.get('service_status')=='stale':
-        warning+='<p role="alert"><strong>Achtung:</strong> service.bund.de konnte nicht aktuell abgerufen werden. Der letzte verfügbare Bestand wird verwendet.</p>'
-    new_guids=set(new_guids)
-    cards=''.join(f'<article data-rating="{e(r["rating"])}" data-new="{int(r["guid"] in new_guids)}"{" hidden" if r["guid"] not in new_guids else ""}><small>{e(r["rating"])} · {e(", ".join(r["sources"]))}</small><h2><a href="{e(r["url"],quote=True)}">{e(r["title"])}</a></h2><p><b>{e(r["buyer"])}</b> · {e(r["location"])}</p><p><b>{e(r["deadline_kind"] or "Frist")}: {e(deadline_label(r))}</b></p><details><summary>Details und Quellen</summary>{description_html(r)}</details></article>' for r in rows)
-    return ('''<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OPTIRENT Ausschreibungsradar</title><style>body{font:16px system-ui;background:#f1f5f7;color:#173442;margin:0}main{max-width:1100px;margin:auto;padding:28px}a{color:#00607c}article{padding:22px;background:white;border:1px solid #d1dfe6;border-radius:9px;margin:16px 0}h2{font-size:21px}input,select{font:inherit;padding:10px;margin:5px;border:1px solid #9badb4;border-radius:5px}input{width:50%;min-width:220px}small{color:#4b6875}details{overflow-wrap:anywhere}[hidden]{display:none}</style><main><h1>OPTIRENT Ausschreibungsradar</h1>'''+f'<p>Stand: {e(status["updated_at_display"])} · <strong>{status["new_items"]} neue</strong> seit der letzten Tagesprüfung · {len(rows)} im Gesamtbestand</p><p>öffentlichevergabe.de: Veröffentlichungen bis {e(status["through"])}. Neue Veröffentlichungen erscheinen im Export am Folgetag. Automatische Vorauswahl; Angaben in den Originalunterlagen prüfen.</p>'+warning+'''<p><a href="optirent-ausschreibungen.xml">RSS-Feed abonnieren</a> · <a href="radar-status.json">Abrufstatus</a></p><label for="scope">Ansicht</label><select id="scope" aria-label="Anzeigebereich"><option value="new">Nur neue Ausschreibungen</option><option value="all">Alle aktiven Ausschreibungen</option></select><input id="search" aria-label="Treffer durchsuchen" placeholder="Titel, Ort oder Vergabestelle"><select id="rating" aria-label="Einstufung"><option value="">Alle Chancen</option><option>Passend</option><option>Prüfen</option></select><p id="count"></p>'''+cards+'''<footer>„Prüfen“ umfasst unklare Leistungen sowie Vorinformationen oder Einträge ohne gesicherte Frist. Ältere offene Bekanntmachungen vor dem erstmaligen Import können fehlen.</footer></main><script>const q=document.querySelector('#search'),s=document.querySelector('#rating'),scope=document.querySelector('#scope');function apply(){let n=0;for(const a of document.querySelectorAll('article')){a.hidden=!!((scope.value==='new'&&a.dataset.new!=='1')||(s.value&&a.dataset.rating!==s.value)||(q.value&&!a.textContent.toLocaleLowerCase('de').includes(q.value.toLocaleLowerCase('de'))));if(!a.hidden)n++}document.querySelector('#count').textContent=n?n+' Treffer':'Keine neuen Einträge für die gewählte Ansicht.'}q.addEventListener('input',apply);s.addEventListener('change',apply);scope.addEventListener('change',apply);apply();</script></html>''').encode('utf-8')
+PAGE = Template(r'''<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OPTIRENT Ausschreibungsradar</title>
+<style>
+  body { font: 1rem/1.5 system-ui, sans-serif; color: #173442; background: #f1f5f7; margin: 0 }
+  main { max-width: 66rem; margin: auto; padding: clamp(1rem, 3vw, 2rem) }
+  a { color: #00607c }
+  h1, h2, h3 { line-height: 1.2; margin: 0 0 .65rem }
+  p { margin: .55rem 0 }
+  header, form { margin-bottom: 1.5rem }
+  header ul { padding-left: 1.25rem }
+  .warning { color: #86320d }
+  form { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 2fr) minmax(0, 1fr); gap: .75rem }
+  label { display: grid; gap: .25rem; font-weight: 600 }
+  input, select, button { font: inherit; color: inherit; background: white; padding: .6rem;
+    border: 1px solid #8198a3; border-radius: .35rem; min-width: 0; width: 100%; box-sizing: border-box }
+  button { cursor: pointer; width: auto }
+  :focus-visible { outline: 3px solid #007898; outline-offset: 3px }
+  article { padding: 1.1rem; background: white; border: 1px solid #cbdce4;
+    border-radius: .55rem; margin: .85rem 0; overflow-wrap: anywhere }
+  article small { display: block; color: #405d6a; margin-bottom: .45rem }
+  details { margin-top: .55rem }
+  summary { cursor: pointer }
+  footer { margin-top: 1.5rem }
+  [hidden] { display: none }
+  @media (max-width: 44rem) { form { grid-template-columns: 1fr } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>OPTIRENT Ausschreibungsradar</h1>
+    <p>Datenstand <time id="snapshot" datetime="{{ updated_at }}">{{ updated_at_display }}</time></p>
+    <p id="stale" class="warning" hidden>Der angezeigte Abrufstand stammt von einem früheren Berliner Kalendertag.</p>
+    <ul aria-label="Quellenstatus">
+      {% for source in sources %}
+      <li{% if not source.complete %} class="warning"{% endif %}>
+        <strong>{{ source.name }}</strong> · {{ source.coverage }}
+      </li>
+      {% endfor %}
+    </ul>
+    <p><a href="optirent-ausschreibungen.xml">RSS-Feed abonnieren</a> · <a href="radar-status.json">Abrufstatus</a></p>
+  </header>
+  <form id="filters" hidden>
+    <label>Ansicht
+      <select id="scope">
+        <option value="neu">Neue Ausschreibungen</option>
+        <option value="aktiv">Alle aktiven Ausschreibungen</option>
+        <option value="offen">Noch nicht gemeldete Ausschreibungen</option>
+        <option value="aenderungen">Änderungen und Berichtigungen</option>
+        <option value="archiv">Archiv (Historie)</option>
+      </select>
+    </label>
+    <label>Suche <input type="search" id="search" placeholder="Titel, Ort oder Vergabestelle"></label>
+    <label>Einstufung
+      <select id="rating"><option value="">Alle</option><option>Passend</option><option>Prüfen</option></select>
+    </label>
+  </form>
+  <noscript><p>Für die Ansichten ist JavaScript erforderlich. Der <a href="optirent-ausschreibungen.xml">aktive RSS-Feed</a>,
+    die <a href="optirent-ausschreibungen-neu.json">Tagesdatei mit offenen Ereignissen</a> und die
+    <a href="optirent-ausschreibungen-historie.json">Historie</a> sind direkt verfügbar.</p></noscript>
+  <section aria-labelledby="heading">
+    <h2 id="heading"></h2>
+    <p id="scope-note"></p>
+    <p id="count" role="status"></p>
+    <p id="error" class="warning" role="alert" hidden></p>
+    <button id="retry" type="button" hidden>Erneut laden</button>
+    <div id="results"></div>
+  </section>
+  <footer>
+    „Prüfen“ umfasst unter anderem unklare Leistungen, Vorinformationen und Einträge ohne gesicherte Frist.
+    Maßgeblich sind die Originalunterlagen.
+  </footer>
+</main>
+<script>
+const feedFile = 'optirent-ausschreibungen.xml';
+const deltaFile = 'optirent-ausschreibungen-neu.json';
+const historyFile = 'optirent-ausschreibungen-historie.json';
+const eventLabels = {
+  new: 'Neuaufnahme', changed: 'Änderung', correction: 'Berichtigung',
+  reappeared: 'Wieder im Bestand', left_feed: 'Aus dem Feed verschwunden'
+};
+const fieldLabels = {
+  title: 'Titel', deadline: 'Frist', buyer: 'Vergabestelle', location: 'Erfüllungsort',
+  procedure_id: 'Verfahrenskennung', lot_id: 'Los-ID', notice_id: 'Bekanntmachungs-ID',
+  rating: 'Einstufung', status: 'Bestand', source_status: 'Quellenstatus',
+  sources: 'Quellen', corrects: 'Berichtigungsverweis', description: 'Beschreibung',
+  publication: 'Veröffentlichung', version: 'Version', original_source: 'Originalquelle',
+  rss_present: 'RSS-Vorkommen', rss_guid: 'RSS-Kennung', key: 'Datensatzkennung'
+};
+const views = {
+  neu: {file: deltaFile, unit: 'Neuaufnahmen'},
+  aktiv: {file: feedFile, unit: 'Feed-Einträge'},
+  offen: {file: deltaFile, unit: 'offene Meldeereignisse',
+    note: 'Alle Ereignisse ohne erfasste Zustellbestätigung, einschließlich abgelaufener und nicht im RSS-Feed enthaltener Einträge. Das Anzeigen ändert den Meldestatus nicht.'},
+  aenderungen: {file: historyFile, unit: 'Änderungs- und Berichtigungsereignisse',
+    note: 'Erfasste Änderungen und Berichtigungen aus der Historie, einschließlich bereits gemeldeter Ereignisse.'},
+  archiv: {file: historyFile, unit: 'Bekanntmachungs-/Losdatensätze',
+    note: 'Alle historisch erfassten Datensätze mit ihrem letzten erfassten Stand. Das Verschwinden aus dem Feed belegt keine Aufhebung.'}
+};
+
+const byId = id => document.getElementById(id);
+const scope = byId('scope'), search = byId('search'), rating = byId('rating');
+const results = byId('results'), count = byId('count'), error = byId('error'), retry = byId('retry');
+const snapshot = byId('snapshot').dateTime;
+const berlinDate = new Intl.DateTimeFormat('sv-SE', {timeZone: 'Europe/Berlin'});
+const dateTime = new Intl.DateTimeFormat('de-DE', {
+  timeZone: 'Europe/Berlin', dateStyle: 'medium', timeStyle: 'short'
+});
+const sourceCache = new Map();
+let activeView;
+let visibleCards = [];
+let requestNumber = 0;
+
+if (berlinDate.format(new Date(snapshot)) < berlinDate.format(new Date())) byId('stale').hidden = false;
+
+function readFeed(xml) {
+  const root = new DOMParser().parseFromString(xml, 'application/xml').documentElement;
+  const channel = root.querySelector('channel');
+  if (root.localName !== 'rss' || root.querySelector('parsererror') || !channel?.querySelector('lastBuildDate')) {
+    throw new Error('Ungültiger RSS-Feed');
+  }
+  return Array.from(channel.querySelectorAll('item'), item => {
+    const text = field => item.querySelector(field)?.textContent || '';
+    const [, rating, title] = text('title').match(/^\[(.*?)\]\s*(.*)$/s) || ['', '', text('title')];
+    if (!text('guid') || !title) throw new Error('Unvollständiger RSS-Eintrag');
+    const body = document.createElement('template');
+    body.innerHTML = text('description');
+    const [assessment, fields, description, groups] = body.content.querySelectorAll('p');
+    // The existing RSS renderer separates these text nodes with <br>.
+    const [buyer, location, deadline] = Array.from(fields?.childNodes || [])
+      .filter(node => node.nodeType === Node.TEXT_NODE).map(node => node.textContent);
+    const original = text('link');
+    const key = text('guid');
+    let [, noticeId, lotId] = key.match(/^ov:([^:]+):(.*)$/) || [];
+    for (const link of [original, ...Array.from(body.content.querySelectorAll('a[href]'), a => a.getAttribute('href'))]) {
+      const url = httpUrl(link);
+      if (url?.hostname.replace(/^www\./, '') === 'oeffentlichevergabe.de') {
+        noticeId ||= url.searchParams.get('noticeId');
+        lotId ||= url.searchParams.get('lotId');
+      }
+    }
+    return {
+      key, title, rating, notice_id: noticeId, lot_id: lotId,
+      original_source: original, buyer: buyer?.replace(/^Vergabestelle:\s*/, ''),
+      location: location?.replace(/^Erfüllungsort:\s*/, ''), deadline_text: deadline?.trim(),
+      description: [assessment, description, groups].map(p => p?.textContent).filter(Boolean).join('\n'),
+      sources: Array.from(body.content.querySelectorAll('a[href]'), a => a.getAttribute('href'))
+    };
+  });
+}
+
+function readJson(data, file) {
+  const event = value => typeof value?.id === 'string' && typeof value.key === 'string'
+    && typeof value.kind === 'string' && typeof value.after?.title === 'string';
+  const index = (list, expected) => Array.isArray(list) && list.length === expected
+    && list.every(event) && new Set(list.map(item => item.id)).size === list.length;
+  if (data?.schema !== 1) throw new Error('Unbekanntes Datenformat');
+  if (file === deltaFile) {
+    if (!index(data.daily_events, data.counts?.daily_events)
+      || !index(data.pending_events, data.counts?.pending_events)
+      || (data.day !== null && !/^\d{4}-\d{2}-\d{2}$/.test(data.day))
+      || !Number.isInteger(data.counts.identified_procedures_among_new)
+      || !Number.isInteger(data.counts.explicit_lot_ids_among_new)) {
+      throw new Error('Unvollständige Tagesdatei');
+    }
+  } else {
+    const records = data.records;
+    if (!records || typeof records !== 'object' || Array.isArray(records)
+      || !Array.isArray(data.snapshots) || !index(data.events, data.events?.length)) {
+      throw new Error('Unvollständige Historie');
+    }
+    const events = new Map(data.events.map(item => [item.id, item]));
+    const referenced = new Set();
+    for (const [key, record] of Object.entries(records)) {
+      if (record?.key !== key || typeof record.current?.title !== 'string' || !Array.isArray(record.event_ids)) {
+        throw new Error('Unvollständiger Archivdatensatz');
+      }
+      for (const id of record.event_ids) {
+        if (events.get(id)?.key !== key || referenced.has(id)) throw new Error('Fehlender Ereignisverweis');
+        referenced.add(id);
+      }
+    }
+    if (referenced.size !== events.size) throw new Error('Unvollständiger Ereignisindex');
+    return {...data, eventsById: events};
+  }
+  return data;
+}
+
+function load(file) {
+  if (!sourceCache.has(file)) {
+    const url = new URL(file, document.baseURI);
+    url.searchParams.set('stand', snapshot);
+    const timeout = AbortSignal.timeout(15000);
+    sourceCache.set(file, fetch(url, {cache: 'no-cache', signal: timeout}).then(async response => {
+      if (!response.ok) throw new Error('HTTP ' + response.status);
+      return file === feedFile ? readFeed(await response.text()) : readJson(await response.json(), file);
+    }).catch(problem => {
+      sourceCache.delete(file);
+      throw problem;
+    }));
+  }
+  return sourceCache.get(file);
+}
+
+function element(tag, text) {
+  const node = document.createElement(tag);
+  if (text) node.textContent = text;
+  return node;
+}
+
+function httpUrl(value) {
+  try {
+    const url = new URL(value);
+    if (url.protocol === 'https:' || url.protocol === 'http:') return url;
+  } catch {}
+  return null;
+}
+
+function sourceName(url) {
+  const host = url.hostname.replace(/^www\./, '');
+  if (host === 'ted.europa.eu') return 'TED';
+  if (host === 'oeffentlichevergabe.de') return 'öffentlichevergabe.de';
+  return host;
+}
+
+function stamp(value, dateOnly = false) {
+  if (!value) return 'unbekannt';
+  const date = new Date(value);
+  if (!Number.isFinite(date.getTime())) return value;
+  if (dateOnly) return berlinDate.format(date).split('-').reverse().join('.');
+  return dateTime.format(date);
+}
+
+function deadlineInfo(row) {
+  if (row.deadline_text) return row.deadline_text;
+  if (!row.deadline) return 'Keine Frist angegeben – prüfen';
+  // The compact history format lacks a date-only flag. A synthesized end of day
+  // must not be presented as a time supplied by the authority.
+  const dayOnly = /^\d{4}-\d{2}-\d{2}(?:$|T23:59:59)/.test(row.deadline);
+  return 'Erfasste Frist: ' + stamp(row.deadline, dayOnly);
+}
+
+function deadlinePassed(row) {
+  const legacy = row.deadline?.match(/^(\d{2})\.(\d{2})\.(\d{4})(?: (\d{2}:\d{2}))?/);
+  if (legacy) {
+    const [, day, month, year, time] = legacy;
+    const berlinMinutes = new Intl.DateTimeFormat('sv-SE', {
+      timeZone: 'Europe/Berlin', dateStyle: 'short', timeStyle: 'short'
+    }).format(new Date(snapshot));
+    return [year, month, day].join('-') + ' ' + (time || '23:59') < berlinMinutes;
+  }
+  if (/^\d{4}-\d{2}-\d{2}$/.test(row.deadline || '')) {
+    return row.deadline < berlinDate.format(new Date(snapshot));
+  }
+  return Date.parse(row.deadline) <= Date.parse(snapshot);
+}
+
+function eventName(event) {
+  return eventLabels[event.kind] || event.kind;
+}
+
+function eventState(event) {
+  if (event.reported_at) return 'Gemeldet am ' + stamp(event.reported_at);
+  if (event.report_required) return 'Noch nicht gemeldet';
+  return 'Ohne Meldepflicht';
+}
+
+function windowStatus(row, currentStatus) {
+  const labels = {in_feed: 'Im aktiven Feed', ted_only: 'TED-only · außerhalb des aktiven Feeds',
+    not_in_feed: 'Nicht mehr im aktiven Feed'};
+  const status = labels[currentStatus] || currentStatus;
+  const sourceStatus = ['Abgelaufen', 'Abgeschlossen', 'Ersetzt', 'Archiv', 'Status prüfen'].includes(row.source_status)
+    ? row.source_status : '';
+  return [status, sourceStatus, !sourceStatus && deadlinePassed(row) ? 'Frist abgelaufen' : ''].filter(Boolean).join(' · ');
+}
+
+function linksFor(row) {
+  const urls = [row.original_source, ...(row.sources || [])].map(httpUrl).filter(Boolean);
+  return [...new Map(urls.map(url => [url.href, url])).values()];
+}
+
+function detailValue(field, value) {
+  if (field === 'deadline' && value) return deadlineInfo({deadline: value}).replace('Erfasste Frist: ', '');
+  if (Array.isArray(value)) return value.join(', ') || '—';
+  return value == null || value === '' ? '—' : String(value);
+}
+
+function revision(event) {
+  const changed = event.changed_fields || [];
+  const block = element('div');
+  if (event.after.corrects?.length) {
+    block.append(element('p', 'Berichtigt Bekanntmachung ' + event.after.corrects.join(', ')));
+  }
+  if (event.before && changed.length) {
+    const list = element('ul');
+    for (const field of changed) {
+      const label = fieldLabels[field] || field;
+      const value = ['description', 'sources'].includes(field) ? ''
+        : ': ' + detailValue(field, event.before[field]) + ' → ' + detailValue(field, event.after[field]);
+      list.append(element('li', label + value));
+    }
+    block.append(list);
+  }
+  return block;
+}
+
+function renderCard(row, event, record, history) {
+  const card = element('article');
+  card.dataset.key = event?.key || record?.key || row.key;
+  if (event) card.dataset.eventId = event.id;
+  const links = linksFor(row);
+  const metadata = [event && eventName(event), row.rating || 'Ohne Einstufung',
+    [...new Set(links.map(sourceName))].join(', ')].filter(Boolean).join(' · ');
+  card.append(element('small', metadata));
+  const title = element('h3');
+  const titleText = row.title || 'Ausschreibung ohne Titel';
+  if (links.length) {
+    const link = element('a', titleText);
+    link.href = links[0].href;
+    title.append(link);
+  } else {
+    title.textContent = titleText;
+  }
+  card.append(title, element('p', 'Vergabestelle: ' + (row.buyer || 'unbekannt')
+    + ' · Ort: ' + (row.location || 'unbekannt')), element('p', deadlineInfo(row)));
+  const availability = windowStatus(record?.current || row, event?.current_status || record?.current.status || row.status);
+  if (availability) card.append(element('p', availability));
+  if (event) card.append(element('p', 'Erfasst am ' + stamp(event.observed_at) + ' · ' + eventState(event)));
+  if (record && !event) card.append(element('p', 'Erstmals erfasst am ' + stamp(record.first_seen)
+    + ' · Zuletzt erfasst am ' + stamp(record.last_seen)));
+  if (row.lot_id || row.procedure_id) {
+    card.append(element('small', 'Verfahrenskennung: ' + (row.procedure_id || 'unbekannt')
+      + ' · Los-ID: ' + (row.lot_id || 'unbekannt')));
+  }
+  const details = element('details');
+  details.append(element('summary', record && !event ? 'Verlauf und Quellen' : 'Details und Quellen'));
+  if (row.notice_id) details.append(element('p', 'Bekanntmachungs-ID: ' + row.notice_id));
+  if (row.description) details.append(element('p', row.description));
+  const sources = element('ul');
+  for (const url of links) {
+    const item = element('li');
+    const link = element('a', 'Original bei ' + sourceName(url));
+    link.href = url.href;
+    item.append(link);
+    sources.append(item);
+  }
+  if (links.length) details.append(sources);
+  if (event) details.append(revision(event));
+  if (record && !event) {
+    const timeline = element('ol');
+    for (const id of [...record.event_ids].reverse()) {
+      const entry = history.eventsById.get(id);
+      const item = element('li', stamp(entry.observed_at) + ': ' + eventName(entry) + ' · ' + eventState(entry));
+      item.append(revision(entry));
+      timeline.append(item);
+    }
+    details.append(timeline);
+  }
+  card.append(details);
+  return card;
+}
+
+function newerFirst(left, right) {
+  return Date.parse(right) - Date.parse(left);
+}
+
+function viewRows(view, data) {
+  if (view === 'aktiv') return data.map(row => ({row}));
+  if (view === 'archiv') return Object.values(data.records)
+    .sort((a, b) => newerFirst(a.last_seen, b.last_seen) || a.current.title.localeCompare(b.current.title, 'de'))
+    .map(record => ({row: record.current, record, history: data}));
+  const events = view === 'offen' ? data.pending_events : view === 'neu'
+    ? data.daily_events.filter(event => event.kind === 'new')
+    : data.events.filter(event => event.kind === 'changed' || event.kind === 'correction');
+  return [...events].sort((a, b) => newerFirst(a.observed_at, b.observed_at)).map(event => ({
+    row: event.after, event, record: data.records?.[event.key]
+  }));
+}
+
+function normalize(text) {
+  return text.toLocaleLowerCase('de').normalize('NFC').replace(/\s+/g, ' ').trim();
+}
+
+function filter() {
+  if (!activeView) return;
+  const query = normalize(search.value);
+  let matches = 0;
+  for (const {card, searchText, row} of visibleCards) {
+    card.hidden = Boolean((rating.value && row.rating !== rating.value) || !searchText.includes(query));
+    if (!card.hidden) matches++;
+  }
+  const total = visibleCards.length;
+  const unit = views[activeView].unit;
+  const base = (matches === total ? total : matches + ' von ' + total) + ' ' + unit;
+  count.textContent = matches ? base : 'Keine Treffer · ' + base;
+}
+
+async function show() {
+  const view = scope.value;
+  const selection = views[view];
+  const request = ++requestNumber;
+  activeView = null;
+  visibleCards = [];
+  results.replaceChildren();
+  error.hidden = retry.hidden = true;
+  byId('heading').textContent = scope.selectedOptions[0].textContent;
+  byId('scope-note').textContent = selection.note || '';
+  count.textContent = 'Daten werden geladen …';
+  try {
+    const data = await load(selection.file);
+    if (request !== requestNumber) return;
+    const rows = viewRows(view, data);
+    if (view === 'neu') {
+      byId('scope-note').textContent = data.day
+        ? 'Erfassungstag ' + data.day.split('-').reverse().join('.') + ' · '
+          + data.counts.identified_procedures_among_new + ' bekannte Verfahrenskennungen · '
+          + data.counts.explicit_lot_ids_among_new + ' explizite Bekanntmachungs-/Loskombinationen. '
+          + 'LOT-0000 kann das Gesamtverfahren bezeichnen.'
+        : 'Es wurde noch kein Erfassungstag gespeichert.';
+    }
+    const fragment = document.createDocumentFragment();
+    visibleCards = rows.map(({row, event, record, history}) => {
+      const card = renderCard(row, event, record, history);
+      fragment.append(card);
+      return {card, row, searchText: normalize(card.textContent)};
+    });
+    results.append(fragment);
+    activeView = view;
+    filter();
+  } catch (problem) {
+    if (request !== requestNumber) return;
+    sourceCache.delete(selection.file);
+    count.textContent = '';
+    error.textContent = 'Diese Ansicht konnte nicht geladen werden (' + selection.file + ', '
+      + (problem.name === 'TimeoutError' ? 'Zeitüberschreitung' : problem.message) + ').';
+    error.hidden = retry.hidden = false;
+  }
+}
+
+function syncView() {
+  const hash = location.hash.slice(1);
+  scope.value = Object.hasOwn(views, hash) ? hash : 'neu';
+  show();
+}
+search.addEventListener('input', filter);
+rating.addEventListener('change', filter);
+scope.addEventListener('change', () => { location.hash = scope.value; });
+byId('filters').addEventListener('submit', event => event.preventDefault());
+retry.addEventListener('click', show);
+window.addEventListener('hashchange', syncView);
+byId('filters').hidden = false;
+syncView();
+</script>
+</body>
+</html>
+''', autoescape=True, trim_blocks=True, lstrip_blocks=True)
+
+
+def page_html(status):
+    sources = []
+    for name, prefix, watermark in (
+        ('öffentlichevergabe.de', 'ov', 'through'),
+        ('TED', 'ted', 'ted_through'),
+        ('service.bund.de', 'service', None),
+    ):
+        complete = status.get(prefix + '_status') == 'complete'
+        if watermark:
+            through = status.get(watermark) or 'unbekannt'
+            coverage = ('Vollständig bis ' if complete else 'Abruf unvollständig · letzter vollständiger Stand ') + through
+        else:
+            coverage = 'Abruf vollständig' if complete else 'Abruf unvollständig · letzter verfügbarer Bestand'
+        sources.append(dict(name=name, complete=complete, coverage=coverage))
+    return PAGE.render(updated_at=status['updated_at'], updated_at_display=status['updated_at_display'],
+                       sources=sources).encode('utf-8')
 
 def publish(state, rows, status, root, seen_state, history_rows=None):
     warnings=[]
@@ -315,7 +780,7 @@ def publish(state, rows, status, root, seen_state, history_rows=None):
         warnings.append('service.bund.de konnte nicht aktuell abgerufen werden; letzter verfügbarer Bestand')
     source_warning=('ACHTUNG: '+'. '.join(warnings)+'.' if warnings else '')
     payloads={'docs/optirent-ausschreibungen.xml':rss_bytes(rows,dt.datetime.fromisoformat(status['updated_at']),source_warning),
-              'docs/index.html':page_html(rows,status,seen_state['new_guids']),
+              'docs/index.html':page_html(status),
               'docs/radar-status.json':json.dumps(status,ensure_ascii=False,indent=2).encode(),
               'data/radar-state.json':json.dumps(state,ensure_ascii=False,separators=(',',':')).encode(),
               'data/radar-seen.json':json.dumps(seen_state,ensure_ascii=False,indent=2).encode()}
@@ -440,5 +905,13 @@ def run(root=Path('.'), bootstrap_cache=None):
     print(json.dumps(status,ensure_ascii=False,indent=2))
 
 if __name__=='__main__':
-    parser=argparse.ArgumentParser();parser.add_argument('--bootstrap-cache');args=parser.parse_args()
-    run(bootstrap_cache=args.bootstrap_cache)
+    parser = argparse.ArgumentParser()
+    options = parser.add_mutually_exclusive_group()
+    options.add_argument('--bootstrap-cache')
+    options.add_argument('--render-page', action='store_true', help='Build the site from the existing radar status')
+    args = parser.parse_args()
+    if args.render_page:
+        status = json.loads(Path('docs/radar-status.json').read_text(encoding='utf-8'))
+        Path('docs/index.html').write_bytes(page_html(status))
+    else:
+        run(bootstrap_cache=args.bootstrap_cache)

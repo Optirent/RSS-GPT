@@ -85,7 +85,8 @@ class RadarTests(unittest.TestCase):
             rss=ET.fromstring((p/'docs/optirent-ausschreibungen.xml').read_bytes())
             self.assertIn('ACHTUNG:',rss.findtext('channel/description'))
             self.assertGreaterEqual(len(rss.findall('.//item')),1)
-            self.assertIn('Achtung:',(p/'docs/index.html').read_text())
+            self.assertIn('letzter vollständiger Stand 2026-11-09',
+                          (p/'docs/index.html').read_text(encoding='utf-8'))
 
     def test_complete_daily_export_needs_no_month_download(self):
         state=initial_state();state['last_day']='2026-11-05'
@@ -117,7 +118,8 @@ class RadarTests(unittest.TestCase):
             status=json.loads((p/'docs/radar-status.json').read_text())
             self.assertEqual(status['service_status'],'stale')
             self.assertIn('offline',status['service_error'])
-            self.assertIn('service.bund.de konnte nicht aktuell', (p/'docs/index.html').read_text(encoding='utf-8'))
+            self.assertIn('<strong>service.bund.de</strong> · Abruf unvollständig',
+                          (p/'docs/index.html').read_text(encoding='utf-8'))
             self.assertIn('service.bund.de konnte nicht aktuell', ET.fromstring((p/'docs/optirent-ausschreibungen.xml').read_bytes()).findtext('channel/description'))
 
     def test_query_ids_and_lots_preserved(self):
@@ -193,17 +195,21 @@ class RadarTests(unittest.TestCase):
         self.assertEqual(seen['new_guids'],[])
         self.assertEqual(track_new(seen,[dict(row(),guid='brand_new')],next_day),{'brand_new'})
 
-    def test_website_defaults_to_new_and_can_show_all(self):
-        known=dict(row(),guid='already-known',sources=['service.bund.de'],links=[row()['url']])
-        new=dict(row(),guid='new-tender',sources=['service.bund.de'],links=[row()['url']])
-        status={'updated_at_display':'12.11.2026 08:00','through':'2026-11-11',
-                'new_items':1,'ov_status':'complete'}
-        html=page_html([known,new],status,{'new-tender'}).decode('utf-8')
-        self.assertIn('data-new="1"',html)
-        self.assertIn('data-new="0" hidden',html)
-        self.assertIn('<option value="new">Nur neue Ausschreibungen</option>',html)
-        self.assertIn('<option value="all">Alle aktiven Ausschreibungen</option>',html)
-        self.assertIn('1 neue',html)
+    def test_website_generator_renders_views_and_source_watermarks(self):
+        status = dict(updated_at=NOW.isoformat(), updated_at_display='<08:00>',
+                      through='2026-11-04', ov_status='complete',
+                      ted_through='2026-11-03', ted_status='stale', service_status='stale')
+        page = page_html(status).decode('utf-8')
+        for value, label in (
+            ('neu', 'Neue Ausschreibungen'), ('aktiv', 'Alle aktiven Ausschreibungen'),
+            ('offen', 'Noch nicht gemeldete Ausschreibungen'),
+            ('aenderungen', 'Änderungen und Berichtigungen'), ('archiv', 'Archiv (Historie)'),
+        ):
+            self.assertIn(f'<option value="{value}">{label}</option>', page)
+        self.assertIn(f'datetime="{NOW.isoformat()}">&lt;08:00&gt;', page)
+        self.assertIn('Vollständig bis 2026-11-04', page)
+        self.assertIn('letzter vollständiger Stand 2026-11-03', page)
+        self.assertIn('letzter verfügbarer Bestand', page)
 
     def test_rss_escapes_untrusted_text(self):
         r=row();r['title']='A & B <script>';r.update(guid='ID',sources=['a'],links=[r['url']])
