@@ -2,8 +2,8 @@
   "schema": 1,
   "day": "2026-12-08",
   "snapshot": {
-    "id": "feed:1caff764d2755d5325902d1648bfa5bea5b73cc4d509771ce263408f9a596371",
-    "observed_at": "2026-12-08T13:13:16.041636+01:00",
+    "id": "feed:1e7a2bc99cae96d42f971696b976d4d8ce45a9acbdd9e1f83140d5363d1c0bce",
+    "observed_at": "2026-12-08T17:42:28.256941+01:00",
     "day": "2026-12-08",
     "entries": 160,
     "ov_status": "complete",
@@ -27,9 +27,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-08T12:25:48.624Z",
+      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6",
       "current_status": "in_feed",
       "first_seen": "2026-12-07T05:52:36.041581+01:00",
-      "last_seen": "2026-12-08T13:13:16.041636+01:00",
+      "last_seen": "2026-12-08T17:42:28.256941+01:00",
       "after": {
         "key": "ov:5f9b88e9-f661-4936-a68e-83d61f95f749:LOT-0001",
         "notice_id": "5f9b88e9-f661-4936-a68e-83d61f95f749",
@@ -53,9 +55,7 @@
         "corrects": [
           "481a4aa8-b6fe-4eb8-b648-5b1e780f9556"
         ]
-      },
-      "seen_at": "2026-12-08T12:25:48.624Z",
-      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6"
+      }
     },
     {
       "id": "16269f27d1e154ea774a2c6316cee81531044c669e075aa3b37c566e26e74141",
@@ -71,9 +71,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-08T12:25:48.624Z",
+      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6",
       "current_status": "in_feed",
       "first_seen": "2026-12-07T05:52:36.041581+01:00",
-      "last_seen": "2026-12-08T13:13:16.041636+01:00",
+      "last_seen": "2026-12-08T17:42:28.256941+01:00",
       "after": {
         "key": "ov:5f9b88e9-f661-4936-a68e-83d61f95f749:LOT-0002",
         "notice_id": "5f9b88e9-f661-4936-a68e-83d61f95f749",
@@ -97,9 +99,7 @@
         "corrects": [
           "481a4aa8-b6fe-4eb8-b648-5b1e780f9556"
         ]
-      },
-      "seen_at": "2026-12-08T12:25:48.624Z",
-      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6"
+      }
     },
     {
       "id": "648b5db32524b076d33becdc918c14f45f2700c659390806936d479d8b9ce288",
@@ -115,9 +115,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-08T12:25:48.624Z",
+      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6",
       "current_status": "in_feed",
       "first_seen": "2026-12-07T05:52:36.041581+01:00",
-      "last_seen": "2026-12-08T13:13:16.041636+01:00",
+      "last_seen": "2026-12-08T17:42:28.256941+01:00",
       "after": {
         "key": "ov:ac0347db-0f38-4487-abc9-5850cf5ba3e1:LOT-0001",
         "notice_id": "ac0347db-0f38-4487-abc9-5850cf5ba3e1",
@@ -139,9 +141,7 @@
         "version": "01",
         "source_status": "competition",
         "corrects": []
-      },
-      "seen_at": "2026-12-08T12:25:48.624Z",
-      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6"
+      }
     },
     {
       "id": "a4b8d5562cd9deb3e59065657b28a589fa0831fa69bf406cf2bee93fc7976a2e",
@@ -162,9 +162,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-08T12:25:48.624Z",
+      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6",
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T13:13:16.041636+01:00",
+      "last_seen": "2026-12-08T17:42:28.256941+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0001",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -186,9 +188,7 @@
         "source_status": "Abgelaufen",
         "corrects": [],
         "rss_present": false
-      },
-      "seen_at": "2026-12-08T12:25:48.624Z",
-      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6"
+      }
     },
     {
       "id": "21beb6ebeba8346baf4329b6cb72a8073deea2e90c1aaa568340b0100eab73bf",
@@ -209,9 +209,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-08T12:25:48.624Z",
+      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6",
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T13:13:16.041636+01:00",
+      "last_seen": "2026-12-08T17:42:28.256941+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0002",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -233,9 +235,7 @@
         "source_status": "Abgelaufen",
         "corrects": [],
         "rss_present": false
-      },
-      "seen_at": "2026-12-08T12:25:48.624Z",
-      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6"
+      }
     },
     {
       "id": "607f9442e987944252b40faf30a58a2ea9537c71461b4a6bd622960690286c86",
@@ -256,9 +256,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-08T12:25:48.624Z",
+      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6",
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T13:13:16.041636+01:00",
+      "last_seen": "2026-12-08T17:42:28.256941+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0003",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -280,9 +282,7 @@
         "source_status": "Abgelaufen",
         "corrects": [],
         "rss_present": false
-      },
-      "seen_at": "2026-12-08T12:25:48.624Z",
-      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6"
+      }
     },
     {
       "id": "0a24e48fea9b601aa0df9bc1a3e5eb4ffb1f8f5047f047406e29a805f5e14316",
@@ -303,9 +303,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-08T12:25:48.624Z",
+      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6",
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T13:13:16.041636+01:00",
+      "last_seen": "2026-12-08T17:42:28.256941+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0004",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -327,9 +329,7 @@
         "source_status": "Abgelaufen",
         "corrects": [],
         "rss_present": false
-      },
-      "seen_at": "2026-12-08T12:25:48.624Z",
-      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6"
+      }
     },
     {
       "id": "5bfc584f7ae9184a8bc2d0cd5b01be669a55eeba95423f734e232006042a2512",
@@ -350,9 +350,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-08T12:25:48.624Z",
+      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6",
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T13:13:16.041636+01:00",
+      "last_seen": "2026-12-08T17:42:28.256941+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0005",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -374,9 +376,7 @@
         "source_status": "Abgelaufen",
         "corrects": [],
         "rss_present": false
-      },
-      "seen_at": "2026-12-08T12:25:48.624Z",
-      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6"
+      }
     },
     {
       "id": "2e440a573d9056f4e7c2887e44984bedbeb497d4a5499abe4e531ed68cc89764",
@@ -397,9 +397,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-08T12:25:48.624Z",
+      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6",
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T13:13:16.041636+01:00",
+      "last_seen": "2026-12-08T17:42:28.256941+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0006",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -421,9 +423,7 @@
         "source_status": "Abgelaufen",
         "corrects": [],
         "rss_present": false
-      },
-      "seen_at": "2026-12-08T12:25:48.624Z",
-      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6"
+      }
     },
     {
       "id": "ebb084397dd03a8e3f7295dd5c9917b41271597bb90be8fdadb3d8b238e0f960",
@@ -444,9 +444,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-08T12:25:48.624Z",
+      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6",
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T13:13:16.041636+01:00",
+      "last_seen": "2026-12-08T17:42:28.256941+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0007",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -468,9 +470,7 @@
         "source_status": "Abgelaufen",
         "corrects": [],
         "rss_present": false
-      },
-      "seen_at": "2026-12-08T12:25:48.624Z",
-      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6"
+      }
     },
     {
       "id": "d555614b93d86791ca7e94157d21e49b389d207923b46fbb8fbca8e7eb4c27b1",
@@ -491,9 +491,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-08T12:25:48.624Z",
+      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6",
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T13:13:16.041636+01:00",
+      "last_seen": "2026-12-08T17:42:28.256941+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0008",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -515,9 +517,7 @@
         "source_status": "Abgelaufen",
         "corrects": [],
         "rss_present": false
-      },
-      "seen_at": "2026-12-08T12:25:48.624Z",
-      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6"
+      }
     },
     {
       "id": "26eb91e25ccb4e871b9adf37c43e38f2f35db2c76a36c979c02130fddf61b1ec",
@@ -538,9 +538,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-08T12:25:48.624Z",
+      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6",
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T13:13:16.041636+01:00",
+      "last_seen": "2026-12-08T17:42:28.256941+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0009",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -562,9 +564,7 @@
         "source_status": "Abgelaufen",
         "corrects": [],
         "rss_present": false
-      },
-      "seen_at": "2026-12-08T12:25:48.624Z",
-      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6"
+      }
     },
     {
       "id": "23333c679d6c1ac2145e04c82d81a0cc54b5dabab4022884ec1c335340cd6e7b",
@@ -585,9 +585,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-08T12:25:48.624Z",
+      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6",
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T13:13:16.041636+01:00",
+      "last_seen": "2026-12-08T17:42:28.256941+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0010",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -609,9 +611,7 @@
         "source_status": "Abgelaufen",
         "corrects": [],
         "rss_present": false
-      },
-      "seen_at": "2026-12-08T12:25:48.624Z",
-      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6"
+      }
     },
     {
       "id": "af3e93b00c025cb576a707d0e9eac912de4989a07131000d8348bc0839b48e44",
@@ -632,9 +632,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-08T12:25:48.624Z",
+      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6",
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T13:13:16.041636+01:00",
+      "last_seen": "2026-12-08T17:42:28.256941+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0011",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -656,9 +658,7 @@
         "source_status": "Abgelaufen",
         "corrects": [],
         "rss_present": false
-      },
-      "seen_at": "2026-12-08T12:25:48.624Z",
-      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6"
+      }
     },
     {
       "id": "395cf317cce3428503de314b6a2fc8c63f38c6c2f2d9d7cd44ca7b85afef8d2b",
@@ -680,9 +680,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-08T12:25:48.624Z",
+      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6",
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T13:13:16.041636+01:00",
+      "last_seen": "2026-12-08T17:42:28.256941+01:00",
       "after": {
         "key": "ov:43dde13a-0f75-4e83-b0e7-747d9536587d:LOT-0000",
         "notice_id": "43dde13a-0f75-4e83-b0e7-747d9536587d",
@@ -704,9 +706,7 @@
         "source_status": "Abgelaufen",
         "corrects": [],
         "rss_present": false
-      },
-      "seen_at": "2026-12-08T12:25:48.624Z",
-      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6"
+      }
     },
     {
       "id": "08da79588e206fb6f1f137916de04635f5096b3291b2f88732af15572c1d940d",
@@ -727,9 +727,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-08T12:25:48.624Z",
+      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6",
       "current_status": "ted_only",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-08T13:13:16.041636+01:00",
+      "last_seen": "2026-12-08T17:42:28.256941+01:00",
       "after": {
         "key": "ov:9bd6ffe6-eacb-4d87-ab3d-5fb6804f0213:LOT-0001",
         "notice_id": "9bd6ffe6-eacb-4d87-ab3d-5fb6804f0213",
@@ -751,9 +753,7 @@
         "source_status": "Abgelaufen",
         "corrects": [],
         "rss_present": false
-      },
-      "seen_at": "2026-12-08T12:25:48.624Z",
-      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6"
+      }
     },
     {
       "id": "0f6f5ae72af0867aa602ef785df52ffbf28e94dd3a9950c8989681f0889e8096",
@@ -770,9 +770,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-08T12:25:48.624Z",
+      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6",
       "current_status": "ted_only",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-08T13:13:16.041636+01:00",
+      "last_seen": "2026-12-08T17:42:28.256941+01:00",
       "after": {
         "key": "ov:481a4aa8-b6fe-4eb8-b648-5b1e780f9556:LOT-0001",
         "notice_id": "481a4aa8-b6fe-4eb8-b648-5b1e780f9556",
@@ -794,9 +796,7 @@
         "source_status": "Ersetzt",
         "corrects": [],
         "rss_present": false
-      },
-      "seen_at": "2026-12-08T12:25:48.624Z",
-      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6"
+      }
     },
     {
       "id": "d8615c50435704a12768213ea151adbb00ac7e651e86ed66d5b096175de4e202",
@@ -813,9 +813,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-08T12:25:48.624Z",
+      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6",
       "current_status": "ted_only",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-08T13:13:16.041636+01:00",
+      "last_seen": "2026-12-08T17:42:28.256941+01:00",
       "after": {
         "key": "ov:481a4aa8-b6fe-4eb8-b648-5b1e780f9556:LOT-0002",
         "notice_id": "481a4aa8-b6fe-4eb8-b648-5b1e780f9556",
@@ -837,9 +839,7 @@
         "source_status": "Ersetzt",
         "corrects": [],
         "rss_present": false
-      },
-      "seen_at": "2026-12-08T12:25:48.624Z",
-      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6"
+      }
     },
     {
       "id": "4bef3ebb317479cb0527d8351216202e7ccf88563c5e744bc62b8d44724731f3",
@@ -1047,9 +1047,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-08T12:20:26.016Z",
+      "seen_id": "radar-web:ccfb1ca8-1e97-4ee4-b98e-8b68848e93cc",
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T13:13:16.041636+01:00",
+      "last_seen": "2026-12-08T17:42:28.256941+01:00",
       "after": {
         "key": "ov:fd4d6423-1432-4812-a5a2-ee6765985bb0:LOT-0001",
         "notice_id": "fd4d6423-1432-4812-a5a2-ee6765985bb0",
@@ -1071,9 +1073,7 @@
         "source_status": "Abgelaufen",
         "corrects": [],
         "rss_present": false
-      },
-      "seen_at": "2026-12-08T12:20:26.016Z",
-      "seen_id": "radar-web:ccfb1ca8-1e97-4ee4-b98e-8b68848e93cc"
+      }
     },
     {
       "id": "5f0be9a84c7d28951103c6f1812bde0cec0ad9d2d8ea15d876c1e481d8bf7584",
@@ -1088,9 +1088,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-08T12:25:48.624Z",
+      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6",
       "current_status": "ted_only",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-08T13:13:16.041636+01:00",
+      "last_seen": "2026-12-08T17:42:28.256941+01:00",
       "after": {
         "key": "ov:05776e8e-2cbc-494b-8f96-d6fce2b0048c:LOT-0001",
         "notice_id": "05776e8e-2cbc-494b-8f96-d6fce2b0048c",
@@ -1112,9 +1114,7 @@
         "source_status": "Abgelaufen",
         "corrects": [],
         "rss_present": false
-      },
-      "seen_at": "2026-12-08T12:25:48.624Z",
-      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6"
+      }
     },
     {
       "id": "b45a6f9be666dc0f0dd3fabd7c84a232c4b6cb674ff7da0ceb31ee4959d9e9cd",
@@ -1135,9 +1135,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-08T12:25:48.624Z",
+      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6",
       "current_status": "ted_only",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-08T13:13:16.041636+01:00",
+      "last_seen": "2026-12-08T17:42:28.256941+01:00",
       "after": {
         "key": "ov:9b16d008-a5dc-4cdc-b727-6cabf6c07ba1:LOT-0000",
         "notice_id": "9b16d008-a5dc-4cdc-b727-6cabf6c07ba1",
@@ -1159,9 +1161,7 @@
         "source_status": "Abgelaufen",
         "corrects": [],
         "rss_present": false
-      },
-      "seen_at": "2026-12-08T12:25:48.624Z",
-      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6"
+      }
     },
     {
       "id": "055a7db73aac8208e063e17f2bad388667386ff86385c35049615e96dcc2b031",
@@ -1183,9 +1183,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-08T12:25:48.624Z",
+      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6",
       "current_status": "ted_only",
       "first_seen": "2026-12-07T05:52:36.041581+01:00",
-      "last_seen": "2026-12-08T13:13:16.041636+01:00",
+      "last_seen": "2026-12-08T17:42:28.256941+01:00",
       "after": {
         "key": "ov:65e86f9d-1282-408e-9aa9-207fe4991952:LOT-0001",
         "notice_id": "65e86f9d-1282-408e-9aa9-207fe4991952",
@@ -1209,9 +1211,7 @@
           "1017f361-b6da-49e1-a9df-780cd8414f1d"
         ],
         "rss_present": false
-      },
-      "seen_at": "2026-12-08T12:25:48.624Z",
-      "seen_id": "radar-web:1f5cbb02-f51f-4fe2-ba4d-c67c03581fa6"
+      }
     },
     {
       "id": "c895727be0e0e03876c8122b6cd52cdbed645eec11a832ae8ce311c7890c3aab",
@@ -1270,9 +1270,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-08T12:20:15.159Z",
+      "seen_id": "radar-web:173345cd-ec11-4972-b38c-03ddba132953",
       "current_status": "ted_only",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-08T13:13:16.041636+01:00",
+      "last_seen": "2026-12-08T17:42:28.256941+01:00",
       "after": {
         "key": "ov:aa6aff4e-3bd2-4e1c-9627-86d79fe8962c:LOT-0001",
         "notice_id": "aa6aff4e-3bd2-4e1c-9627-86d79fe8962c",
@@ -1294,9 +1296,7 @@
         "source_status": "Abgelaufen",
         "corrects": [],
         "rss_present": false
-      },
-      "seen_at": "2026-12-08T12:20:15.159Z",
-      "seen_id": "radar-web:173345cd-ec11-4972-b38c-03ddba132953"
+      }
     }
   ],
   "pending_events": [],
