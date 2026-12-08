@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T11:46:11.543206+01:00",
-  "updated_at_display": "08.12.2026 11:46 CET",
+  "updated_at": "2026-12-08T13:13:16.041636+01:00",
+  "updated_at_display": "08.12.2026 13:13 CET",
   "through": "2026-12-07",
   "ov_target_through": "2026-12-07",
   "ov_status": "complete",
@@ -12,12 +12,12 @@
   "ted_through": "2026-12-07",
   "ted_imported": 4,
   "bootstrap_since": "2026-09-01",
-  "items": 107,
+  "items": 106,
   "new_items": 0,
   "new_passend": 0,
   "new_pruefen": 0,
   "passend": 4,
-  "pruefen": 103,
+  "pruefen": 102,
   "cross_source_duplicates_merged": 17,
   "sources": [
     "service.bund.de",
