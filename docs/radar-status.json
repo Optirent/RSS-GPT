@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T05:32:22.226178+01:00",
-  "updated_at_display": "08.12.2026 05:32 CET",
+  "updated_at": "2026-12-08T11:15:36.189484+01:00",
+  "updated_at_display": "08.12.2026 11:15 CET",
   "through": "2026-12-07",
   "ov_target_through": "2026-12-07",
   "ov_status": "complete",
@@ -10,30 +10,21 @@
   "ted_status": "complete",
   "ted_error": null,
   "ted_through": "2026-12-07",
-  "ted_imported": 11,
+  "ted_imported": 4,
   "bootstrap_since": "2026-09-01",
-  "items": 111,
+  "items": 107,
   "new_items": 0,
   "new_passend": 0,
   "new_pruefen": 0,
   "passend": 4,
-  "pruefen": 107,
-  "cross_source_duplicates_merged": 18,
+  "pruefen": 103,
+  "cross_source_duplicates_merged": 17,
   "sources": [
     "service.bund.de",
     "öffentlichevergabe.de",
     "TED"
   ],
   "imports": [
-    {
-      "period": "2026-12-04",
-      "source_period": "2026-12-04",
-      "notices": 1213,
-      "sha256": [
-        "c353530d24607bed9a09a7c6a80f5f57f3e51a5466593f7e476fee22f94e01c5",
-        "7cd25709670a528e3b4952961328b0cff48044da508190fbd873d1dbe5ab6f83"
-      ]
-    },
     {
       "period": "2026-12-05",
       "source_period": "2026-12-05",
