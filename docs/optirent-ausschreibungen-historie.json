@@ -36654,7 +36654,9 @@
       },
       "report_required": true,
       "reported_at": null,
-      "receipt_id": null
+      "receipt_id": null,
+      "seen_at": "2026-12-08T12:20:15.159Z",
+      "seen_id": "radar-web:173345cd-ec11-4972-b38c-03ddba132953"
     }
   ],
   "snapshots": [
@@ -37175,5 +37177,18 @@
     "reporting_status": "unknown_pending",
     "policy": "No historical event is marked reported without a delivery receipt.",
     "baseline_reported": 82
-  }
+  },
+  "seen_receipts": [
+    {
+      "seen_id": "radar-web:173345cd-ec11-4972-b38c-03ddba132953",
+      "event_ids": [
+        "bf50c344d829693bfbd9e1baf0f3fff6ef20e6139b48c7f37ec71719a1adb095"
+      ],
+      "seen_at": "2026-12-08T12:20:15.159Z",
+      "snapshot_commit": "940d1cd33da64bfbc0bf1ecdc4f522819383aa43",
+      "actor": "browser:794987322a2866d0849eac9ff81fdfac97dc44f9f8959e57e21bf1ed0c7a55b2",
+      "evidence": "radar-web:173345cd-ec11-4972-b38c-03ddba132953",
+      "request_sha256": "861f20d9988ef0420bcd815a6c63ab49a2b600c04a63324d1b607bc59cb27acd"
+    }
+  ]
 }

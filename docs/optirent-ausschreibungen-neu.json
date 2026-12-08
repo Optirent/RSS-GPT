@@ -1250,7 +1250,9 @@
         "source_status": "Abgelaufen",
         "corrects": [],
         "rss_present": false
-      }
+      },
+      "seen_at": "2026-12-08T12:20:15.159Z",
+      "seen_id": "radar-web:173345cd-ec11-4972-b38c-03ddba132953"
     }
   ],
   "pending_events": [
@@ -14206,58 +14208,13 @@
         ],
         "rss_present": false
       }
-    },
-    {
-      "id": "bf50c344d829693bfbd9e1baf0f3fff6ef20e6139b48c7f37ec71719a1adb095",
-      "key": "ov:aa6aff4e-3bd2-4e1c-9627-86d79fe8962c:LOT-0001",
-      "kind": "changed",
-      "observed_at": "2026-12-08T13:13:16.041636+01:00",
-      "day": "2026-12-08",
-      "snapshot_id": "feed:1caff764d2755d5325902d1648bfa5bea5b73cc4d509771ce263408f9a596371",
-      "changed_fields": [
-        "description",
-        "original_source",
-        "publication",
-        "rss_present",
-        "source_status",
-        "sources",
-        "status"
-      ],
-      "report_required": true,
-      "reported_at": null,
-      "receipt_id": null,
-      "current_status": "ted_only",
-      "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-08T13:13:16.041636+01:00",
-      "after": {
-        "key": "ov:aa6aff4e-3bd2-4e1c-9627-86d79fe8962c:LOT-0001",
-        "notice_id": "aa6aff4e-3bd2-4e1c-9627-86d79fe8962c",
-        "lot_id": "LOT-0001",
-        "rss_guid": "ov:aa6aff4e-3bd2-4e1c-9627-86d79fe8962c:LOT-0001",
-        "title": "Totalunternehmer / Totalübernehmer Arnoldschule, Arnoldstr. 31",
-        "rating": "Prüfen",
-        "buyer": "Stadt Bochum",
-        "location": "44793 Bochum DEA51",
-        "procedure_id": "a6184c7a-2d98-4cc7-84a5-ff18ef6ec540",
-        "deadline": "2026-12-08T12:00:00+01:00",
-        "publication": "Mon, 09 Nov 2026 00:00:00 +0000",
-        "original_source": "https://ted.europa.eu/de/notice/-/detail/778427-2026",
-        "sources": [
-          "https://ted.europa.eu/de/notice/-/detail/778427-2026"
-        ],
-        "status": "ted_only",
-        "version": "01",
-        "source_status": "Abgelaufen",
-        "corrects": [],
-        "rss_present": false
-      }
     }
   ],
   "counts": {
     "daily_events": 29,
-    "pending_events": 271,
+    "pending_events": 270,
     "captured_entities": 255,
-    "seen_events": 0,
+    "seen_events": 1,
     "new_rss_entries": 0,
     "new_entities": 0,
     "identified_procedures_among_new": 0,
