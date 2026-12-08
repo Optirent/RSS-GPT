@@ -2,8 +2,8 @@
   "schema": 1,
   "day": "2026-12-08",
   "snapshot": {
-    "id": "feed:c43642ec6feee795ac31ee49e5063b976f7d7d6978e17aafc5376c48cde2fafd",
-    "observed_at": "2026-12-08T11:15:36.189484+01:00",
+    "id": "feed:2bee31629bd1cf79c71fc613b088b5995b382bce11ccf22f5b8a9c567b3b6f4d",
+    "observed_at": "2026-12-08T11:46:11.543206+01:00",
     "day": "2026-12-08",
     "entries": 160,
     "ov_status": "complete",
@@ -29,7 +29,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-07T05:52:36.041581+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:5f9b88e9-f661-4936-a68e-83d61f95f749:LOT-0001",
         "notice_id": "5f9b88e9-f661-4936-a68e-83d61f95f749",
@@ -71,7 +71,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-07T05:52:36.041581+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:5f9b88e9-f661-4936-a68e-83d61f95f749:LOT-0002",
         "notice_id": "5f9b88e9-f661-4936-a68e-83d61f95f749",
@@ -113,7 +113,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-07T05:52:36.041581+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:ac0347db-0f38-4487-abc9-5850cf5ba3e1:LOT-0001",
         "notice_id": "ac0347db-0f38-4487-abc9-5850cf5ba3e1",
@@ -158,7 +158,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0001",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -203,7 +203,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0002",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -248,7 +248,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0003",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -293,7 +293,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0004",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -338,7 +338,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0005",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -383,7 +383,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0006",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -428,7 +428,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0007",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -473,7 +473,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0008",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -518,7 +518,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0009",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -563,7 +563,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0010",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -608,7 +608,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0011",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -654,7 +654,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:43dde13a-0f75-4e83-b0e7-747d9536587d:LOT-0000",
         "notice_id": "43dde13a-0f75-4e83-b0e7-747d9536587d",
@@ -699,7 +699,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:9bd6ffe6-eacb-4d87-ab3d-5fb6804f0213:LOT-0001",
         "notice_id": "9bd6ffe6-eacb-4d87-ab3d-5fb6804f0213",
@@ -740,7 +740,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:481a4aa8-b6fe-4eb8-b648-5b1e780f9556:LOT-0001",
         "notice_id": "481a4aa8-b6fe-4eb8-b648-5b1e780f9556",
@@ -781,7 +781,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:481a4aa8-b6fe-4eb8-b648-5b1e780f9556:LOT-0002",
         "notice_id": "481a4aa8-b6fe-4eb8-b648-5b1e780f9556",
@@ -1013,7 +1013,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:fd4d6423-1432-4812-a5a2-ee6765985bb0:LOT-0001",
         "notice_id": "fd4d6423-1432-4812-a5a2-ee6765985bb0",
@@ -1052,7 +1052,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:05776e8e-2cbc-494b-8f96-d6fce2b0048c:LOT-0001",
         "notice_id": "05776e8e-2cbc-494b-8f96-d6fce2b0048c",
@@ -1097,7 +1097,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:9b16d008-a5dc-4cdc-b727-6cabf6c07ba1:LOT-0000",
         "notice_id": "9b16d008-a5dc-4cdc-b727-6cabf6c07ba1",
@@ -1143,7 +1143,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-12-07T05:52:36.041581+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:65e86f9d-1282-408e-9aa9-207fe4991952:LOT-0001",
         "notice_id": "65e86f9d-1282-408e-9aa9-207fe4991952",
@@ -1333,7 +1333,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0010",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -1388,7 +1388,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0011",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -1443,7 +1443,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0001",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -1498,7 +1498,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0002",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -1553,7 +1553,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0003",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -1608,7 +1608,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0004",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -1663,7 +1663,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0006",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -1718,7 +1718,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0007",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -1773,7 +1773,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0008",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -1828,7 +1828,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0009",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -1883,7 +1883,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0005",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -1938,7 +1938,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:fd4d6423-1432-4812-a5a2-ee6765985bb0:LOT-0001",
         "notice_id": "fd4d6423-1432-4812-a5a2-ee6765985bb0",
@@ -1991,7 +1991,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:26013372:LOT-0000",
         "notice_id": "26013372",
@@ -2046,7 +2046,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:7ae02cdd-f8ff-4669-b4a9-639b8c69eb5c:LOT-0000",
         "notice_id": "7ae02cdd-f8ff-4669-b4a9-639b8c69eb5c",
@@ -2253,7 +2253,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:481a4aa8-b6fe-4eb8-b648-5b1e780f9556:LOT-0001",
         "notice_id": "481a4aa8-b6fe-4eb8-b648-5b1e780f9556",
@@ -2308,7 +2308,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:481a4aa8-b6fe-4eb8-b648-5b1e780f9556:LOT-0002",
         "notice_id": "481a4aa8-b6fe-4eb8-b648-5b1e780f9556",
@@ -2417,7 +2417,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:9bd6ffe6-eacb-4d87-ab3d-5fb6804f0213:LOT-0001",
         "notice_id": "9bd6ffe6-eacb-4d87-ab3d-5fb6804f0213",
@@ -2472,7 +2472,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:9b16d008-a5dc-4cdc-b727-6cabf6c07ba1:LOT-0000",
         "notice_id": "9b16d008-a5dc-4cdc-b727-6cabf6c07ba1",
@@ -2527,7 +2527,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:1017f361-b6da-49e1-a9df-780cd8414f1d:LOT-0001",
         "notice_id": "1017f361-b6da-49e1-a9df-780cd8414f1d",
@@ -2583,7 +2583,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:aa6aff4e-3bd2-4e1c-9627-86d79fe8962c:LOT-0001",
         "notice_id": "aa6aff4e-3bd2-4e1c-9627-86d79fe8962c",
@@ -2922,7 +2922,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:2a3be38a-b0e0-46cd-b591-c514dcc046f7:LOT-0001",
         "notice_id": "2a3be38a-b0e0-46cd-b591-c514dcc046f7",
@@ -3058,7 +3058,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6b200190-4f60-4ee9-9b25-c408a011c8db:LOT-0001",
         "notice_id": "6b200190-4f60-4ee9-9b25-c408a011c8db",
@@ -3113,7 +3113,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:534f7359-95c7-48b2-9564-4f1dc6287ec5:LOT-0000",
         "notice_id": "534f7359-95c7-48b2-9564-4f1dc6287ec5",
@@ -3162,7 +3162,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7092486.html",
         "notice_id": null,
@@ -3214,7 +3214,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:953626b2-0fd5-40ab-8ddd-3d636fbf5a1b:LOT-0001",
         "notice_id": "953626b2-0fd5-40ab-8ddd-3d636fbf5a1b",
@@ -3269,7 +3269,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:c494ac0a-d13e-471d-8ed2-89b7cd0bdd70:LOT-0000",
         "notice_id": "c494ac0a-d13e-471d-8ed2-89b7cd0bdd70",
@@ -3324,7 +3324,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:0702e57e-931f-43b0-88e2-b54f687fafb0:LOT-0001",
         "notice_id": "0702e57e-931f-43b0-88e2-b54f687fafb0",
@@ -3675,7 +3675,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-13T05:52:44Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:9fe424eb-8e43-47be-848a-016f66fe56cb:LOT-0001",
         "notice_id": "9fe424eb-8e43-47be-848a-016f66fe56cb",
@@ -3730,7 +3730,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-13T05:52:44Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:1aa87c32-db32-440b-bc68-14cc6b649ae4:LOT-0001",
         "notice_id": "1aa87c32-db32-440b-bc68-14cc6b649ae4",
@@ -3785,7 +3785,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-13T05:52:44Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:4e29d2fe-a184-4617-a80c-61183d3d17ef:LOT-0000",
         "notice_id": "4e29d2fe-a184-4617-a80c-61183d3d17ef",
@@ -3841,7 +3841,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-13T05:52:44Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:5b64032f-0802-4c68-9d85-995276cbd586:LOT-0000",
         "notice_id": "5b64032f-0802-4c68-9d85-995276cbd586",
@@ -3999,7 +3999,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-14T05:43:32Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/11/a939ed7c-6a26-49f4-af7d-4553b4587f51.html",
         "notice_id": null,
@@ -4051,7 +4051,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-14T05:43:32Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:cb514dd9-bf6b-44f7-ae2e-4e1bf6e7eb85:LOT-0001",
         "notice_id": "cb514dd9-bf6b-44f7-ae2e-4e1bf6e7eb85",
@@ -4106,7 +4106,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-14T05:43:32Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:66c91d10-2a39-4f68-b2c5-4bd1e999dd43:LOT-0000",
         "notice_id": "66c91d10-2a39-4f68-b2c5-4bd1e999dd43",
@@ -4154,7 +4154,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-14T05:43:32Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/11/a939ed7c-6a26-49f4-af7d-4553b4587f51.html",
         "notice_id": "26041880",
@@ -4210,7 +4210,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-15T05:45:49Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:7a39f552-515d-4a0a-8c02-fb0b579f07c8:LOT-0001",
         "notice_id": "7a39f552-515d-4a0a-8c02-fb0b579f07c8",
@@ -4265,7 +4265,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-16T06:00:57Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:658b245b-31eb-4e65-877a-14dffc2dad0c:LOT-0000",
         "notice_id": "658b245b-31eb-4e65-877a-14dffc2dad0c",
@@ -4320,7 +4320,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-16T06:00:57Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:7a2c535c-acf4-4c63-85fa-184260b4897f:LOT-0002",
         "notice_id": "7a2c535c-acf4-4c63-85fa-184260b4897f",
@@ -4374,7 +4374,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-17T05:54:50Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:26043018:LOT-0000",
         "notice_id": "26043018",
@@ -4532,7 +4532,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-18T05:56:31Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7097819.html",
         "notice_id": null,
@@ -4584,7 +4584,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-18T05:56:31Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:af21dfb5-6ac7-496c-a1f6-541851313e5a:LOT-0000",
         "notice_id": "af21dfb5-6ac7-496c-a1f6-541851313e5a",
@@ -4639,7 +4639,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-18T05:56:31Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:e409aa08-c4b6-48a8-9f84-bee8445acdb7:LOT-0001",
         "notice_id": "e409aa08-c4b6-48a8-9f84-bee8445acdb7",
@@ -4688,7 +4688,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-19T05:55:36Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7099192.html",
         "notice_id": null,
@@ -4733,7 +4733,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-18T05:56:31Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7097819.html",
         "notice_id": "26047894",
@@ -4789,7 +4789,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-19T05:55:36Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:84fce2ca-bfda-47a4-a92d-44ec0aea50ee:LOT-0000",
         "notice_id": "84fce2ca-bfda-47a4-a92d-44ec0aea50ee",
@@ -4844,7 +4844,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-19T05:55:36Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6b74f560-b67f-44e7-9317-699a4b1c06de:LOT-0001",
         "notice_id": "6b74f560-b67f-44e7-9317-699a4b1c06de",
@@ -4899,7 +4899,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-19T05:55:36Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:17db92d7-1507-498d-8f9f-30537617f33b:LOT-0000",
         "notice_id": "17db92d7-1507-498d-8f9f-30537617f33b",
@@ -4954,7 +4954,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-19T05:55:36Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:cd73016f-857a-4d9f-bfb3-ab7ff7ca56d2:LOT-0001",
         "notice_id": "cd73016f-857a-4d9f-bfb3-ab7ff7ca56d2",
@@ -5003,7 +5003,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-20T05:56:27Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7099112.html",
         "notice_id": null,
@@ -5048,7 +5048,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-19T05:55:36Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7099192.html",
         "notice_id": "26059346",
@@ -5104,7 +5104,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-20T05:56:27Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:205e2a4c-cbf5-4104-aa6b-e3e471018e5e:LOT-0001",
         "notice_id": "205e2a4c-cbf5-4104-aa6b-e3e471018e5e",
@@ -5159,7 +5159,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-20T05:56:27Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:8b9e4109-00bc-462f-8d37-f5b8e745e3b7:LOT-0001",
         "notice_id": "8b9e4109-00bc-462f-8d37-f5b8e745e3b7",
@@ -5214,7 +5214,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-20T05:56:27Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:f17b09ad-b024-4b0a-a68c-0aa71cb17441:LOT-0001",
         "notice_id": "f17b09ad-b024-4b0a-a68c-0aa71cb17441",
@@ -5269,7 +5269,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-20T05:56:27Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:3e78c319-55be-4152-8388-bc844ff04470:LOT-0001",
         "notice_id": "3e78c319-55be-4152-8388-bc844ff04470",
@@ -5363,7 +5363,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-20T05:56:27Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7099112.html",
         "notice_id": "26063210",
@@ -5419,7 +5419,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-21T05:50:05Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:a199666c-bc31-4331-9380-56932af42463:LOT-0001",
         "notice_id": "a199666c-bc31-4331-9380-56932af42463",
@@ -5474,7 +5474,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-21T05:50:05Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:0a86ad30-bbda-4492-9441-b1ccb350a874:LOT-0000",
         "notice_id": "0a86ad30-bbda-4492-9441-b1ccb350a874",
@@ -5523,7 +5523,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-21T05:50:05Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7102091.html",
         "notice_id": null,
@@ -5559,7 +5559,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-06T06:02:40Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-bb/2026/11/262806.html",
         "notice_id": null,
@@ -5605,7 +5605,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-21T05:50:05Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/11/bfabadb1-b2d4-4668-a2cc-321f284ebc78.html",
         "notice_id": null,
@@ -5651,7 +5651,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-21T05:50:05Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/11/8bb7b2ab-ef85-4ffe-b1ee-834cac6130e7.html",
         "notice_id": null,
@@ -5750,7 +5750,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-21T05:50:05Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7102091.html",
         "notice_id": "26068678",
@@ -5799,7 +5799,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-21T05:50:05Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/11/bfabadb1-b2d4-4668-a2cc-321f284ebc78.html",
         "notice_id": "26072136",
@@ -5848,7 +5848,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-21T05:50:05Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/11/8bb7b2ab-ef85-4ffe-b1ee-834cac6130e7.html",
         "notice_id": "26072140",
@@ -5897,7 +5897,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-24T05:55:09Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7104082.html",
         "notice_id": "26073898",
@@ -5936,7 +5936,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-23T05:58:13Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:1d44d3e4-4daf-4a90-b648-8bf12e95683a:LOT-0001",
         "notice_id": "1d44d3e4-4daf-4a90-b648-8bf12e95683a",
@@ -5977,7 +5977,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-15T05:45:49Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:dc147392-df33-43a8-b301-8cb7a57e9ddb:LOT-0001",
         "notice_id": "dc147392-df33-43a8-b301-8cb7a57e9ddb",
@@ -6017,7 +6017,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-23T05:58:13Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:1d44d3e4-4daf-4a90-b648-8bf12e95683a:LOT-0001",
         "notice_id": "1d44d3e4-4daf-4a90-b648-8bf12e95683a",
@@ -6059,7 +6059,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-19T05:55:36Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:23fdd53f-db10-4252-be29-afef59885aad:LOT-0001",
         "notice_id": "23fdd53f-db10-4252-be29-afef59885aad",
@@ -6099,7 +6099,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:4c881550-4cf1-4e53-837a-c6d8f98ae1d9:LOT-0000",
         "notice_id": "4c881550-4cf1-4e53-837a-c6d8f98ae1d9",
@@ -6139,7 +6139,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:2a3be38a-b0e0-46cd-b591-c514dcc046f7:LOT-0001",
         "notice_id": "2a3be38a-b0e0-46cd-b591-c514dcc046f7",
@@ -6179,7 +6179,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-20T05:56:27Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:bd6a37bb-94f9-4a31-b137-cc159a88513f:LOT-0001",
         "notice_id": "bd6a37bb-94f9-4a31-b137-cc159a88513f",
@@ -6219,7 +6219,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:481a4aa8-b6fe-4eb8-b648-5b1e780f9556:LOT-0001",
         "notice_id": "481a4aa8-b6fe-4eb8-b648-5b1e780f9556",
@@ -6259,7 +6259,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:481a4aa8-b6fe-4eb8-b648-5b1e780f9556:LOT-0002",
         "notice_id": "481a4aa8-b6fe-4eb8-b648-5b1e780f9556",
@@ -6299,7 +6299,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:43dde13a-0f75-4e83-b0e7-747d9536587d:LOT-0000",
         "notice_id": "43dde13a-0f75-4e83-b0e7-747d9536587d",
@@ -6340,7 +6340,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:9bd6ffe6-eacb-4d87-ab3d-5fb6804f0213:LOT-0001",
         "notice_id": "9bd6ffe6-eacb-4d87-ab3d-5fb6804f0213",
@@ -6380,7 +6380,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0010",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -6420,7 +6420,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0011",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -6460,7 +6460,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0001",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -6500,7 +6500,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0002",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -6540,7 +6540,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0003",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -6580,7 +6580,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0004",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -6620,7 +6620,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0006",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -6660,7 +6660,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0007",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -6700,7 +6700,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0008",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -6740,7 +6740,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0009",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -6780,7 +6780,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0005",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -6820,7 +6820,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:9b16d008-a5dc-4cdc-b727-6cabf6c07ba1:LOT-0000",
         "notice_id": "9b16d008-a5dc-4cdc-b727-6cabf6c07ba1",
@@ -6860,7 +6860,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:fd4d6423-1432-4812-a5a2-ee6765985bb0:LOT-0001",
         "notice_id": "fd4d6423-1432-4812-a5a2-ee6765985bb0",
@@ -6900,7 +6900,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:1017f361-b6da-49e1-a9df-780cd8414f1d:LOT-0001",
         "notice_id": "1017f361-b6da-49e1-a9df-780cd8414f1d",
@@ -6941,7 +6941,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:aa6aff4e-3bd2-4e1c-9627-86d79fe8962c:LOT-0001",
         "notice_id": "aa6aff4e-3bd2-4e1c-9627-86d79fe8962c",
@@ -6981,7 +6981,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6b200190-4f60-4ee9-9b25-c408a011c8db:LOT-0001",
         "notice_id": "6b200190-4f60-4ee9-9b25-c408a011c8db",
@@ -7021,7 +7021,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-13T05:52:44Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:9fe424eb-8e43-47be-848a-016f66fe56cb:LOT-0001",
         "notice_id": "9fe424eb-8e43-47be-848a-016f66fe56cb",
@@ -7061,7 +7061,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:534f7359-95c7-48b2-9564-4f1dc6287ec5:LOT-0000",
         "notice_id": "534f7359-95c7-48b2-9564-4f1dc6287ec5",
@@ -7101,7 +7101,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:953626b2-0fd5-40ab-8ddd-3d636fbf5a1b:LOT-0001",
         "notice_id": "953626b2-0fd5-40ab-8ddd-3d636fbf5a1b",
@@ -7141,7 +7141,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:a46776ba-82d2-47e8-83b6-cd54341f8608:LOT-0001",
         "notice_id": "a46776ba-82d2-47e8-83b6-cd54341f8608",
@@ -7181,7 +7181,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:c494ac0a-d13e-471d-8ed2-89b7cd0bdd70:LOT-0000",
         "notice_id": "c494ac0a-d13e-471d-8ed2-89b7cd0bdd70",
@@ -7221,7 +7221,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-13T05:52:44Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:1aa87c32-db32-440b-bc68-14cc6b649ae4:LOT-0001",
         "notice_id": "1aa87c32-db32-440b-bc68-14cc6b649ae4",
@@ -7261,7 +7261,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-14T05:43:32Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:cb514dd9-bf6b-44f7-ae2e-4e1bf6e7eb85:LOT-0001",
         "notice_id": "cb514dd9-bf6b-44f7-ae2e-4e1bf6e7eb85",
@@ -7301,7 +7301,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-15T05:45:49Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:7a39f552-515d-4a0a-8c02-fb0b579f07c8:LOT-0001",
         "notice_id": "7a39f552-515d-4a0a-8c02-fb0b579f07c8",
@@ -7341,7 +7341,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-14T05:43:32Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:66c91d10-2a39-4f68-b2c5-4bd1e999dd43:LOT-0000",
         "notice_id": "66c91d10-2a39-4f68-b2c5-4bd1e999dd43",
@@ -7381,7 +7381,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-13T05:52:44Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:4e29d2fe-a184-4617-a80c-61183d3d17ef:LOT-0000",
         "notice_id": "4e29d2fe-a184-4617-a80c-61183d3d17ef",
@@ -7422,7 +7422,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-19T05:55:36Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:84fce2ca-bfda-47a4-a92d-44ec0aea50ee:LOT-0000",
         "notice_id": "84fce2ca-bfda-47a4-a92d-44ec0aea50ee",
@@ -7462,7 +7462,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-13T05:52:44Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:5b64032f-0802-4c68-9d85-995276cbd586:LOT-0000",
         "notice_id": "5b64032f-0802-4c68-9d85-995276cbd586",
@@ -7502,7 +7502,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-16T06:00:57Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:658b245b-31eb-4e65-877a-14dffc2dad0c:LOT-0000",
         "notice_id": "658b245b-31eb-4e65-877a-14dffc2dad0c",
@@ -7542,7 +7542,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-20T05:56:27Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:205e2a4c-cbf5-4104-aa6b-e3e471018e5e:LOT-0001",
         "notice_id": "205e2a4c-cbf5-4104-aa6b-e3e471018e5e",
@@ -7582,7 +7582,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-21T05:50:05Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:a199666c-bc31-4331-9380-56932af42463:LOT-0001",
         "notice_id": "a199666c-bc31-4331-9380-56932af42463",
@@ -7622,7 +7622,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-19T05:55:36Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6b74f560-b67f-44e7-9317-699a4b1c06de:LOT-0001",
         "notice_id": "6b74f560-b67f-44e7-9317-699a4b1c06de",
@@ -7662,7 +7662,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:0702e57e-931f-43b0-88e2-b54f687fafb0:LOT-0001",
         "notice_id": "0702e57e-931f-43b0-88e2-b54f687fafb0",
@@ -7702,7 +7702,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-16T06:00:57Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:7a2c535c-acf4-4c63-85fa-184260b4897f:LOT-0002",
         "notice_id": "7a2c535c-acf4-4c63-85fa-184260b4897f",
@@ -7742,7 +7742,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-20T05:56:27Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:8b9e4109-00bc-462f-8d37-f5b8e745e3b7:LOT-0001",
         "notice_id": "8b9e4109-00bc-462f-8d37-f5b8e745e3b7",
@@ -7782,7 +7782,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-18T05:56:31Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:af21dfb5-6ac7-496c-a1f6-541851313e5a:LOT-0000",
         "notice_id": "af21dfb5-6ac7-496c-a1f6-541851313e5a",
@@ -7822,7 +7822,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-21T05:50:05Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:0a86ad30-bbda-4492-9441-b1ccb350a874:LOT-0000",
         "notice_id": "0a86ad30-bbda-4492-9441-b1ccb350a874",
@@ -7862,7 +7862,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-23T05:58:13Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:cea8b49b-14c8-4757-8d90-d11dd96dd15c:LOT-0001",
         "notice_id": "cea8b49b-14c8-4757-8d90-d11dd96dd15c",
@@ -7902,7 +7902,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-19T05:55:36Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:17db92d7-1507-498d-8f9f-30537617f33b:LOT-0000",
         "notice_id": "17db92d7-1507-498d-8f9f-30537617f33b",
@@ -7942,7 +7942,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-20T05:56:27Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:f17b09ad-b024-4b0a-a68c-0aa71cb17441:LOT-0001",
         "notice_id": "f17b09ad-b024-4b0a-a68c-0aa71cb17441",
@@ -7982,7 +7982,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-20T05:56:27Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:3e78c319-55be-4152-8388-bc844ff04470:LOT-0001",
         "notice_id": "3e78c319-55be-4152-8388-bc844ff04470",
@@ -8022,7 +8022,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-21T05:50:05Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:8a52c72b-10a1-4237-8d93-3e7a990dcf31:LOT-0001",
         "notice_id": "8a52c72b-10a1-4237-8d93-3e7a990dcf31",
@@ -8062,7 +8062,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-23T05:58:13Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:8063b203-dd0b-4b93-9729-21437d323f59:LOT-0001",
         "notice_id": "8063b203-dd0b-4b93-9729-21437d323f59",
@@ -8102,7 +8102,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-18T05:56:31Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:e409aa08-c4b6-48a8-9f84-bee8445acdb7:LOT-0001",
         "notice_id": "e409aa08-c4b6-48a8-9f84-bee8445acdb7",
@@ -8159,7 +8159,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:f185f720-16d1-47d5-805b-97ec1f49c5f3:LOT-0000",
         "notice_id": "f185f720-16d1-47d5-805b-97ec1f49c5f3",
@@ -8218,7 +8218,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:8d0c9ce3-8444-4acf-9336-588f46992318:LOT-0001",
         "notice_id": "8d0c9ce3-8444-4acf-9336-588f46992318",
@@ -8266,7 +8266,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:7ae02cdd-f8ff-4669-b4a9-639b8c69eb5c:LOT-0000",
         "notice_id": "7ae02cdd-f8ff-4669-b4a9-639b8c69eb5c",
@@ -8325,7 +8325,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:e048041e-0593-473f-aa49-c5e8fffef495:LOT-0001",
         "notice_id": "e048041e-0593-473f-aa49-c5e8fffef495",
@@ -8384,7 +8384,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:ec5f9dbc-e0a6-4ab7-8c87-4e9862910acb:LOT-0001",
         "notice_id": "ec5f9dbc-e0a6-4ab7-8c87-4e9862910acb",
@@ -8443,7 +8443,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:5416021e-65f5-4772-983c-f7b521099fa7:LOT-0000",
         "notice_id": "5416021e-65f5-4772-983c-f7b521099fa7",
@@ -8490,7 +8490,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-19T05:55:36Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:cd73016f-857a-4d9f-bfb3-ab7ff7ca56d2:LOT-0001",
         "notice_id": "cd73016f-857a-4d9f-bfb3-ab7ff7ca56d2",
@@ -8547,7 +8547,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:18c6465f-123a-4ec9-90ff-45310d11def0:LOT-0000",
         "notice_id": "18c6465f-123a-4ec9-90ff-45310d11def0",
@@ -8605,7 +8605,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:4d71d25d-ca70-4dec-9a6f-1bcdc69d7155:LOT-0001",
         "notice_id": "4d71d25d-ca70-4dec-9a6f-1bcdc69d7155",
@@ -8697,7 +8697,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-gkd/2026/10/115781.html",
         "notice_id": null,
@@ -8749,7 +8749,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:54dea5c0-d83d-4069-b8fe-0d259964d60c:LOT-0001",
         "notice_id": "54dea5c0-d83d-4069-b8fe-0d259964d60c",
@@ -8806,7 +8806,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:c9247a7a-ff97-4425-a180-c1505b76e501:LOT-0000",
         "notice_id": "c9247a7a-ff97-4425-a180-c1505b76e501",
@@ -8847,7 +8847,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-21T05:50:05Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/11/bfabadb1-b2d4-4668-a2cc-321f284ebc78.html",
         "notice_id": "26072136",
@@ -8903,7 +8903,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:26078964:LOT-0000",
         "notice_id": "26078964",
@@ -8954,7 +8954,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0001",
         "notice_id": "02857639-cfaa-4900-b001-8a4ad0ce035f",
@@ -9002,7 +9002,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0002",
         "notice_id": "02857639-cfaa-4900-b001-8a4ad0ce035f",
@@ -9050,7 +9050,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0003",
         "notice_id": "02857639-cfaa-4900-b001-8a4ad0ce035f",
@@ -9098,7 +9098,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0004",
         "notice_id": "02857639-cfaa-4900-b001-8a4ad0ce035f",
@@ -9146,7 +9146,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0005",
         "notice_id": "02857639-cfaa-4900-b001-8a4ad0ce035f",
@@ -9194,7 +9194,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0006",
         "notice_id": "02857639-cfaa-4900-b001-8a4ad0ce035f",
@@ -9242,7 +9242,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0007",
         "notice_id": "02857639-cfaa-4900-b001-8a4ad0ce035f",
@@ -9283,7 +9283,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:e658a8e4-c64f-4eef-bf68-73a12323bbf6:LOT-0001",
         "notice_id": "e658a8e4-c64f-4eef-bf68-73a12323bbf6",
@@ -9330,7 +9330,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:e658a8e4-c64f-4eef-bf68-73a12323bbf6:LOT-0002",
         "notice_id": "e658a8e4-c64f-4eef-bf68-73a12323bbf6",
@@ -9377,7 +9377,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:e658a8e4-c64f-4eef-bf68-73a12323bbf6:LOT-0003",
         "notice_id": "e658a8e4-c64f-4eef-bf68-73a12323bbf6",
@@ -9424,7 +9424,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:e658a8e4-c64f-4eef-bf68-73a12323bbf6:LOT-0004",
         "notice_id": "e658a8e4-c64f-4eef-bf68-73a12323bbf6",
@@ -9471,7 +9471,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:e658a8e4-c64f-4eef-bf68-73a12323bbf6:LOT-0005",
         "notice_id": "e658a8e4-c64f-4eef-bf68-73a12323bbf6",
@@ -9518,7 +9518,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:e658a8e4-c64f-4eef-bf68-73a12323bbf6:LOT-0006",
         "notice_id": "e658a8e4-c64f-4eef-bf68-73a12323bbf6",
@@ -9565,7 +9565,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:e658a8e4-c64f-4eef-bf68-73a12323bbf6:LOT-0007",
         "notice_id": "e658a8e4-c64f-4eef-bf68-73a12323bbf6",
@@ -9613,7 +9613,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-15T05:45:49Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:dc147392-df33-43a8-b301-8cb7a57e9ddb:LOT-0001",
         "notice_id": "dc147392-df33-43a8-b301-8cb7a57e9ddb",
@@ -9658,7 +9658,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:50c2a9b0-de7f-447a-ad49-8ec6eecd452a:LOT-0001",
         "notice_id": "50c2a9b0-de7f-447a-ad49-8ec6eecd452a",
@@ -9702,7 +9702,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:ea9923a2-00e6-45c4-b6bc-20df9fb53476:LOT-0000",
         "notice_id": "ea9923a2-00e6-45c4-b6bc-20df9fb53476",
@@ -9744,7 +9744,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:23e3a1af-2e2b-4691-817f-1f80a845594d:LOT-0000",
         "notice_id": "23e3a1af-2e2b-4691-817f-1f80a845594d",
@@ -9786,7 +9786,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:ea713167-21f1-4510-bd8b-5cc027906b4d:LOT-0000",
         "notice_id": "ea713167-21f1-4510-bd8b-5cc027906b4d",
@@ -9828,7 +9828,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:569c4c70-d0cb-4f6f-b82d-01da3b13c92e:LOT-0001",
         "notice_id": "569c4c70-d0cb-4f6f-b82d-01da3b13c92e",
@@ -9868,7 +9868,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6ac9a8ce-84e5-4274-874b-0bc3d659cd95:LOT-0001",
         "notice_id": "6ac9a8ce-84e5-4274-874b-0bc3d659cd95",
@@ -9910,7 +9910,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0001",
         "notice_id": "02857639-cfaa-4900-b001-8a4ad0ce035f",
@@ -9954,7 +9954,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0002",
         "notice_id": "02857639-cfaa-4900-b001-8a4ad0ce035f",
@@ -9998,7 +9998,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0003",
         "notice_id": "02857639-cfaa-4900-b001-8a4ad0ce035f",
@@ -10042,7 +10042,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0004",
         "notice_id": "02857639-cfaa-4900-b001-8a4ad0ce035f",
@@ -10086,7 +10086,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0005",
         "notice_id": "02857639-cfaa-4900-b001-8a4ad0ce035f",
@@ -10130,7 +10130,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0006",
         "notice_id": "02857639-cfaa-4900-b001-8a4ad0ce035f",
@@ -10174,7 +10174,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0007",
         "notice_id": "02857639-cfaa-4900-b001-8a4ad0ce035f",
@@ -10258,7 +10258,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-21T05:50:05Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:26067414:LOT-0000",
         "notice_id": "26067414",
@@ -10314,7 +10314,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-29T18:57:45.932122+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:26087516:LOT-0000",
         "notice_id": "26087516",
@@ -10370,7 +10370,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-29T18:57:45.932122+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:5eaca486-bc52-4953-89a2-03ed20986f6a:LOT-0000",
         "notice_id": "5eaca486-bc52-4953-89a2-03ed20986f6a",
@@ -10428,7 +10428,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-29T18:57:45.932122+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:1fe4daf3-e51d-4464-bc58-7b12e22c6832:LOT-0000",
         "notice_id": "1fe4daf3-e51d-4464-bc58-7b12e22c6832",
@@ -10485,7 +10485,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-29T18:57:45.932122+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:ca59273a-6a20-45ea-9b61-5b3df8915e51:LOT-0001",
         "notice_id": "ca59273a-6a20-45ea-9b61-5b3df8915e51",
@@ -10524,7 +10524,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:ec5f9dbc-e0a6-4ab7-8c87-4e9862910acb:LOT-0001",
         "notice_id": "ec5f9dbc-e0a6-4ab7-8c87-4e9862910acb",
@@ -10571,7 +10571,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-16T06:00:57Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:658b245b-31eb-4e65-877a-14dffc2dad0c:LOT-0000",
         "notice_id": "658b245b-31eb-4e65-877a-14dffc2dad0c",
@@ -10627,7 +10627,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-30T07:29:00.597511+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:ecd751de-4576-4d4c-b5f4-39e26d3144d4:LOT-0001",
         "notice_id": "ecd751de-4576-4d4c-b5f4-39e26d3144d4",
@@ -10684,7 +10684,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-30T07:29:00.597511+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:a721bf82-7c09-4544-bbfd-73bc03480760:LOT-0000",
         "notice_id": "a721bf82-7c09-4544-bbfd-73bc03480760",
@@ -10725,7 +10725,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-23T05:58:13Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:1d44d3e4-4daf-4a90-b648-8bf12e95683a:LOT-0001",
         "notice_id": "1d44d3e4-4daf-4a90-b648-8bf12e95683a",
@@ -10766,7 +10766,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-30T07:29:00.597511+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:ecd751de-4576-4d4c-b5f4-39e26d3144d4:LOT-0001",
         "notice_id": "ecd751de-4576-4d4c-b5f4-39e26d3144d4",
@@ -10818,7 +10818,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-01T08:28:38.990982+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/910858.html",
         "notice_id": null,
@@ -10864,7 +10864,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-01T08:28:38.990982+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7110384.html",
         "notice_id": null,
@@ -10900,7 +10900,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-30T07:29:00.597511+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:a721bf82-7c09-4544-bbfd-73bc03480760:LOT-0000",
         "notice_id": "a721bf82-7c09-4544-bbfd-73bc03480760",
@@ -10950,7 +10950,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-01T08:28:38.990982+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a0f78b19f3-48ed31b5521e51b1.html",
         "notice_id": null,
@@ -11002,7 +11002,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-01T08:28:38.990982+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0001",
         "notice_id": "2a28a849-1f8a-40cd-816a-7a6976df186e",
@@ -11057,7 +11057,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-01T08:28:38.990982+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0002",
         "notice_id": "2a28a849-1f8a-40cd-816a-7a6976df186e",
@@ -11112,7 +11112,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-01T08:28:38.990982+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0003",
         "notice_id": "2a28a849-1f8a-40cd-816a-7a6976df186e",
@@ -11167,7 +11167,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-01T08:28:38.990982+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:2a28a849-1f8a-40cd-816a-7a6976df186e:LOT-0004",
         "notice_id": "2a28a849-1f8a-40cd-816a-7a6976df186e",
@@ -11222,7 +11222,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-01T08:28:38.990982+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:22a17ab9-005c-4467-8353-5789c24dfcdd:LOT-0001",
         "notice_id": "22a17ab9-005c-4467-8353-5789c24dfcdd",
@@ -11269,7 +11269,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:4c881550-4cf1-4e53-837a-c6d8f98ae1d9:LOT-0000",
         "notice_id": "4c881550-4cf1-4e53-837a-c6d8f98ae1d9",
@@ -11312,7 +11312,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:50c2a9b0-de7f-447a-ad49-8ec6eecd452a:LOT-0001",
         "notice_id": "50c2a9b0-de7f-447a-ad49-8ec6eecd452a",
@@ -11355,7 +11355,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-23T05:58:13Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:1d44d3e4-4daf-4a90-b648-8bf12e95683a:LOT-0001",
         "notice_id": "1d44d3e4-4daf-4a90-b648-8bf12e95683a",
@@ -11414,7 +11414,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-12-01T08:28:38.990982+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:a7704a9e-70d1-4597-8d5f-f87a0d5a7c17:LOT-0001",
         "notice_id": "a7704a9e-70d1-4597-8d5f-f87a0d5a7c17",
@@ -11470,7 +11470,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-02T11:54:28.353576+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:db5e7c90-b3ec-4379-8cd9-11fa284775e1:LOT-0001",
         "notice_id": "db5e7c90-b3ec-4379-8cd9-11fa284775e1",
@@ -11527,7 +11527,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-02T11:54:28.353576+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:26097586:LOT-0000",
         "notice_id": "26097586",
@@ -11575,7 +11575,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-01T08:28:38.990982+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7110384.html",
         "notice_id": "26097128",
@@ -11630,7 +11630,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-02T11:54:28.353576+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:26097578:LOT-0000",
         "notice_id": "26097578",
@@ -11685,7 +11685,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-02T11:54:28.353576+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:7ae36f71-dbff-4262-accf-23926dafeb13:LOT-0000",
         "notice_id": "7ae36f71-dbff-4262-accf-23926dafeb13",
@@ -11731,7 +11731,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:2a3be38a-b0e0-46cd-b591-c514dcc046f7:LOT-0001",
         "notice_id": "2a3be38a-b0e0-46cd-b591-c514dcc046f7",
@@ -11778,7 +11778,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:4d71d25d-ca70-4dec-9a6f-1bcdc69d7155:LOT-0001",
         "notice_id": "4d71d25d-ca70-4dec-9a6f-1bcdc69d7155",
@@ -11836,7 +11836,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-03T08:35:14.261119+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:8606b2b0-10b9-416d-aaa3-8bd05fb89e41:LOT-0001",
         "notice_id": "8606b2b0-10b9-416d-aaa3-8bd05fb89e41",
@@ -11894,7 +11894,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-03T08:35:14.261119+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:3a839008-0959-48be-b169-0261a27bec58:LOT-0001",
         "notice_id": "3a839008-0959-48be-b169-0261a27bec58",
@@ -11950,7 +11950,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-03T08:35:14.261119+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:57265709-8f8a-439f-8e87-80f6e97c8f19:LOT-0001",
         "notice_id": "57265709-8f8a-439f-8e87-80f6e97c8f19",
@@ -12006,7 +12006,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-03T08:35:14.261119+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:a1abbc5e-cd3a-400d-b025-3c1936874d10:LOT-0000",
         "notice_id": "a1abbc5e-cd3a-400d-b025-3c1936874d10",
@@ -12051,7 +12051,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-12T05:53:42Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6b200190-4f60-4ee9-9b25-c408a011c8db:LOT-0001",
         "notice_id": "6b200190-4f60-4ee9-9b25-c408a011c8db",
@@ -12106,7 +12106,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-07T05:52:36.041581+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:26115466:LOT-0000",
         "notice_id": "26115466",
@@ -12162,7 +12162,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-12-07T05:52:36.041581+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:65e86f9d-1282-408e-9aa9-207fe4991952:LOT-0001",
         "notice_id": "65e86f9d-1282-408e-9aa9-207fe4991952",
@@ -12221,7 +12221,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-07T05:52:36.041581+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:5f9b88e9-f661-4936-a68e-83d61f95f749:LOT-0001",
         "notice_id": "5f9b88e9-f661-4936-a68e-83d61f95f749",
@@ -12278,7 +12278,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-07T05:52:36.041581+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:5f9b88e9-f661-4936-a68e-83d61f95f749:LOT-0002",
         "notice_id": "5f9b88e9-f661-4936-a68e-83d61f95f749",
@@ -12320,7 +12320,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-11-13T05:52:44Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:4e29d2fe-a184-4617-a80c-61183d3d17ef:LOT-0000",
         "notice_id": "4e29d2fe-a184-4617-a80c-61183d3d17ef",
@@ -12378,7 +12378,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-07T05:52:36.041581+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:10a1b80a-ad60-4d0d-8e6c-34f2eb3a242a:LOT-0001",
         "notice_id": "10a1b80a-ad60-4d0d-8e6c-34f2eb3a242a",
@@ -12436,7 +12436,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-07T05:52:36.041581+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:48cfa7a0-8f08-491d-a2ff-2d6fc5f1260d:LOT-0000",
         "notice_id": "48cfa7a0-8f08-491d-a2ff-2d6fc5f1260d",
@@ -12492,7 +12492,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-07T05:52:36.041581+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:29c4bb5b-8f74-4c6d-a0af-79b2f5f3b45e:LOT-0001",
         "notice_id": "29c4bb5b-8f74-4c6d-a0af-79b2f5f3b45e",
@@ -12548,7 +12548,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-07T05:52:36.041581+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:77110a05-b867-4c3b-957f-f203025d6710:LOT-0000",
         "notice_id": "77110a05-b867-4c3b-957f-f203025d6710",
@@ -12603,7 +12603,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-07T05:52:36.041581+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:26109094:LOT-0000",
         "notice_id": "26109094",
@@ -12658,7 +12658,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-07T05:52:36.041581+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:01a235e4-dec1-4f14-bc8f-95f28e8af903:LOT-0001",
         "notice_id": "01a235e4-dec1-4f14-bc8f-95f28e8af903",
@@ -12714,7 +12714,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-07T05:52:36.041581+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:ac0347db-0f38-4487-abc9-5850cf5ba3e1:LOT-0001",
         "notice_id": "ac0347db-0f38-4487-abc9-5850cf5ba3e1",
@@ -12769,7 +12769,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-07T05:52:36.041581+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:4b830427-43dd-49cd-af60-f84ff2d572b6:LOT-0000",
         "notice_id": "4b830427-43dd-49cd-af60-f84ff2d572b6",
@@ -12810,7 +12810,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-01T08:28:38.990982+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a0f78b19f3-48ed31b5521e51b1.html",
         "notice_id": null,
@@ -12848,7 +12848,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:481a4aa8-b6fe-4eb8-b648-5b1e780f9556:LOT-0001",
         "notice_id": "481a4aa8-b6fe-4eb8-b648-5b1e780f9556",
@@ -12889,7 +12889,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:481a4aa8-b6fe-4eb8-b648-5b1e780f9556:LOT-0002",
         "notice_id": "481a4aa8-b6fe-4eb8-b648-5b1e780f9556",
@@ -12934,7 +12934,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:1017f361-b6da-49e1-a9df-780cd8414f1d:LOT-0001",
         "notice_id": "1017f361-b6da-49e1-a9df-780cd8414f1d",
@@ -12979,7 +12979,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-20T05:56:27Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:bd6a37bb-94f9-4a31-b137-cc159a88513f:LOT-0001",
         "notice_id": "bd6a37bb-94f9-4a31-b137-cc159a88513f",
@@ -13018,7 +13018,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:18c6465f-123a-4ec9-90ff-45310d11def0:LOT-0000",
         "notice_id": "18c6465f-123a-4ec9-90ff-45310d11def0",
@@ -13065,7 +13065,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-23T05:58:13Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:8063b203-dd0b-4b93-9729-21437d323f59:LOT-0001",
         "notice_id": "8063b203-dd0b-4b93-9729-21437d323f59",
@@ -13110,7 +13110,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-30T07:29:00.597511+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:ecd751de-4576-4d4c-b5f4-39e26d3144d4:LOT-0001",
         "notice_id": "ecd751de-4576-4d4c-b5f4-39e26d3144d4",
@@ -13169,7 +13169,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-12-07T05:52:36.041581+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:395dea49-05f5-467e-a7a7-1a5d031fe1db:LOT-0000",
         "notice_id": "395dea49-05f5-467e-a7a7-1a5d031fe1db",
@@ -13209,7 +13209,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-07T05:52:36.041581+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:5f9b88e9-f661-4936-a68e-83d61f95f749:LOT-0001",
         "notice_id": "5f9b88e9-f661-4936-a68e-83d61f95f749",
@@ -13251,7 +13251,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-07T05:52:36.041581+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:5f9b88e9-f661-4936-a68e-83d61f95f749:LOT-0002",
         "notice_id": "5f9b88e9-f661-4936-a68e-83d61f95f749",
@@ -13293,7 +13293,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-07T05:52:36.041581+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:ac0347db-0f38-4487-abc9-5850cf5ba3e1:LOT-0001",
         "notice_id": "ac0347db-0f38-4487-abc9-5850cf5ba3e1",
@@ -13338,7 +13338,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0001",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -13383,7 +13383,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0002",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -13428,7 +13428,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0003",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -13473,7 +13473,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0004",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -13518,7 +13518,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0005",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -13563,7 +13563,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0006",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -13608,7 +13608,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0007",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -13653,7 +13653,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0008",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -13698,7 +13698,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0009",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -13743,7 +13743,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0010",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -13788,7 +13788,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0011",
         "notice_id": "6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd",
@@ -13834,7 +13834,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:43dde13a-0f75-4e83-b0e7-747d9536587d:LOT-0000",
         "notice_id": "43dde13a-0f75-4e83-b0e7-747d9536587d",
@@ -13879,7 +13879,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:9bd6ffe6-eacb-4d87-ab3d-5fb6804f0213:LOT-0001",
         "notice_id": "9bd6ffe6-eacb-4d87-ab3d-5fb6804f0213",
@@ -13920,7 +13920,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:481a4aa8-b6fe-4eb8-b648-5b1e780f9556:LOT-0001",
         "notice_id": "481a4aa8-b6fe-4eb8-b648-5b1e780f9556",
@@ -13961,7 +13961,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:481a4aa8-b6fe-4eb8-b648-5b1e780f9556:LOT-0002",
         "notice_id": "481a4aa8-b6fe-4eb8-b648-5b1e780f9556",
@@ -14006,7 +14006,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-07T05:41:19Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:fd4d6423-1432-4812-a5a2-ee6765985bb0:LOT-0001",
         "notice_id": "fd4d6423-1432-4812-a5a2-ee6765985bb0",
@@ -14045,7 +14045,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:05776e8e-2cbc-494b-8f96-d6fce2b0048c:LOT-0001",
         "notice_id": "05776e8e-2cbc-494b-8f96-d6fce2b0048c",
@@ -14090,7 +14090,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-09T05:57:30Z",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:9b16d008-a5dc-4cdc-b727-6cabf6c07ba1:LOT-0000",
         "notice_id": "9b16d008-a5dc-4cdc-b727-6cabf6c07ba1",
@@ -14136,7 +14136,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-12-07T05:52:36.041581+01:00",
-      "last_seen": "2026-12-08T11:15:36.189484+01:00",
+      "last_seen": "2026-12-08T11:46:11.543206+01:00",
       "after": {
         "key": "ov:65e86f9d-1282-408e-9aa9-207fe4991952:LOT-0001",
         "notice_id": "65e86f9d-1282-408e-9aa9-207fe4991952",
@@ -14167,6 +14167,7 @@
     "daily_events": 28,
     "pending_events": 270,
     "captured_entities": 255,
+    "seen_events": 0,
     "new_rss_entries": 0,
     "new_entities": 0,
     "identified_procedures_among_new": 0,
@@ -14185,6 +14186,6 @@
   "limitations": [
     "LOT-0000 is a source lot ID, not evidence of separate specialist lots.",
     "Feed absence is not cancellation; procedure IDs may be unknown.",
-    "Captured is not reported. Unknown historical delivery remains pending."
+    "User confirmations close open events without recording report delivery."
   ]
 }
