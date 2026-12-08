@@ -1,13 +1,20 @@
 import assert from 'node:assert/strict';
-import {readFileSync} from 'node:fs';
 import {test} from 'node:test';
 import worker, {selectionIds, updateProjection} from './seen-worker.mjs';
 
-const read = file => JSON.parse(readFileSync(new URL('../docs/' + file, import.meta.url), 'utf8'));
-const original = read('optirent-ausschreibungen-neu.json');
-const repo = read('optirent-ausschreibungen-historie.json');
 const snapshot = 'a'.repeat(40);
 const deviceId = 'c'.repeat(64);
+const events = ['d', 'e', 'f'].map((character, i) => ({
+  id: character.repeat(64), report_required: true, observed_at: '2026-12-01T10:00:00Z',
+  reported_at: i === 2 ? '2026-12-01T11:00:00Z' : null,
+  receipt_id: i === 2 ? 'chat-report' : null
+}));
+const original = {
+  schema: 1, pending_events: events.slice(0, 2), daily_events: events,
+  counts: {pending_events: 2, seen_events: 0}
+};
+const repo = {schema: 1, events, records: {example: {event_ids: events.map(event => event.id)}},
+  receipts: [{report_id: 'chat-report', event_ids: [events[2].id]}]};
 
 test('only the selected event closes and the previous delivery data stays intact', async () => {
   const history = structuredClone(repo);
