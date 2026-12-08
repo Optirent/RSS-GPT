@@ -9,6 +9,8 @@ def problems(status, now):
     today = now.astimezone(ZoneInfo('Europe/Berlin')).date()
     target = today - dt.timedelta(days=1)
     errors = []
+    if status.get('service_status') != 'complete':
+        errors.append('service.bund.de: status is not complete')
     try:
         updated = dt.datetime.fromisoformat(status['updated_at'])
         if updated.tzinfo is None or updated.astimezone(ZoneInfo('Europe/Berlin')).date() != today:

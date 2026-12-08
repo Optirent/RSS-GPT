@@ -6,13 +6,15 @@ from check_radar_health import problems
 class RadarHealthTests(unittest.TestCase):
     def test_current_and_stale_sources(self):
         now = dt.datetime.fromisoformat('2026-12-03T08:00:00+01:00')
-        status = dict(updated_at=now.isoformat(), ov_status='complete', through='2026-12-02',
+        status = dict(updated_at=now.isoformat(), service_status='complete', ov_status='complete', through='2026-12-02',
                       ted_status='complete', ted_through='2026-12-02')
         self.assertEqual(problems(status, now), [])
         status['ted_through'] = '2026-12-01'
         self.assertTrue(any('TED' in issue for issue in problems(status, now)))
         status['ov_status'] = 'stale'
         self.assertTrue(any('öffentlichevergabe' in issue for issue in problems(status, now)))
+        status['service_status'] = 'stale'
+        self.assertTrue(any('service.bund.de' in issue for issue in problems(status, now)))
 
     def test_old_or_invalid_snapshot_is_rejected(self):
         now = dt.datetime.fromisoformat('2026-12-03T08:00:00+01:00')

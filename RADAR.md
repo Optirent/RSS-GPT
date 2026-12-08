@@ -115,6 +115,16 @@ Bei einem künftigen Quellfehler werden keine Teilmengen als vollständig markie
 
 ## Quellenprüfung und Meldeabgleich
 
+Am 08.12.2026 meldete das neue Portal service.bund.de, dass RSS- und JSON-Feeds
+vorübergehend noch nicht funktionieren. Die bisherigen 25 Such-URLs liefern
+HTTP 404. Bei deren Ausfall wird der letzte vollständige service.bund-Bestand
+beibehalten; TED und öffentlichevergabe.de werden separat weiter aktualisiert.
+Website, RSS und Statusdatei kennzeichnen den Ausfall. Die Action bleibt nach
+Veröffentlichung bewusst fehlgeschlagen, solange eine Quelle unvollständig ist.
+Dies ist eine Übergangslösung; die 25 Feeds werden damit nicht ersetzt oder
+als aktuell ausgegeben. Nach Bereitstellung der neuen Schnittstelle ist deren
+Such-, Filter- und Identitätsverhalten zu prüfen und die Anbindung anzupassen.
+
 Nach der Veröffentlichung prüft die Action zusätzlich, ob der Stand vom heutigen
 Berliner Kalendertag stammt und TED und öffentlichevergabe.de mindestens bis zum
 Vortag vollständig sind. Andernfalls schlägt die Action fehl, während der mit

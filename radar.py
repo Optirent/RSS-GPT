@@ -294,11 +294,13 @@ def page_html(rows, status, new_guids=()):
     e=html.escape
     warning=('<p role="alert"><strong>Achtung:</strong> Der aktuelle eForms-Import ist fehlgeschlagen. '
              'öffentlichevergabe.de ist nur bis zum '+e(str(status['through']))
-             +' vollständig importiert. service.bund.de wurde neu geprüft.</p>'
+             +' vollständig importiert.</p>'
              if status.get('ov_status')=='stale' else '')
     if status.get('ted_status')=='stale':
         warning += ('<p role="alert"><strong>Achtung:</strong> TED konnte nicht vollständig '
                     'abgerufen werden. Letzter vollständiger Stand: '+e(str(status.get('ted_through') or 'unbekannt'))+'.</p>')
+    if status.get('service_status')=='stale':
+        warning+='<p role="alert"><strong>Achtung:</strong> service.bund.de konnte nicht aktuell abgerufen werden. Der letzte verfügbare Bestand wird verwendet.</p>'
     new_guids=set(new_guids)
     cards=''.join(f'<article data-rating="{e(r["rating"])}" data-new="{int(r["guid"] in new_guids)}"{" hidden" if r["guid"] not in new_guids else ""}><small>{e(r["rating"])} · {e(", ".join(r["sources"]))}</small><h2><a href="{e(r["url"],quote=True)}">{e(r["title"])}</a></h2><p><b>{e(r["buyer"])}</b> · {e(r["location"])}</p><p><b>{e(r["deadline_kind"] or "Frist")}: {e(deadline_label(r))}</b></p><details><summary>Details und Quellen</summary>{description_html(r)}</details></article>' for r in rows)
     return ('''<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OPTIRENT Ausschreibungsradar</title><style>body{font:16px system-ui;background:#f1f5f7;color:#173442;margin:0}main{max-width:1100px;margin:auto;padding:28px}a{color:#00607c}article{padding:22px;background:white;border:1px solid #d1dfe6;border-radius:9px;margin:16px 0}h2{font-size:21px}input,select{font:inherit;padding:10px;margin:5px;border:1px solid #9badb4;border-radius:5px}input{width:50%;min-width:220px}small{color:#4b6875}details{overflow-wrap:anywhere}[hidden]{display:none}</style><main><h1>OPTIRENT Ausschreibungsradar</h1>'''+f'<p>Stand: {e(status["updated_at_display"])} · <strong>{status["new_items"]} neue</strong> seit der letzten Tagesprüfung · {len(rows)} im Gesamtbestand</p><p>öffentlichevergabe.de: Veröffentlichungen bis {e(status["through"])}. Neue Veröffentlichungen erscheinen im Export am Folgetag. Automatische Vorauswahl; Angaben in den Originalunterlagen prüfen.</p>'+warning+'''<p><a href="optirent-ausschreibungen.xml">RSS-Feed abonnieren</a> · <a href="radar-status.json">Abrufstatus</a></p><label for="scope">Ansicht</label><select id="scope" aria-label="Anzeigebereich"><option value="new">Nur neue Ausschreibungen</option><option value="all">Alle aktiven Ausschreibungen</option></select><input id="search" aria-label="Treffer durchsuchen" placeholder="Titel, Ort oder Vergabestelle"><select id="rating" aria-label="Einstufung"><option value="">Alle Chancen</option><option>Passend</option><option>Prüfen</option></select><p id="count"></p>'''+cards+'''<footer>„Prüfen“ umfasst unklare Leistungen sowie Vorinformationen oder Einträge ohne gesicherte Frist. Ältere offene Bekanntmachungen vor dem erstmaligen Import können fehlen.</footer></main><script>const q=document.querySelector('#search'),s=document.querySelector('#rating'),scope=document.querySelector('#scope');function apply(){let n=0;for(const a of document.querySelectorAll('article')){a.hidden=!!((scope.value==='new'&&a.dataset.new!=='1')||(s.value&&a.dataset.rating!==s.value)||(q.value&&!a.textContent.toLocaleLowerCase('de').includes(q.value.toLocaleLowerCase('de'))));if(!a.hidden)n++}document.querySelector('#count').textContent=n?n+' Treffer':'Keine neuen Einträge für die gewählte Ansicht.'}q.addEventListener('input',apply);s.addEventListener('change',apply);scope.addEventListener('change',apply);apply();</script></html>''').encode('utf-8')
@@ -309,6 +311,8 @@ def publish(state, rows, status, root, seen_state, history_rows=None):
         warnings.append('öffentlichevergabe.de ist nur bis '+str(status['through'])+' vollständig importiert')
     if status.get('ted_status')=='stale':
         warnings.append('TED ist nur bis '+str(status.get('ted_through') or 'unbekannt')+' vollständig importiert')
+    if status.get('service_status')=='stale':
+        warnings.append('service.bund.de konnte nicht aktuell abgerufen werden; letzter verfügbarer Bestand')
     source_warning=('ACHTUNG: '+'. '.join(warnings)+'.' if warnings else '')
     payloads={'docs/optirent-ausschreibungen.xml':rss_bytes(rows,dt.datetime.fromisoformat(status['updated_at']),source_warning),
               'docs/index.html':page_html(rows,status,seen_state['new_guids']),
@@ -360,9 +364,16 @@ def run(root=Path('.'), bootstrap_cache=None):
               'verwende den letzten verifizierten Stand.',flush=True)
     else:
         state=ov_candidate
-    # Fresh service.bund.de results must not be blocked by an eForms outage.
-    # If service.bund.de also fails, publish nothing.
-    refresh_service(state,urls,now,root/'docs/optirent-ausschreibungen.xml')
+    # Keep the last complete service state if any one of the feeds fails.
+    service_candidate=copy.deepcopy(state)
+    service_error=None
+    try:
+        refresh_service(service_candidate,urls,now,root/'docs/optirent-ausschreibungen.xml')
+    except (URLError, TimeoutError, ET.ParseError, ValueError) as exc:
+        service_error=f'{type(exc).__name__}: {exc}'
+        print(f'WARNUNG: service.bund.de unvollständig: {service_error}; letzter Stand bleibt erhalten.',flush=True)
+    else:
+        state=service_candidate
     rows,merged=merge_rows(ov_rows(state,now),state['service'].values(),now)
     ted_error=None; ted_count=0
     try:
@@ -406,6 +417,8 @@ def run(root=Path('.'), bootstrap_cache=None):
             'through':state.get('last_day') or 'nicht verfügbar',
             'ov_target_through':through.isoformat(),'ov_status':'stale' if ov_error else 'complete',
             'ov_error':ov_error,
+            'service_status':'stale' if service_error else 'complete',
+            'service_error':service_error,
             'ted_status':'stale' if ted_error else 'complete',
             'ted_error':ted_error,'ted_through':(state.get('ted') or {}).get('last_day'),
             'ted_imported':ted_count,
@@ -421,6 +434,7 @@ def run(root=Path('.'), bootstrap_cache=None):
                            'Uncertain cross-source duplicates remain separate',
                            'Not all withdrawal notices carry explicit lot outcomes']
                            +(['öffentlichevergabe.de import is stale; verified watermark was preserved'] if ov_error else [])
+                           +(['service.bund.de import is stale; prior service state was preserved'] if service_error else [])
                            +(['TED import is stale; verified watermark was preserved'] if ted_error else [])}
     publish(state,rows,status,root,seen_state,extras)
     print(json.dumps(status,ensure_ascii=False,indent=2))

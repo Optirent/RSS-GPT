@@ -94,6 +94,32 @@ class RadarTests(unittest.TestCase):
         self.assertEqual(fetch.call_count,2)
         self.assertEqual(set(state['notices']),{'N1'})
 
+    def test_service_failure_preserves_previous_data_and_warns(self):
+        from urllib.error import URLError
+        import radar_history
+        with tempfile.TemporaryDirectory() as d:
+            p=Path(d); (p/'docs').mkdir(); (p/'data').mkdir()
+            (p/radar_history.HISTORY).write_text(json.dumps(radar_history.initial()))
+            (p/'config.ini').write_text('[source001]\nurl="https://source.test/feed"\n')
+            original=initial_state(); original['last_day']='2026-11-09'
+            item=row(source='service.bund.de'); deadline=dt.datetime.now(BERLIN)+dt.timedelta(days=30)
+            item['deadline']=deadline.isoformat(); item['service_body']='Angebotsfrist: '+deadline.strftime('%d.%m.%Y %H:%M')
+            item['url']='https://www.service.bund.de/IMPORTE/Ausschreibungen/test.html'
+            original['service']['old']=item
+            (p/'data/radar-state.json').write_text(json.dumps(original))
+            def partial(state,*args):
+                state['service']['partial']=item
+                raise URLError('offline')
+            with patch('radar.refresh_ov',return_value=[]), patch('radar.refresh_service',side_effect=partial), patch('radar.ted.refresh',return_value=0):
+                run(p)
+            restored=json.loads((p/'data/radar-state.json').read_text())
+            self.assertEqual(set(restored['service']),{'old'})
+            status=json.loads((p/'docs/radar-status.json').read_text())
+            self.assertEqual(status['service_status'],'stale')
+            self.assertIn('offline',status['service_error'])
+            self.assertIn('service.bund.de konnte nicht aktuell', (p/'docs/index.html').read_text(encoding='utf-8'))
+            self.assertIn('service.bund.de konnte nicht aktuell', ET.fromstring((p/'docs/optirent-ausschreibungen.xml').read_bytes()).findtext('channel/description'))
+
     def test_query_ids_and_lots_preserved(self):
         self.assertNotEqual(canonical_key({'link':'https://oeffentlichevergabe.de/ui/de/search/details?noticeId=A'}),canonical_key({'link':'https://oeffentlichevergabe.de/ui/de/search/details?noticeId=B'}))
         self.assertNotEqual(canonical_key({'link':row(lot='LOT-0001')['url']}),canonical_key({'link':row(lot='LOT-0002')['url']}))
