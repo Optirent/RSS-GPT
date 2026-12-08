@@ -365,6 +365,7 @@ PAGE = Template(r'''<!doctype html>
     <p id="scope-note"></p>
     <p id="count" role="status"></p>
     <button id="seen-all" type="button" hidden>Alle offenen Meldungen als gesehen markieren</button>
+    <button id="seen-device" type="button" hidden>Diesen Browser freigeben</button>
     <p id="seen-status" role="status" hidden></p>
     <p id="error" class="warning" role="alert" hidden></p>
     <button id="retry" type="button" hidden>Erneut laden</button>
@@ -375,23 +376,26 @@ PAGE = Template(r'''<!doctype html>
     Maßgeblich sind die Originalunterlagen.
   </footer>
   <dialog id="seen-dialog" aria-labelledby="seen-title" aria-describedby="seen-summary">
-    <h2 id="seen-title">Als gesehen bestätigen</h2>
+    <h2 id="seen-title">Alle offenen Meldungen bestätigen</h2>
     <p id="seen-summary"></p>
-    <p>Kopieren Sie die Auswahl, öffnen Sie GitHub und melden Sie sich mit Schreibzugriff an.
-      Wählen Sie „Run workflow“, fügen Sie die Auswahl in das Feld „selection“ ein und starten Sie den Workflow auf „main“.</p>
-    <label>Auswahl für GitHub <textarea id="seen-selection" rows="3" readonly spellcheck="false"></textarea></label>
-    <p><button id="seen-copy" type="button">Auswahl kopieren</button>
-      <a href="https://github.com/Optirent/RSS-GPT/actions/workflows/radar-seen.yml"
-        target="_blank" rel="noopener noreferrer">Workflow auf GitHub öffnen</a></p>
-    <p id="seen-copy-status" role="status"></p>
-    <p>Wenn der GitHub-Lauf erfolgreich ist, laden Sie diese Seite neu.</p>
-    <button id="seen-cancel" type="button" autofocus>Schließen</button>
+    <button id="seen-cancel" type="button" autofocus>Abbrechen</button>
+    <button id="seen-confirm" type="button">Als gesehen bestätigen</button>
+  </dialog>
+  <dialog id="device-dialog" aria-labelledby="device-title">
+    <h2 id="device-title">Diesen Browser einmalig freigeben</h2>
+    <p>Für die einmalige Einrichtung benötigt die Radar-Verwaltung diesen öffentlichen Geräteschlüssel.</p>
+    <label>Öffentlicher Geräteschlüssel <textarea id="device-key" rows="3" readonly spellcheck="false"></textarea></label>
+    <p><button id="device-copy" type="button">Geräteschlüssel kopieren</button>
+      <button id="device-check" type="button">Freigabe prüfen</button></p>
+    <p id="device-status" role="status"></p>
+    <button id="device-close" type="button" autofocus>Schließen</button>
   </dialog>
 </main>
 <script>
 const feedFile = 'optirent-ausschreibungen.xml';
 const deltaFile = 'optirent-ausschreibungen-neu.json';
 const historyFile = 'optirent-ausschreibungen-historie.json';
+const seenEndpoint = 'https://optirent-radar-gesehen.freshash4096.chatgpt.site/v1/seen';
 const eventLabels = {
   new: 'Neuaufnahme', changed: 'Änderung', correction: 'Berichtigung',
   reappeared: 'Wieder im Bestand', left_feed: 'Aus dem Feed verschwunden'
@@ -419,7 +423,8 @@ const byId = id => document.getElementById(id);
 const scope = byId('scope'), search = byId('search'), rating = byId('rating');
 const results = byId('results'), count = byId('count'), error = byId('error'), retry = byId('retry');
 const seenAll = byId('seen-all'), seenStatus = byId('seen-status'), seenDialog = byId('seen-dialog');
-const seenSelection = byId('seen-selection'), seenCopyStatus = byId('seen-copy-status');
+const deviceButton = byId('seen-device'), deviceDialog = byId('device-dialog');
+const deviceKey = byId('device-key'), deviceStatus = byId('device-status');
 const snapshot = byId('snapshot').dateTime;
 const berlinDate = new Intl.DateTimeFormat('sv-SE', {timeZone: 'Europe/Berlin'});
 const dateTime = new Intl.DateTimeFormat('de-DE', {
@@ -431,6 +436,8 @@ let visibleCards = [];
 let requestNumber = 0;
 let openQueue;
 let checkingQueue = false;
+let deviceReady = false;
+let bulkSelection;
 
 if (berlinDate.format(new Date(snapshot)) < berlinDate.format(new Date())) byId('stale').hidden = false;
 
@@ -512,10 +519,12 @@ function load(file) {
     const url = new URL(file, document.baseURI);
     url.searchParams.set('stand', snapshot);
     const timeout = AbortSignal.timeout(15000);
-    sourceCache.set(file, fetch(url, {cache: 'no-cache', signal: timeout}).then(async response => {
+    const fromPages = () => fetch(url, {cache: 'no-cache', signal: timeout}).then(async response => {
       if (!response.ok) throw new Error('HTTP ' + response.status);
       return file === feedFile ? readFeed(await response.text()) : readJson(await response.json(), file);
-    }).catch(problem => {
+    });
+    const source = file === deltaFile ? currentQueue().then(({data}) => data).catch(fromPages) : fromPages();
+    sourceCache.set(file, source.catch(problem => {
       sourceCache.delete(file);
       throw problem;
     }));
@@ -546,6 +555,129 @@ function seenMessage(message) {
   seenStatus.hidden = !message;
 }
 
+function bytes64(bytes) {
+  return btoa(String.fromCharCode(...new Uint8Array(bytes))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+}
+
+async function sha256(bytes) {
+  const hash = new Uint8Array(await crypto.subtle.digest('SHA-256', bytes));
+  return Array.from(hash, byte => byte.toString(16).padStart(2, '0')).join('');
+}
+
+function openDeviceStore() {
+  return new Promise((resolve, reject) => {
+    const request = indexedDB.open('optirent-radar-access', 1);
+    request.onupgradeneeded = () => request.result.createObjectStore('device');
+    request.onsuccess = () => resolve(request.result);
+    request.onerror = () => reject(request.error);
+  });
+}
+
+async function accessDevice(storeMode, operation) {
+  const db = await openDeviceStore();
+  try {
+    return await new Promise((resolve, reject) => {
+      const transaction = db.transaction('device', storeMode);
+      const request = operation(transaction.objectStore('device'));
+      transaction.oncomplete = () => resolve(request.result);
+      transaction.onabort = () => reject(transaction.error);
+    });
+  } finally {
+    db.close();
+  }
+}
+
+async function deviceCredentials(create) {
+  const existing = await accessDevice('readonly', store => store.get('credentials'));
+  if (existing || !create) return existing;
+  const pair = await crypto.subtle.generateKey({name: 'ECDSA', namedCurve: 'P-256'}, false, ['sign', 'verify']);
+  const bytes = await crypto.subtle.exportKey('raw', pair.publicKey);
+  const device = {id: await sha256(bytes), publicKey: bytes64(bytes), privateKey: pair.privateKey};
+  await accessDevice('readwrite', store => store.put(device, 'credentials'));
+  return device;
+}
+
+async function requestSeen(device, selection) {
+  const body = JSON.stringify({...selection, device_id: device.id, request_id: crypto.randomUUID(), issued_at: Date.now()});
+  const signature = await crypto.subtle.sign({name: 'ECDSA', hash: 'SHA-256'},
+    device.privateKey, new TextEncoder().encode(body));
+  const response = await fetch(seenEndpoint, {
+    method: 'POST', headers: {'Content-Type': 'application/json', 'X-Radar-Signature': bytes64(signature)},
+    body, cache: 'no-store', signal: AbortSignal.timeout(20000)
+  });
+  const data = await response.json();
+  if (!response.ok) {
+    const messages = {
+      device: 'Dieser Browser ist noch nicht freigegeben.',
+      device_time: 'Bitte prüfen Sie die Uhrzeit des Geräts.',
+      snapshot: 'Die offene Liste hat sich geändert. Bitte prüfen Sie Ihre Auswahl erneut.'
+    };
+    if (data.error === 'device') deviceReady = false;
+    throw new Error(messages[data.error] || 'Die zentrale Speicherung konnte nicht bestätigt werden.');
+  }
+  return data;
+}
+
+async function showDevice() {
+  try {
+    const device = await deviceCredentials(true);
+    deviceKey.value = JSON.stringify({[device.id]: device.publicKey});
+    deviceStatus.textContent = '';
+    if (!deviceDialog.open) deviceDialog.showModal();
+  } catch {
+    seenMessage('Der Browser konnte den Geräteschlüssel nicht speichern.');
+  }
+}
+
+async function checkDevice(showStatus = false) {
+  try {
+    const device = await deviceCredentials(false);
+    if (!device) return;
+    deviceReady = (await requestSeen(device, {mode: 'verify_device'})).ready === true;
+    if (deviceReady) {
+      deviceButton.hidden = true;
+      if (deviceDialog.open) deviceDialog.close();
+      if (showStatus && scope.value === 'offen') seenMessage('Dieser Browser ist für die zentrale Speicherung freigegeben.');
+    }
+  } catch (problem) {
+    if (showStatus) deviceStatus.textContent = problem.message;
+  }
+}
+
+async function saveSeen({selection, data, selected}) {
+  seenMessage('Gesehen-Bestätigung wird zentral gespeichert …');
+  try {
+    const device = await deviceCredentials(false);
+    const result = await requestSeen(device, selection);
+    if (result.saved !== true || !/^[0-9a-f]{40}$/.test(result.commit)) {
+      throw new Error('Die zentrale Speicherung konnte nicht bestätigt werden.');
+    }
+    deviceReady = true;
+    // The response confirms the repository write. Refresh from that commit even
+    // if GitHub Pages has yet to rebuild.
+    sourceCache.delete(historyFile);
+    const remaining = data.pending_events.filter(event => !selected.has(event.id));
+    sourceCache.set(deltaFile, Promise.resolve({
+      ...data, pending_events: remaining, counts: {...data.counts, pending_events: remaining.length}
+    }));
+    try {
+      const resultUrl = 'https://raw.githubusercontent.com/Optirent/RSS-GPT/' + result.commit + '/docs/' + deltaFile;
+      const updated = await fetch(resultUrl, {signal: AbortSignal.timeout(3500)});
+      if (updated.ok) sourceCache.set(deltaFile, Promise.resolve(readJson(await updated.json(), deltaFile)));
+    } catch {}
+    if (scope.value === 'offen') {
+      await show();
+      seenMessage(selected.size === 1 ? 'Meldung als gesehen gespeichert.'
+        : selected.size + ' Meldungen als gesehen gespeichert.');
+    }
+  } catch (problem) {
+    if (scope.value === 'offen') {
+      seenMessage(problem.message);
+      deviceButton.hidden = deviceReady;
+    }
+  }
+}
+
 async function prepareSeen(event) {
   if (checkingQueue || !openQueue) return;
   const viewRequest = requestNumber;
@@ -553,6 +685,11 @@ async function prepareSeen(event) {
   checkingQueue = seenAll.disabled = true;
   seenMessage('Offene Meldungen werden mit GitHub abgeglichen …');
   try {
+    if (!await deviceCredentials(false)) {
+      seenMessage('');
+      await showDevice();
+      return;
+    }
     const {commit, data, ids} = await currentQueue();
     if (viewRequest !== requestNumber) return;
     const selectionChanged = event ? !ids.has(event.id)
@@ -563,21 +700,21 @@ async function prepareSeen(event) {
       if (activeView === 'offen') seenMessage('Die offene Liste wurde aktualisiert. Bitte prüfen Sie die Auswahl und klicken Sie erneut.');
       return;
     }
-    const selected = event ? [event.id] : [...ids].sort();
-    const selection = {snapshot_commit: commit, mode: event ? 'single' : 'all', event_ids: selected};
-    let payload = JSON.stringify(selection);
-    if (payload.length > 65000) {
-      const bytes = new TextEncoder().encode(JSON.stringify(selected));
-      const hash = new Uint8Array(await crypto.subtle.digest('SHA-256', bytes));
-      const fingerprint = Array.from(hash, byte => byte.toString(16).padStart(2, '0')).join('');
+    const eventIds = event ? [event.id] : [...ids].sort();
+    const selection = {snapshot_commit: commit, mode: event ? 'single' : 'all', event_ids: eventIds};
+    if (JSON.stringify(selection).length > 65000) {
+      selection.event_ids_sha256 = await sha256(new TextEncoder().encode(JSON.stringify(eventIds)));
+      delete selection.event_ids;
       if (viewRequest !== requestNumber) return;
-      payload = JSON.stringify({snapshot_commit: commit, mode: 'all', event_ids_sha256: fingerprint});
     }
-    byId('seen-summary').textContent = event
-      ? 'Diese Meldung als gesehen bestätigen? „' + event.after.title + '“'
-      : selected.length + ' offene Meldungen als gesehen bestätigen? Die Auswahl umfasst auch Treffer außerhalb der aktuellen Filter.';
-    seenSelection.value = payload;
-    seenCopyStatus.textContent = '';
+    const prepared = {selection, data, selected: new Set(eventIds)};
+    if (event) {
+      await saveSeen(prepared);
+      return;
+    }
+    byId('seen-summary').textContent = eventIds.length + ' offene Meldungen als gesehen bestätigen? '
+      + 'Die Auswahl umfasst auch Treffer außerhalb der aktuellen Filter.';
+    bulkSelection = prepared;
     seenMessage('');
     seenDialog.showModal();
   } catch (problem) {
@@ -788,6 +925,7 @@ async function show() {
   activeView = null;
   openQueue = null;
   seenAll.hidden = true;
+  deviceButton.hidden = view !== 'offen' || deviceReady;
   seenMessage('');
   visibleCards = [];
   results.replaceChildren();
@@ -849,19 +987,34 @@ byId('filters').addEventListener('submit', event => event.preventDefault());
 retry.addEventListener('click', show);
 seenAll.addEventListener('click', () => prepareSeen());
 byId('seen-cancel').addEventListener('click', () => seenDialog.close());
-byId('seen-copy').addEventListener('click', async () => {
+byId('seen-confirm').addEventListener('click', async () => {
+  if (checkingQueue || !bulkSelection) return;
+  const prepared = bulkSelection;
+  seenDialog.close();
+  checkingQueue = seenAll.disabled = true;
   try {
-    await navigator.clipboard.writeText(seenSelection.value);
-    seenCopyStatus.textContent = 'Auswahl kopiert.';
-  } catch {
-    seenSelection.select();
-    seenCopyStatus.textContent = 'Auswahl markiert. Bitte manuell kopieren.';
+    await saveSeen(prepared);
+  } finally {
+    checkingQueue = seenAll.disabled = false;
   }
 });
-seenDialog.addEventListener('close', () => { seenSelection.value = ''; });
+seenDialog.addEventListener('close', () => { bulkSelection = null; });
+deviceButton.addEventListener('click', showDevice);
+byId('device-close').addEventListener('click', () => deviceDialog.close());
+byId('device-check').addEventListener('click', () => checkDevice(true));
+byId('device-copy').addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText(deviceKey.value);
+    deviceStatus.textContent = 'Geräteschlüssel kopiert.';
+  } catch {
+    deviceKey.select();
+    deviceStatus.textContent = 'Geräteschlüssel markiert. Bitte manuell kopieren.';
+  }
+});
 window.addEventListener('hashchange', syncView);
 byId('filters').hidden = false;
 syncView();
+checkDevice();
 </script>
 </body>
 </html>

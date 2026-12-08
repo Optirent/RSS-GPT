@@ -71,26 +71,34 @@ einem festen Commit des Hauptzweigs ab. Hat sich die Sammelauswahl inzwischen
 geändert, aktualisiert der Radar die Liste und bittet um erneute Auswahl.
 Die Sammelbestätigung umfasst auch Einträge, die Suche oder Filter ausblenden.
 
-Der Dialog erstellt die GitHub-Eingabe mit Commit, Auswahlmodus und den exakten
-Ereignis-IDs. Bei sehr großen Listen bindet ein SHA-256-Prüfwert dieselbe exakte
-ID-Liste innerhalb des GitHub-Eingabelimits. Den Inhalt im Workflow
-[OPTIRENT Meldungen als gesehen bestätigen](https://github.com/Optirent/RSS-GPT/actions/workflows/radar-seen.yml)
-unter „Run workflow“, Zweig `main`, ins Feld `selection` übernehmen und den Lauf
-starten. GitHub verlangt einen angemeldeten Benutzer mit Schreibzugriff.
+Ein freigegebener Browser kann eine einzelne Meldung direkt speichern. Bei der
+Sammelbestätigung zeigt der Dialog die Anzahl an und wartet auf die Bestätigung.
+Der Schreibdienst prüft die signierte Anfrage und die exakten IDs gegen den
+festen Hauptzweig-Stand. Bei sehr großen Sammelauswahlen bindet ein
+SHA-256-Prüfwert dieselbe exakte ID-Liste. Erst nach bestätigtem GitHub-Commit
+entfernt die Webansicht die bestätigten Meldungen aus der offenen Liste.
 
-Der Workflow prüft die IDs gegen den gepinnten Hauptzweig-Stand. Sein von GitHub
-belegter Erstellungszeitpunkt, die Run-ID, der GitHub-Benutzer und der Lauf-Link
-werden mit der Auswahl in `seen_receipts` erfasst. `seen_at` und `seen_id`
-verweisen am Ereignis auf die erste Gesehen-Bestätigung. Wiederholungen und
-überlappende Auswahlen erhalten die erste Bestätigung. `reported_at` und
-`receipt_id` werden weiterhin ausschließlich über separat belegte
-Chat-Zustellungen gesetzt. Bestehende Zustellbestätigungen bleiben gültig.
+Der Schreibdienst speichert die Auswahl mit eindeutiger Anfragen-ID,
+serverseitigem UTC-Zeitpunkt, Gerätekennung und Snapshot-Commit in
+`seen_receipts`. `seen_at` und `seen_id` verweisen am Ereignis auf die erste
+Gesehen-Bestätigung. Wiederholungen und überlappende Auswahlen erhalten die erste
+Bestätigung. `reported_at` und `receipt_id` werden weiterhin ausschließlich über
+separat belegte Chat-Zustellungen gesetzt.
 
-Der Workflow speichert Historie und Tagesdatei in einem Commit und fordert einen
-Pages-Build an. Er braucht keinen Quellenabruf. Ein später erfasstes Ereignis hat
+Historie und Tagesdatei werden gemeinsam gespeichert. Ein später erfasstes Ereignis hat
 eine eigene ID und bleibt offen. Aktiver RSS-Bestand und Archiv bleiben verfügbar.
 Die tägliche Berichtsautomation verwendet `pending_events` aus demselben zentralen
 Datenstand und braucht Gesehen-Bestätigungen daher nicht selbst zu quittieren.
+
+Die einmalige Browserfreigabe verwendet einen lokal erzeugten privaten Schlüssel
+und den zugehörigen öffentlichen Geräteschlüssel in `RADAR_DEVICES` des
+Schreibdiensts. Für einen neuen Browser kann die Radar-Verwaltung den öffentlichen
+Schlüssel unter „Diesen Browser freigeben“ übernehmen und den Dienst danach erneut
+veröffentlichen. Durch Entfernen des Eintrags und eine neue Veröffentlichung
+lässt sich eine Freigabe widerrufen. Die private GitHub-App ist auf
+`Optirent/RSS-GPT` beschränkt. Ihr Schlüssel liegt als Secret im Schreibdienst.
+Der bisherige manuelle GitHub-Workflow steht für die Administration weiterhin
+zur Verfügung.
 
 ## Migration am 25.11.2026
 

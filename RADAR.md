@@ -50,8 +50,8 @@ mit Suche und den Einstufungsfiltern „Passend“ und „Prüfen“ zur Verfüg
 | Archiv (Historie) | Alle erfassten Bekanntmachungs-/Losdatensätze mit ihrem Verlauf, einschließlich später verschwundener Einträge. |
 
 Ein Datensatz kann mehrere Ereignisse haben. Die Verfahrenskennung kann fehlen,
-und LOT-0000 kann das Gesamtverfahren bezeichnen. „Offene Meldungen“ bietet
-Einzel- und Sammelbestätigung über den angemeldeten GitHub-Workflow.
+und LOT-0000 kann das Gesamtverfahren bezeichnen. Nach einmaliger Browserfreigabe
+speichert „Als gesehen markieren“ direkt. Die Sammelaktion bittet um Bestätigung.
 Die Schritte und die Speicherung sind in [HISTORY.md](HISTORY.md) dokumentiert.
 Die Quellenstatuszeile weist unvollständige Abrufe aus. Die Daten werden je
 Ansicht geladen. Bei einem Fehler zeigt die Ansicht die betroffene Datei
