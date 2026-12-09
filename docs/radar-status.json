@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-08T17:42:28.256941+01:00",
-  "updated_at_display": "08.12.2026 17:42 CET",
-  "through": "2026-12-07",
-  "ov_target_through": "2026-12-07",
+  "updated_at": "2026-12-09T19:57:18.037325+01:00",
+  "updated_at_display": "09.12.2026 19:57 CET",
+  "through": "2026-12-08",
+  "ov_target_through": "2026-12-08",
   "ov_status": "complete",
   "ov_error": null,
   "service_status": "stale",
   "service_error": "HTTPError: HTTP Error 404: Not Found",
   "ted_status": "complete",
   "ted_error": null,
-  "ted_through": "2026-12-07",
-  "ted_imported": 4,
+  "ted_through": "2026-12-08",
+  "ted_imported": 10,
   "bootstrap_since": "2026-09-01",
-  "items": 106,
-  "new_items": 0,
+  "items": 116,
+  "new_items": 13,
   "new_passend": 0,
-  "new_pruefen": 0,
-  "passend": 4,
-  "pruefen": 102,
-  "cross_source_duplicates_merged": 17,
+  "new_pruefen": 13,
+  "passend": 3,
+  "pruefen": 113,
+  "cross_source_duplicates_merged": 15,
   "sources": [
     "service.bund.de",
     "öffentlichevergabe.de",
@@ -50,6 +50,15 @@
       "sha256": [
         "52e54ef651d4722b7b88809e0dd840e053348b036418704c7dacc8f93a4a7cf9",
         "94c87b2e4bf2c29a9bf5fb9794d81627ebb2f89a33686395f0ba36f3c6318a31"
+      ]
+    },
+    {
+      "period": "2026-12-08",
+      "source_period": "2026-12-08",
+      "notices": 566,
+      "sha256": [
+        "f2493543e31f4a91fd74de718542a927a465a5a026b96b39ba3bd57d8db1bd4b",
+        "322f941019395c0e4ca7b523d79e63215c56bca37d0007fb7b98e4645332b147"
       ]
     }
   ],

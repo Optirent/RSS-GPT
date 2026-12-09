@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "day": "2026-12-08",
+  "day": "2026-12-09",
   "seen_guids": [
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a0f78b19f3-48ed31b5521e51b1.html",
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a1a13d184c-239cde9d5f6a243e.html",
@@ -123,6 +123,7 @@
     "ov:2a3be38a-b0e0-46cd-b591-c514dcc046f7:LOT-0001",
     "ov:2a50eb37-64f6-4385-b27a-f5c2e9237613:LOT-0001",
     "ov:2f850761-a1f1-4974-9f01-9c0370b0379c:LOT-0001",
+    "ov:30bbb5ef-a46a-4c39-8264-178b10d753d6:LOT-0001",
     "ov:38d7a957-2ca7-4865-aaed-1f1436846f48:LOT-0000",
     "ov:3a839008-0959-48be-b169-0261a27bec58:LOT-0001",
     "ov:3e78c319-55be-4152-8388-bc844ff04470:LOT-0001",
@@ -189,10 +190,22 @@
     "ov:84fce2ca-bfda-47a4-a92d-44ec0aea50ee:LOT-0000",
     "ov:8606b2b0-10b9-416d-aaa3-8bd05fb89e41:LOT-0001",
     "ov:87694897-bdf7-438c-a566-ed16b2ec2432:LOT-0000",
+    "ov:8878e56c-9d5a-4b93-acc8-68455bd5504d:LOT-0001",
+    "ov:8878e56c-9d5a-4b93-acc8-68455bd5504d:LOT-0002",
+    "ov:8878e56c-9d5a-4b93-acc8-68455bd5504d:LOT-0003",
+    "ov:8878e56c-9d5a-4b93-acc8-68455bd5504d:LOT-0004",
+    "ov:8878e56c-9d5a-4b93-acc8-68455bd5504d:LOT-0005",
+    "ov:8878e56c-9d5a-4b93-acc8-68455bd5504d:LOT-0006",
+    "ov:8878e56c-9d5a-4b93-acc8-68455bd5504d:LOT-0007",
+    "ov:8878e56c-9d5a-4b93-acc8-68455bd5504d:LOT-0008",
+    "ov:8878e56c-9d5a-4b93-acc8-68455bd5504d:LOT-0009",
+    "ov:8878e56c-9d5a-4b93-acc8-68455bd5504d:LOT-0010",
+    "ov:8878e56c-9d5a-4b93-acc8-68455bd5504d:LOT-0011",
     "ov:8a52c72b-10a1-4237-8d93-3e7a990dcf31:LOT-0001",
     "ov:8b592038-7a3a-4cd1-a55d-89ed393d9908:LOT-0001",
     "ov:8b9e4109-00bc-462f-8d37-f5b8e745e3b7:LOT-0001",
     "ov:953626b2-0fd5-40ab-8ddd-3d636fbf5a1b:LOT-0001",
+    "ov:95a1b066-786b-4367-9f6c-ce8b0c063165:LOT-0001",
     "ov:95bee63d-5ffd-4454-b3a7-9a908add099d:LOT-0001",
     "ov:99b224ea-585f-4caf-b7e1-78f7802c8115:LOT-0000",
     "ov:9b16d008-a5dc-4cdc-b727-6cabf6c07ba1:LOT-0000",
@@ -244,5 +257,19 @@
     "ov:fd4d6423-1432-4812-a5a2-ee6765985bb0:LOT-0001",
     "ov:ffee114f-ac01-46ab-9aab-30cb8f6320ba:LOT-0000"
   ],
-  "new_guids": []
+  "new_guids": [
+    "ov:30bbb5ef-a46a-4c39-8264-178b10d753d6:LOT-0001",
+    "ov:8878e56c-9d5a-4b93-acc8-68455bd5504d:LOT-0001",
+    "ov:8878e56c-9d5a-4b93-acc8-68455bd5504d:LOT-0002",
+    "ov:8878e56c-9d5a-4b93-acc8-68455bd5504d:LOT-0003",
+    "ov:8878e56c-9d5a-4b93-acc8-68455bd5504d:LOT-0004",
+    "ov:8878e56c-9d5a-4b93-acc8-68455bd5504d:LOT-0005",
+    "ov:8878e56c-9d5a-4b93-acc8-68455bd5504d:LOT-0006",
+    "ov:8878e56c-9d5a-4b93-acc8-68455bd5504d:LOT-0007",
+    "ov:8878e56c-9d5a-4b93-acc8-68455bd5504d:LOT-0008",
+    "ov:8878e56c-9d5a-4b93-acc8-68455bd5504d:LOT-0009",
+    "ov:8878e56c-9d5a-4b93-acc8-68455bd5504d:LOT-0010",
+    "ov:8878e56c-9d5a-4b93-acc8-68455bd5504d:LOT-0011",
+    "ov:95a1b066-786b-4367-9f6c-ce8b0c063165:LOT-0001"
+  ]
 }
