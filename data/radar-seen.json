@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "day": "2026-12-09",
+  "day": "2026-12-10",
   "seen_guids": [
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a0f78b19f3-48ed31b5521e51b1.html",
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a1a13d184c-239cde9d5f6a243e.html",
@@ -208,6 +208,7 @@
     "ov:95a1b066-786b-4367-9f6c-ce8b0c063165:LOT-0001",
     "ov:95bee63d-5ffd-4454-b3a7-9a908add099d:LOT-0001",
     "ov:99b224ea-585f-4caf-b7e1-78f7802c8115:LOT-0000",
+    "ov:9afc1a37-0257-46ab-89c4-f4dab5c08367:LOT-0001",
     "ov:9b16d008-a5dc-4cdc-b727-6cabf6c07ba1:LOT-0000",
     "ov:9bd6ffe6-eacb-4d87-ab3d-5fb6804f0213:LOT-0001",
     "ov:9c57994c-dd32-4e60-9279-d3d057eda88f:LOT-0001",
@@ -258,18 +259,6 @@
     "ov:ffee114f-ac01-46ab-9aab-30cb8f6320ba:LOT-0000"
   ],
   "new_guids": [
-    "ov:30bbb5ef-a46a-4c39-8264-178b10d753d6:LOT-0001",
-    "ov:8878e56c-9d5a-4b93-acc8-68455bd5504d:LOT-0001",
-    "ov:8878e56c-9d5a-4b93-acc8-68455bd5504d:LOT-0002",
-    "ov:8878e56c-9d5a-4b93-acc8-68455bd5504d:LOT-0003",
-    "ov:8878e56c-9d5a-4b93-acc8-68455bd5504d:LOT-0004",
-    "ov:8878e56c-9d5a-4b93-acc8-68455bd5504d:LOT-0005",
-    "ov:8878e56c-9d5a-4b93-acc8-68455bd5504d:LOT-0006",
-    "ov:8878e56c-9d5a-4b93-acc8-68455bd5504d:LOT-0007",
-    "ov:8878e56c-9d5a-4b93-acc8-68455bd5504d:LOT-0008",
-    "ov:8878e56c-9d5a-4b93-acc8-68455bd5504d:LOT-0009",
-    "ov:8878e56c-9d5a-4b93-acc8-68455bd5504d:LOT-0010",
-    "ov:8878e56c-9d5a-4b93-acc8-68455bd5504d:LOT-0011",
-    "ov:95a1b066-786b-4367-9f6c-ce8b0c063165:LOT-0001"
+    "ov:9afc1a37-0257-46ab-89c4-f4dab5c08367:LOT-0001"
   ]
 }

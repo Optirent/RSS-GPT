@@ -1,39 +1,30 @@
 {
-  "updated_at": "2026-12-09T19:57:18.037325+01:00",
-  "updated_at_display": "09.12.2026 19:57 CET",
-  "through": "2026-12-08",
-  "ov_target_through": "2026-12-08",
+  "updated_at": "2026-12-10T21:52:16.744920+01:00",
+  "updated_at_display": "10.12.2026 21:52 CET",
+  "through": "2026-12-09",
+  "ov_target_through": "2026-12-09",
   "ov_status": "complete",
   "ov_error": null,
   "service_status": "stale",
   "service_error": "HTTPError: HTTP Error 404: Not Found",
   "ted_status": "complete",
   "ted_error": null,
-  "ted_through": "2026-12-08",
-  "ted_imported": 10,
+  "ted_through": "2026-12-09",
+  "ted_imported": 17,
   "bootstrap_since": "2026-09-01",
-  "items": 116,
-  "new_items": 13,
+  "items": 109,
+  "new_items": 1,
   "new_passend": 0,
-  "new_pruefen": 13,
+  "new_pruefen": 1,
   "passend": 3,
-  "pruefen": 113,
-  "cross_source_duplicates_merged": 15,
+  "pruefen": 106,
+  "cross_source_duplicates_merged": 14,
   "sources": [
     "service.bund.de",
     "öffentlichevergabe.de",
     "TED"
   ],
   "imports": [
-    {
-      "period": "2026-12-05",
-      "source_period": "2026-12-05",
-      "notices": 422,
-      "sha256": [
-        "51aa02501459eedbf54b42d5b214f9c80f9d7d9ed85ea6bd7f6a1ca0e4de64a0",
-        "c4adc180cf81c467f4bf843e21d0313e5a1cb323e324cf33570e1702c0dc5c26"
-      ]
-    },
     {
       "period": "2026-12-06",
       "source_period": "2026-12-06",
@@ -59,6 +50,15 @@
       "sha256": [
         "f2493543e31f4a91fd74de718542a927a465a5a026b96b39ba3bd57d8db1bd4b",
         "322f941019395c0e4ca7b523d79e63215c56bca37d0007fb7b98e4645332b147"
+      ]
+    },
+    {
+      "period": "2026-12-09",
+      "source_period": "2026-12-09",
+      "notices": 803,
+      "sha256": [
+        "1c292b1f2319f5bd3af4dda77f1416b34a569c9177b9493cd966390fbcdc3a57",
+        "5d0a682c00959b5f2b7035dc140424f4f5aa41eece06e86d19b21970502432f5"
       ]
     }
   ],
