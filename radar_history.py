@@ -67,6 +67,8 @@ def parse_feed(data, state=None):
         links = sorted(set(filter(None, [item.findtext('link')] +
                                  [a.get('href') for a in soup.find_all('a', href=True)])))
         key, nid, lot = identity(guid, links)
+        if guid in (state or {}).get('evergabe_aliases', {}).values():
+            key = guid
         lines = soup.get_text('\n', strip=True)
         def field(label):
             match = re.search(re.escape(label) + r'\s*:\s*([^\n]+)', lines, re.I)
@@ -98,6 +100,12 @@ def parse_feed(data, state=None):
                        buyer=entry.get('buyer') or row['buyer'],
                        source_status=entry.get('kind'),
                        corrects=notice.get('corrects', []))
+        ev = (state or {}).get('evergabe', {}).get('rows', {}).get(row['key'])
+        if ev and (not entries or str(row.get('version', '')).isdigit() and str(ev['version']).isdigit()
+                   and int(ev['version']) > int(row['version'])):
+            row.update(notice_id=ev['notice_id'], lot_id=ev['lot_id'] or None,
+                       procedure_id=ev['procedure_id'] or None, version=ev['version'] or None,
+                       deadline=ev['deadline'] or None, source_status=ev['kind'], corrects=ev['corrects'])
     return rows
 
 

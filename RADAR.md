@@ -1,5 +1,31 @@
 # OPTIRENT Ausschreibungsradar
 
+## e-Vergabe des Bundes
+
+Der tägliche Lauf liest die öffentliche [e-Vergabe-Ausschreibungssuche](https://www.evergabe-online.de/search.html)
+mit den 25 konfigurierten Begriffen, dem Suchwort `Container` und separat mit dem
+amtlichen [CPV-Filter 44211100-3](https://www.evergabe-online.de/search.html?cpv=44211100-3&publishDateRange=ALL).
+Die Startseiten verwenden die vom Portal angebotenen teilbaren Suchlinks. Weitere
+Trefferseiten laufen über die öffentliche Seitennavigation, Detailinformationen
+über die verlinkte HTML-Bekanntmachung. Die Abfragen erfolgen seriell mit Pause
+und unter Beachtung der [robots.txt](https://www.evergabe-online.de/robots.txt).
+Bei einem HTTP-Fehler, fehlenden Seiten oder unerwarteten Feldern bleibt der
+letzte vollständige Abruf gespeichert. Der Status weist Abrufzeit, Fehler,
+Trefferzahl je Suche und zusammengeführte Dubletten aus.
+
+`evergabe_through` ist der Zeitpunkt der letzten vollständigen Suche im Portal,
+dessen sichtbarer Bestand vorwiegend laufende Verfahren und Vorinformationen
+enthält. Zugriff auf Vergabeunterlagen, geschützte Bereiche und systematischer
+Rückimport älterer Tage sind damit nicht abgedeckt. Das [offizielle RSS-Angebot](https://www.evergabe-online.info/e-Vergabe/DE/5%20Service/RSSFeed/rssfeed_node.html)
+betrifft Nachrichten des Informationsservers. Die [Nutzungsbedingungen](https://www.evergabe-online.info/e-Vergabe/DE/MenueTop/Nutzungsbedingungen/node_Nutzungsbedingungen.html)
+beschreiben XVergabe als Schnittstelle für die Kommunikation im Vergabeverfahren.
+
+Für eForms werden Bekanntmachungskennung und Loskennung verwendet. Bei nationalen
+Formularen dient der öffentliche Original-Link mit amtlicher Portal-ID als Schlüssel.
+Der Radar berücksichtigt ausdrücklich bezeichnete Angebots- und Teilnahmefristen
+sowie erkennbare Berichtigungsreferenzen. Ein Fortfall aus der Suche wird als
+Fortfall aus dem Feed erfasst. Er ist kein Nachweis eines Zuschlags oder einer Aufhebung.
+
 ## TED als zusätzliche Quelle
 
 Die TED Search API wird für jeden Veröffentlichungstag ab 06.11.2026 und

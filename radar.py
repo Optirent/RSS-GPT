@@ -33,6 +33,7 @@ from oeffentlichevergabe import BERLIN, NS, clean, txt, parse_notice, relevance
 from optirent_filter import canonical_key, keep_entry, offer_deadline, source_content
 import radar_history
 import ted
+import evergabe
 
 API='https://oeffentlichevergabe.de/api/notice-exports'
 PUBLIC='https://optirent.github.io/RSS-GPT/'
@@ -264,6 +265,57 @@ def track_new(seen_state, rows, now):
     return recent|newly_discovered
 
 
+def add_evergabe(rows, reference_rows, source, now, seen_guids, aliases):
+    if not source:
+        return [], 0
+    native_key = lambda r: 'ov:' + r['notice_id'].lower() + ':' + r['lot_id'].upper()
+    active = {native_key(r) if r.get('notice_id') else r['guid']: r for r in rows}
+    references = [(native_key(r), r) for r in reference_rows if r.get('notice_id')]
+    references.extend((r['guid'], r) for r in rows if not r.get('notice_id'))
+    ev_rows = list(source['rows'].values())
+    ev_replacements = {f'ov:{nid}:{r["lot_id"]}' for r in ev_rows for nid in r['corrects']}
+    extras, merged = [], 0
+    for row in ev_rows:
+        end = dt.datetime.fromisoformat(row['deadline']) if row['deadline'] else None
+        keys = evergabe.matching_keys(row, references)
+        key = next(iter(keys)) if len(keys) == 1 else None
+        target = active.get(key)
+        if target is not None:
+            if row['url'] not in target['links']:
+                target['links'].append(row['url'])
+            if evergabe.SOURCE not in target['sources']:
+                target['sources'].append(evergabe.SOURCE)
+            if row['guid'] in seen_guids and target['guid'] not in seen_guids:
+                # The same notice appeared on e-Vergabe before the official export caught up.
+                aliases.setdefault(target['guid'], row['guid'])
+            if (row['guid'] == key and str(target.get('version','')).isdigit()
+                    and int(row['version']) > int(target['version'])):
+                for field in ('deadline', 'deadline_has_time', 'deadline_kind', 'title', 'version'):
+                    target[field] = row[field]
+            merged += 1
+        elif key is None and row['rating'] != 'Nicht passend':
+            expired = end and end <= now
+            superseded = row['guid'] in ev_replacements
+            if not expired and not superseded:
+                rows.append(dict(row, status='Aktuell' if end else 'Status prüfen'))
+            else:
+                item = radar_history.parse_feed(rss_bytes([row], now), {'evergabe':source})[0]
+                item.update(status='evergabe_only', rss_present=False,
+                            source_status='Ersetzt' if superseded else 'Abgelaufen')
+                extras.append(item)
+    if ev_replacements:
+        rows[:] = [r for r in rows if not r.get('notice_id') or native_key(r) not in ev_replacements]
+    rows[:] = [r for r in rows if evergabe.SOURCE not in r['sources'] or not r['deadline']
+               or dt.datetime.fromisoformat(r['deadline']) > now]
+    occupied = {r['guid'] for r in rows}
+    for row in rows:
+        alias = aliases.get(row['guid'])
+        if alias and alias not in occupied:
+            row['guid'] = alias
+            occupied.add(alias)
+    return extras, merged
+
+
 def deadline_label(r):
     if not r['deadline']:return 'Keine Frist angegeben – prüfen'
     value=dt.datetime.fromisoformat(r['deadline']).astimezone(BERLIN)
@@ -279,7 +331,7 @@ def rss_bytes(rows, now, source_warning=''):
     root=ET.Element('rss',version='2.0');ch=ET.SubElement(root,'channel')
     ET.SubElement(ch,'title').text='OPTIRENT – Aktuelle Ausschreibungen'
     ET.SubElement(ch,'link').text=PUBLIC
-    ET.SubElement(ch,'description').text=('Container- und Modulbau: service.bund.de und öffentlichevergabe.de. Prüffälle sind gekennzeichnet.'+(' '+source_warning if source_warning else ''))
+    ET.SubElement(ch,'description').text=('Container- und Modulbau aus öffentlichen Vergabequellen. Prüffälle sind gekennzeichnet.'+(' '+source_warning if source_warning else ''))
     ET.SubElement(ch,'lastBuildDate').text=format_datetime(now)
     for r in rows:
         item=ET.SubElement(ch,'item');ET.SubElement(item,'title').text=f'[{r["rating"]}] {r["title"]}'
@@ -336,7 +388,7 @@ PAGE = Template(r'''<!doctype html>
     <ul aria-label="Quellenstatus">
       {% for source in sources %}
       <li{% if not source.complete %} class="warning"{% endif %}>
-        <strong>{{ source.name }}</strong> · {{ source.coverage }}
+        <strong>{{ source.name }}</strong> · {{ source.coverage }}{% if source.error %} · {{ source.error }}{% endif %}
       </li>
       {% endfor %}
     </ul>
@@ -1035,6 +1087,12 @@ def page_html(status):
         else:
             coverage = 'Abruf vollständig' if complete else 'Abruf unvollständig · letzter verfügbarer Bestand'
         sources.append(dict(name=name, complete=complete, coverage=coverage))
+    if 'evergabe_status' in status:
+        complete = status['evergabe_status'] == 'complete'
+        last = status.get('evergabe_through')
+        observed = dt.datetime.fromisoformat(last).astimezone(BERLIN).strftime('%d.%m.%Y %H:%M %Z') if last else 'unbekannt'
+        coverage = ('Portalbestand geprüft am ' if complete else 'Abruf unvollständig · letzter erfolgreicher Abruf ') + observed
+        sources.append(dict(name=evergabe.SOURCE, complete=complete, coverage=coverage, error=status.get('evergabe_error')))
     return PAGE.render(updated_at=status['updated_at'], updated_at_display=status['updated_at_display'],
                        sources=sources).encode('utf-8')
 
@@ -1046,6 +1104,8 @@ def publish(state, rows, status, root, seen_state, history_rows=None):
         warnings.append('TED ist nur bis '+str(status.get('ted_through') or 'unbekannt')+' vollständig importiert')
     if status.get('service_status')=='stale':
         warnings.append('service.bund.de konnte nicht aktuell abgerufen werden; letzter verfügbarer Bestand')
+    if status.get('evergabe_status')=='stale':
+        warnings.append('evergabe-online.de: letzter erfolgreicher Abruf ' + (status.get('evergabe_through') or 'unbekannt'))
     source_warning=('ACHTUNG: '+'. '.join(warnings)+'.' if warnings else '')
     payloads={'docs/optirent-ausschreibungen.xml':rss_bytes(rows,dt.datetime.fromisoformat(status['updated_at']),source_warning),
               'docs/index.html':page_html(status),
@@ -1068,6 +1128,7 @@ def publish(state, rows, status, root, seen_state, history_rows=None):
                           'feed:'+hashlib.sha256(feed).hexdigest(),
                           {'ov_status':status.get('ov_status'),'through':status.get('through'),
                            'ted_status':status.get('ted_status'),'ted_through':status.get('ted_through'),
+                           'evergabe_status':status.get('evergabe_status'),'evergabe_through':status.get('evergabe_through'),
                            'rss_entries':len(rows)})
     payloads.update(radar_history.payloads(history))
     # Render and validate everything before replacement. Workflow commits only on total success.
@@ -1107,7 +1168,8 @@ def run(root=Path('.'), bootstrap_cache=None):
         print(f'WARNUNG: service.bund.de unvollständig: {service_error}; letzter Stand bleibt erhalten.',flush=True)
     else:
         state=service_candidate
-    rows,merged=merge_rows(ov_rows(state,now),state['service'].values(),now)
+    official_rows=ov_rows(state,now)
+    rows,merged=merge_rows(official_rows,state['service'].values(),now)
     ted_error=None; ted_count=0
     try:
         ted_count=ted.refresh(state,through,ted.terms_from_urls(urls),ingest,initial_state)
@@ -1138,6 +1200,13 @@ def run(root=Path('.'), bootstrap_cache=None):
         parsed['rss_present']=False
         parsed['source_status']=r['status']
         extras.append(parsed)
+    ev_error = None
+    try:
+        state['evergabe'] = evergabe.refresh(ted.terms_from_urls(urls))
+    except (URLError, TimeoutError, ValueError) as exc:
+        ev_error = f'{type(exc).__name__}: {exc}'
+        print(f'WARNUNG: evergabe-online.de unvollständig: {ev_error}; letzter Stand bleibt erhalten.',flush=True)
+    ev_state = state.get('evergabe', {})
     seen_path=root/'data/radar-seen.json'
     if seen_path.exists():
         seen_state=json.loads(seen_path.read_text(encoding='utf-8'))
@@ -1145,6 +1214,14 @@ def run(root=Path('.'), bootstrap_cache=None):
         # Existing published notices must not be sent as new during migration.
         previous=feedparser.parse((root/'docs/optirent-ausschreibungen.xml').read_bytes()).entries if (root/'docs/optirent-ausschreibungen.xml').exists() else []
         seen_state={'schema':1,'day':'','seen_guids':[e.get('id','') for e in previous if e.get('id')],'new_guids':[]}
+    aliases = state.setdefault('evergabe_aliases', {})
+    ev_extras, ev_merged = add_evergabe(rows, official_rows + ted_rows, ev_state, now,
+                                       set(seen_state.get('seen_guids', [])), aliases)
+    for item in extras:
+        if item['rss_guid'] in aliases:
+            item['key'] = item['rss_guid'] = aliases[item['rss_guid']]
+    present_extras = {r['key'] for r in extras}
+    extras.extend(r for r in ev_extras if r['key'] not in present_extras)
     today_new=track_new(seen_state,rows,now)
     status={'updated_at':now.isoformat(),'updated_at_display':now.strftime('%d.%m.%Y %H:%M %Z'),
             'through':state.get('last_day') or 'nicht verfügbar',
@@ -1155,17 +1232,21 @@ def run(root=Path('.'), bootstrap_cache=None):
             'ted_status':'stale' if ted_error else 'complete',
             'ted_error':ted_error,'ted_through':(state.get('ted') or {}).get('last_day'),
             'ted_imported':ted_count,
+            'evergabe_status':'stale' if ev_error else 'complete','evergabe_error':ev_error,
+            'evergabe_through':ev_state.get('through'),'evergabe_notices':ev_state.get('notices'),
+            'evergabe_query_counts':ev_state.get('query_counts'),'evergabe_duplicates_merged':ev_merged,
             'bootstrap_since':'2026-09-01','items':len(rows),
             'new_items':sum(r['guid'] in today_new for r in rows),
             'new_passend':sum(r['guid'] in today_new and r['rating']=='Passend' for r in rows),
             'new_pruefen':sum(r['guid'] in today_new and r['rating']=='Prüfen' for r in rows),
             'passend':sum(r['rating']=='Passend' for r in rows),
             'pruefen':sum(r['rating']=='Prüfen' for r in rows),
-            'cross_source_duplicates_merged':merged,'sources':['service.bund.de','öffentlichevergabe.de','TED'],
+            'cross_source_duplicates_merged':merged+ev_merged,'sources':['service.bund.de','öffentlichevergabe.de','TED',evergabe.SOURCE],
             'imports':imports,
             'limitations':['Not a complete pre-September-2026 active inventory',
                            'Uncertain cross-source duplicates remain separate',
-                           'Not all withdrawal notices carry explicit lot outcomes']
+                           'Not all withdrawal notices carry explicit lot outcomes',
+                           'evergabe-online.de coverage is a public search snapshot, not an export by publication day']
                            +(['öffentlichevergabe.de import is stale; verified watermark was preserved'] if ov_error else [])
                            +(['service.bund.de import is stale; prior service state was preserved'] if service_error else [])
                            +(['TED import is stale; verified watermark was preserved'] if ted_error else [])}

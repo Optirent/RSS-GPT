@@ -10,6 +10,7 @@ on:
       - 'radar_history.py'
       - 'check_radar_health.py'
       - 'ted.py'
+      - 'evergabe.py'
       - 'data/radar-receipts/*.json'
       - 'oeffentlichevergabe.py'
       - 'optirent_filter.py'

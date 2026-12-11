@@ -28,6 +28,15 @@ def problems(status, now):
                 errors.append(f'{label}: coverage is older than {target}')
         except (KeyError, TypeError, ValueError):
             errors.append(f'{label}: missing or invalid coverage date')
+    if 'evergabe_status' in status:
+        if status['evergabe_status'] != 'complete':
+            errors.append('evergabe-online.de: status is not complete')
+        try:
+            checked = dt.datetime.fromisoformat(status['evergabe_through'])
+            if checked.tzinfo is None or checked.astimezone(ZoneInfo('Europe/Berlin')).date() != today:
+                errors.append('evergabe-online.de: public search snapshot is not from today')
+        except (KeyError, TypeError, ValueError):
+            errors.append('evergabe-online.de: missing or invalid search timestamp')
     return errors
 
 
@@ -36,4 +45,4 @@ if __name__ == '__main__':
     failures = problems(data, dt.datetime.now(dt.timezone.utc))
     if failures:
         raise SystemExit('\n'.join(failures))
-    print('Radar snapshot and both source watermarks are current.')
+    print('Radar snapshot and source watermarks are current.')
