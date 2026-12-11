@@ -1,39 +1,65 @@
 {
-  "updated_at": "2026-12-10T21:52:16.744920+01:00",
-  "updated_at_display": "10.12.2026 21:52 CET",
-  "through": "2026-12-09",
-  "ov_target_through": "2026-12-09",
+  "updated_at": "2026-12-11T05:42:52.341969+01:00",
+  "updated_at_display": "11.12.2026 05:42 CET",
+  "through": "2026-12-10",
+  "ov_target_through": "2026-12-10",
   "ov_status": "complete",
   "ov_error": null,
   "service_status": "stale",
   "service_error": "HTTPError: HTTP Error 404: Not Found",
   "ted_status": "complete",
   "ted_error": null,
-  "ted_through": "2026-12-09",
-  "ted_imported": 17,
+  "ted_through": "2026-12-10",
+  "ted_imported": 24,
+  "evergabe_status": "complete",
+  "evergabe_error": null,
+  "evergabe_through": "2026-12-11T05:47:19.632558+01:00",
+  "evergabe_notices": 20,
+  "evergabe_query_counts": {
+    "Containeranlage": 1,
+    "Containeranlagen": 0,
+    "Bürocontainer": 0,
+    "Schulcontainer": 0,
+    "Sanitärcontainer": 3,
+    "Raumcontainer": 0,
+    "Mietcontainer": 0,
+    "Modulcontainer": 0,
+    "Containergebäude": 0,
+    "Raummodule": 0,
+    "Interimsgebäude": 0,
+    "Kindergartencontainer": 0,
+    "Interimscontainer": 0,
+    "Containerdorf": 0,
+    "Raumzellen": 0,
+    "Interimsschule": 0,
+    "Mobilraumsystem": 0,
+    "Raumsystem": 0,
+    "Ersatzgebäude": 0,
+    "Behelfsgebäude": 0,
+    "Interimslösung": 1,
+    "Modulbau": 1,
+    "Modulbauten": 0,
+    "Modulgebäude": 0,
+    "mobile Raumeinheiten": 0,
+    "Container": 19,
+    "CPV 44211100": 2
+  },
+  "evergabe_duplicates_merged": 5,
   "bootstrap_since": "2026-09-01",
-  "items": 109,
-  "new_items": 1,
-  "new_passend": 0,
-  "new_pruefen": 1,
-  "passend": 3,
-  "pruefen": 106,
-  "cross_source_duplicates_merged": 14,
+  "items": 117,
+  "new_items": 8,
+  "new_passend": 1,
+  "new_pruefen": 7,
+  "passend": 4,
+  "pruefen": 113,
+  "cross_source_duplicates_merged": 19,
   "sources": [
     "service.bund.de",
     "öffentlichevergabe.de",
-    "TED"
+    "TED",
+    "evergabe-online.de"
   ],
   "imports": [
-    {
-      "period": "2026-12-06",
-      "source_period": "2026-12-06",
-      "notices": 600,
-      "sha256": [
-        "0e082d1d50882ef6dc205da00e625a10854af60032dcf19ae28ee86272574299",
-        "991859fde1a63eada7eb55e4bb95568c1dff5e58df99f5813e1b463cc4817240"
-      ]
-    },
     {
       "period": "2026-12-07",
       "source_period": "2026-12-07",
@@ -60,12 +86,22 @@
         "1c292b1f2319f5bd3af4dda77f1416b34a569c9177b9493cd966390fbcdc3a57",
         "5d0a682c00959b5f2b7035dc140424f4f5aa41eece06e86d19b21970502432f5"
       ]
+    },
+    {
+      "period": "2026-12-10",
+      "source_period": "2026-12-10",
+      "notices": 719,
+      "sha256": [
+        "e6a45e604354117592f6ba0720536032fac6bed6f0b101dc1480bfb4fa123d0c",
+        "ccd3dfde11b643ea26b322b58b84d413a3f3b474a377b8f90cd84cadba6a947b"
+      ]
     }
   ],
   "limitations": [
     "Not a complete pre-September-2026 active inventory",
     "Uncertain cross-source duplicates remain separate",
     "Not all withdrawal notices carry explicit lot outcomes",
+    "evergabe-online.de coverage is a public search snapshot, not an export by publication day",
     "service.bund.de import is stale; prior service state was preserved"
   ]
 }

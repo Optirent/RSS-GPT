@@ -1,7 +1,11 @@
 {
   "schema": 1,
-  "day": "2026-12-10",
+  "day": "2026-12-11",
   "seen_guids": [
+    "https://www.evergabe-online.de/tenderdetails.html?id=910858",
+    "https://www.evergabe-online.de/tenderdetails.html?id=911857",
+    "https://www.evergabe-online.de/tenderdetails.html?id=912926",
+    "https://www.evergabe-online.de/tenderdetails.html?id=913436",
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a0f78b19f3-48ed31b5521e51b1.html",
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a1a13d184c-239cde9d5f6a243e.html",
     "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a1a6cc5120-7e891b8c92e4b97b.html",
@@ -63,6 +67,7 @@
     "ov:0702e57e-931f-43b0-88e2-b54f687fafb0:LOT-0001",
     "ov:09899d3b-b735-41fa-9fab-a2f5fae4210c:LOT-0001",
     "ov:0a86ad30-bbda-4492-9441-b1ccb350a874:LOT-0000",
+    "ov:0c42701b-2702-43f8-89e0-fb7509681bed:LOT-0000",
     "ov:0cb71780-84e6-44ec-a33d-f8402d1feb9d:LOT-0000",
     "ov:10a1b80a-ad60-4d0d-8e6c-34f2eb3a242a:LOT-0001",
     "ov:17db92d7-1507-498d-8f9f-30537617f33b:LOT-0000",
@@ -147,6 +152,7 @@
     "ov:549e10f2-34f8-4c49-bc9a-475cc99d2a03:LOT-0001",
     "ov:569c4c70-d0cb-4f6f-b82d-01da3b13c92e:LOT-0001",
     "ov:57265709-8f8a-439f-8e87-80f6e97c8f19:LOT-0001",
+    "ov:5a69eb6d-282a-4686-9a63-85bc7e931ea5:LOT-0000",
     "ov:5b64032f-0802-4c68-9d85-995276cbd586:LOT-0000",
     "ov:5eaca486-bc52-4953-89a2-03ed20986f6a:LOT-0000",
     "ov:5f9b88e9-f661-4936-a68e-83d61f95f749:LOT-0001",
@@ -181,6 +187,7 @@
     "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0009",
     "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0010",
     "ov:6cfc5e2d-ae7c-4c68-b31e-ae3fd7e984bd:LOT-0011",
+    "ov:770d1836-fdec-4b55-89f8-f4653f50fdd3:LOT-0000",
     "ov:77110a05-b867-4c3b-957f-f203025d6710:LOT-0000",
     "ov:7a2c535c-acf4-4c63-85fa-184260b4897f:LOT-0002",
     "ov:7a39f552-515d-4a0a-8c02-fb0b579f07c8:LOT-0001",
@@ -227,6 +234,7 @@
     "ov:af21dfb5-6ac7-496c-a1f6-541851313e5a:LOT-0000",
     "ov:b1cea137-8b3c-4e8f-899f-33d0e3f538e1:LOT-0000",
     "ov:b51008c9-50b7-45e3-a7bb-b56da622181f:LOT-0000",
+    "ov:bace5c55-79dc-4f2e-938d-6fbf21888bf5:LOT-0001",
     "ov:bd6a37bb-94f9-4a31-b137-cc159a88513f:LOT-0001",
     "ov:c494ac0a-d13e-471d-8ed2-89b7cd0bdd70:LOT-0000",
     "ov:c9247a7a-ff97-4425-a180-c1505b76e501:LOT-0000",
@@ -259,6 +267,13 @@
     "ov:ffee114f-ac01-46ab-9aab-30cb8f6320ba:LOT-0000"
   ],
   "new_guids": [
-    "ov:9afc1a37-0257-46ab-89c4-f4dab5c08367:LOT-0001"
+    "https://www.evergabe-online.de/tenderdetails.html?id=910858",
+    "https://www.evergabe-online.de/tenderdetails.html?id=911857",
+    "https://www.evergabe-online.de/tenderdetails.html?id=912926",
+    "https://www.evergabe-online.de/tenderdetails.html?id=913436",
+    "ov:0c42701b-2702-43f8-89e0-fb7509681bed:LOT-0000",
+    "ov:5a69eb6d-282a-4686-9a63-85bc7e931ea5:LOT-0000",
+    "ov:770d1836-fdec-4b55-89f8-f4653f50fdd3:LOT-0000",
+    "ov:bace5c55-79dc-4f2e-938d-6fbf21888bf5:LOT-0001"
   ]
 }
