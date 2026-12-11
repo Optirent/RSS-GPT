@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11T05:42:52.341969+01:00",
-  "updated_at_display": "11.12.2026 05:42 CET",
+  "updated_at": "2026-12-11T22:57:31.366379+01:00",
+  "updated_at_display": "11.12.2026 22:57 CET",
   "through": "2026-12-10",
   "ov_target_through": "2026-12-10",
   "ov_status": "complete",
@@ -10,10 +10,10 @@
   "ted_status": "complete",
   "ted_error": null,
   "ted_through": "2026-12-10",
-  "ted_imported": 24,
+  "ted_imported": 20,
   "evergabe_status": "complete",
   "evergabe_error": null,
-  "evergabe_through": "2026-12-11T05:47:19.632558+01:00",
+  "evergabe_through": "2026-12-11T23:01:31.246141+01:00",
   "evergabe_notices": 20,
   "evergabe_query_counts": {
     "Containeranlage": 1,
@@ -46,13 +46,13 @@
   },
   "evergabe_duplicates_merged": 5,
   "bootstrap_since": "2026-09-01",
-  "items": 117,
+  "items": 115,
   "new_items": 8,
   "new_passend": 1,
   "new_pruefen": 7,
   "passend": 4,
-  "pruefen": 113,
-  "cross_source_duplicates_merged": 19,
+  "pruefen": 111,
+  "cross_source_duplicates_merged": 18,
   "sources": [
     "service.bund.de",
     "öffentlichevergabe.de",
@@ -60,15 +60,6 @@
     "evergabe-online.de"
   ],
   "imports": [
-    {
-      "period": "2026-12-07",
-      "source_period": "2026-12-07",
-      "notices": 85,
-      "sha256": [
-        "52e54ef651d4722b7b88809e0dd840e053348b036418704c7dacc8f93a4a7cf9",
-        "94c87b2e4bf2c29a9bf5fb9794d81627ebb2f89a33686395f0ba36f3c6318a31"
-      ]
-    },
     {
       "period": "2026-12-08",
       "source_period": "2026-12-08",

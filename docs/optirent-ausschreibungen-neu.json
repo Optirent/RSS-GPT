@@ -2,17 +2,17 @@
   "schema": 1,
   "day": "2026-12-11",
   "snapshot": {
-    "id": "feed:7f5fe6b66a357825dbc5264e6f1aa4625cd0bccb65cadf413878e107e430f02e",
-    "observed_at": "2026-12-11T05:42:52.341969+01:00",
+    "id": "feed:d3d5f454eb516430e73b967cdd2b3d37c4af814d01e8e7fc7e92f74b42fa203a",
+    "observed_at": "2026-12-11T22:57:31.366379+01:00",
     "day": "2026-12-11",
-    "entries": 176,
+    "entries": 175,
     "ov_status": "complete",
     "through": "2026-12-10",
     "ted_status": "complete",
     "ted_through": "2026-12-10",
     "evergabe_status": "complete",
-    "evergabe_through": "2026-12-11T05:47:19.632558+01:00",
-    "rss_entries": 117
+    "evergabe_through": "2026-12-11T23:01:31.246141+01:00",
+    "rss_entries": 115
   },
   "daily_events": [
     {
@@ -29,9 +29,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-11T12:10:51.767Z",
+      "seen_id": "radar-web:aa705017-20ee-48bc-bb11-ec40257dc2c7",
       "current_status": "in_feed",
       "first_seen": "2026-11-15T05:45:49Z",
-      "last_seen": "2026-12-11T05:42:52.341969+01:00",
+      "last_seen": "2026-12-11T22:57:31.366379+01:00",
       "after": {
         "key": "ov:7a39f552-515d-4a0a-8c02-fb0b579f07c8:LOT-0001",
         "notice_id": "7a39f552-515d-4a0a-8c02-fb0b579f07c8",
@@ -54,9 +56,7 @@
         "version": "01",
         "source_status": "competition",
         "corrects": []
-      },
-      "seen_at": "2026-12-11T12:10:51.767Z",
-      "seen_id": "radar-web:aa705017-20ee-48bc-bb11-ec40257dc2c7"
+      }
     },
     {
       "id": "7640477362a6a8578db8f6f110c05874d68bf83914597a909018c9454c12f5ab",
@@ -72,9 +72,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-11T12:11:20.150Z",
+      "seen_id": "radar-web:0c5e3880-6679-4a21-9144-5142f2602d18",
       "current_status": "in_feed",
       "first_seen": "2026-12-07T05:52:36.041581+01:00",
-      "last_seen": "2026-12-11T05:42:52.341969+01:00",
+      "last_seen": "2026-12-11T22:57:31.366379+01:00",
       "after": {
         "key": "ov:77110a05-b867-4c3b-957f-f203025d6710:LOT-0000",
         "notice_id": "77110a05-b867-4c3b-957f-f203025d6710",
@@ -97,9 +99,7 @@
         "version": "01",
         "source_status": "competition",
         "corrects": []
-      },
-      "seen_at": "2026-12-11T12:11:20.150Z",
-      "seen_id": "radar-web:0c5e3880-6679-4a21-9144-5142f2602d18"
+      }
     },
     {
       "id": "94835e4c01e84c2e08252857074e808393f808a1fea57097099cca7b8a15c2e0",
@@ -131,9 +131,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-11T12:11:20.150Z",
+      "seen_id": "radar-web:0c5e3880-6679-4a21-9144-5142f2602d18",
       "current_status": "in_feed",
       "first_seen": "2026-12-11T05:42:52.341969+01:00",
-      "last_seen": "2026-12-11T05:42:52.341969+01:00",
+      "last_seen": "2026-12-11T22:57:31.366379+01:00",
       "after": {
         "key": "ov:5a69eb6d-282a-4686-9a63-85bc7e931ea5:LOT-0000",
         "notice_id": "5a69eb6d-282a-4686-9a63-85bc7e931ea5",
@@ -155,9 +157,7 @@
         "version": "1",
         "source_status": "competition",
         "corrects": []
-      },
-      "seen_at": "2026-12-11T12:11:20.150Z",
-      "seen_id": "radar-web:0c5e3880-6679-4a21-9144-5142f2602d18"
+      }
     },
     {
       "id": "982606c43d91b967e7a739b05d7b2fe8e4dd2cf956e49cf57f237e7da11c0261",
@@ -189,9 +189,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-11T12:11:20.150Z",
+      "seen_id": "radar-web:0c5e3880-6679-4a21-9144-5142f2602d18",
       "current_status": "in_feed",
       "first_seen": "2026-12-11T05:42:52.341969+01:00",
-      "last_seen": "2026-12-11T05:42:52.341969+01:00",
+      "last_seen": "2026-12-11T22:57:31.366379+01:00",
       "after": {
         "key": "ov:0c42701b-2702-43f8-89e0-fb7509681bed:LOT-0000",
         "notice_id": "0c42701b-2702-43f8-89e0-fb7509681bed",
@@ -214,9 +216,7 @@
         "version": "01",
         "source_status": "competition",
         "corrects": []
-      },
-      "seen_at": "2026-12-11T12:11:20.150Z",
-      "seen_id": "radar-web:0c5e3880-6679-4a21-9144-5142f2602d18"
+      }
     },
     {
       "id": "53f4ca395db83ccae1cbfd70a41c3fc4d298ef45c00975e4d299b415f06bf4b1",
@@ -232,9 +232,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-11T12:11:20.150Z",
+      "seen_id": "radar-web:0c5e3880-6679-4a21-9144-5142f2602d18",
       "current_status": "in_feed",
       "first_seen": "2026-12-10T21:52:16.744920+01:00",
-      "last_seen": "2026-12-11T05:42:52.341969+01:00",
+      "last_seen": "2026-12-11T22:57:31.366379+01:00",
       "after": {
         "key": "ov:9afc1a37-0257-46ab-89c4-f4dab5c08367:LOT-0001",
         "notice_id": "9afc1a37-0257-46ab-89c4-f4dab5c08367",
@@ -257,9 +259,7 @@
         "version": "02",
         "source_status": "competition",
         "corrects": []
-      },
-      "seen_at": "2026-12-11T12:11:20.150Z",
-      "seen_id": "radar-web:0c5e3880-6679-4a21-9144-5142f2602d18"
+      }
     },
     {
       "id": "b603d59809705c761bc7bd160d46b03ab9665dd9b6cfc75fafd7db22f37860be",
@@ -291,9 +291,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-11T12:11:20.150Z",
+      "seen_id": "radar-web:0c5e3880-6679-4a21-9144-5142f2602d18",
       "current_status": "in_feed",
       "first_seen": "2026-12-11T05:42:52.341969+01:00",
-      "last_seen": "2026-12-11T05:42:52.341969+01:00",
+      "last_seen": "2026-12-11T22:57:31.366379+01:00",
       "after": {
         "key": "ov:bace5c55-79dc-4f2e-938d-6fbf21888bf5:LOT-0001",
         "notice_id": "bace5c55-79dc-4f2e-938d-6fbf21888bf5",
@@ -315,9 +317,7 @@
         "version": "01",
         "source_status": "competition",
         "corrects": []
-      },
-      "seen_at": "2026-12-11T12:11:20.150Z",
-      "seen_id": "radar-web:0c5e3880-6679-4a21-9144-5142f2602d18"
+      }
     },
     {
       "id": "353029f15598f7f674d363cb99bba452a1d309e8a135dd52054b6fee5985dec9",
@@ -349,9 +349,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-11T12:11:20.150Z",
+      "seen_id": "radar-web:0c5e3880-6679-4a21-9144-5142f2602d18",
       "current_status": "in_feed",
       "first_seen": "2026-12-11T05:42:52.341969+01:00",
-      "last_seen": "2026-12-11T05:42:52.341969+01:00",
+      "last_seen": "2026-12-11T22:57:31.366379+01:00",
       "after": {
         "key": "ov:770d1836-fdec-4b55-89f8-f4653f50fdd3:LOT-0000",
         "notice_id": "770d1836-fdec-4b55-89f8-f4653f50fdd3",
@@ -372,9 +374,7 @@
         "version": "01",
         "source_status": "competition",
         "corrects": []
-      },
-      "seen_at": "2026-12-11T12:11:20.150Z",
-      "seen_id": "radar-web:0c5e3880-6679-4a21-9144-5142f2602d18"
+      }
     },
     {
       "id": "466579386dc739a1cd5767754578f2f91b660dab83b880394e1651b50ba4fcee",
@@ -406,9 +406,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-11T12:11:20.150Z",
+      "seen_id": "radar-web:0c5e3880-6679-4a21-9144-5142f2602d18",
       "current_status": "in_feed",
       "first_seen": "2026-12-11T05:42:52.341969+01:00",
-      "last_seen": "2026-12-11T05:42:52.341969+01:00",
+      "last_seen": "2026-12-11T22:57:31.366379+01:00",
       "after": {
         "key": "https://www.evergabe-online.de/tenderdetails.html?id=910858",
         "notice_id": "910858",
@@ -429,9 +431,7 @@
         "version": "30.11.2026 14:59",
         "source_status": "competition",
         "corrects": []
-      },
-      "seen_at": "2026-12-11T12:11:20.150Z",
-      "seen_id": "radar-web:0c5e3880-6679-4a21-9144-5142f2602d18"
+      }
     },
     {
       "id": "46347f195ef39ef3def6b900891d4a4c12d9fb210217077d68d319fd7c1130db",
@@ -462,9 +462,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-11T12:11:20.150Z",
+      "seen_id": "radar-web:0c5e3880-6679-4a21-9144-5142f2602d18",
       "current_status": "in_feed",
       "first_seen": "2026-12-11T05:42:52.341969+01:00",
-      "last_seen": "2026-12-11T05:42:52.341969+01:00",
+      "last_seen": "2026-12-11T22:57:31.366379+01:00",
       "after": {
         "key": "https://www.evergabe-online.de/tenderdetails.html?id=913436",
         "notice_id": "913436",
@@ -485,9 +487,7 @@
         "version": "10.12.2026 13:37",
         "source_status": "competition",
         "corrects": []
-      },
-      "seen_at": "2026-12-11T12:11:20.150Z",
-      "seen_id": "radar-web:0c5e3880-6679-4a21-9144-5142f2602d18"
+      }
     },
     {
       "id": "648c90fde9a9bac297eef35aff79756843611a6e18e00363f6355c8a718cb148",
@@ -519,9 +519,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-11T12:11:20.150Z",
+      "seen_id": "radar-web:0c5e3880-6679-4a21-9144-5142f2602d18",
       "current_status": "in_feed",
       "first_seen": "2026-12-11T05:42:52.341969+01:00",
-      "last_seen": "2026-12-11T05:42:52.341969+01:00",
+      "last_seen": "2026-12-11T22:57:31.366379+01:00",
       "after": {
         "key": "https://www.evergabe-online.de/tenderdetails.html?id=912926",
         "notice_id": "912926",
@@ -542,9 +544,7 @@
         "version": "09.12.2026 13:07",
         "source_status": "competition",
         "corrects": []
-      },
-      "seen_at": "2026-12-11T12:11:20.150Z",
-      "seen_id": "radar-web:0c5e3880-6679-4a21-9144-5142f2602d18"
+      }
     },
     {
       "id": "c6e746e71ecc04f13620114d0d869408e0c70c058d4d2ca779dbd430b5c41bc7",
@@ -575,9 +575,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-11T12:11:20.150Z",
+      "seen_id": "radar-web:0c5e3880-6679-4a21-9144-5142f2602d18",
       "current_status": "in_feed",
       "first_seen": "2026-12-11T05:42:52.341969+01:00",
-      "last_seen": "2026-12-11T05:42:52.341969+01:00",
+      "last_seen": "2026-12-11T22:57:31.366379+01:00",
       "after": {
         "key": "https://www.evergabe-online.de/tenderdetails.html?id=911857",
         "notice_id": "911857",
@@ -598,15 +600,143 @@
         "version": "09.12.2026 14:55",
         "source_status": "competition",
         "corrects": []
-      },
-      "seen_at": "2026-12-11T12:11:20.150Z",
-      "seen_id": "radar-web:0c5e3880-6679-4a21-9144-5142f2602d18"
+      }
+    },
+    {
+      "id": "070e9bc073837913641736e450000ae66309fca8b930afa7fbc74f61d6ec7abb",
+      "key": "ov:a46776ba-82d2-47e8-83b6-cd54341f8608:LOT-0001",
+      "kind": "changed",
+      "observed_at": "2026-12-11T22:57:31.366379+01:00",
+      "day": "2026-12-11",
+      "snapshot_id": "feed:d3d5f454eb516430e73b967cdd2b3d37c4af814d01e8e7fc7e92f74b42fa203a",
+      "changed_fields": [
+        "description",
+        "original_source",
+        "publication",
+        "rss_present",
+        "source_status",
+        "sources",
+        "status"
+      ],
+      "report_required": true,
+      "reported_at": null,
+      "receipt_id": null,
+      "current_status": "ted_only",
+      "first_seen": "2026-11-12T05:53:42Z",
+      "last_seen": "2026-12-11T22:57:31.366379+01:00",
+      "after": {
+        "key": "ov:a46776ba-82d2-47e8-83b6-cd54341f8608:LOT-0001",
+        "notice_id": "a46776ba-82d2-47e8-83b6-cd54341f8608",
+        "lot_id": "LOT-0001",
+        "rss_guid": "ov:a46776ba-82d2-47e8-83b6-cd54341f8608:LOT-0001",
+        "title": "VE01_Totalunternehmer/ Totalübernehmer-Leistung Planung und Bau Neubau Modulgebäude",
+        "rating": "Prüfen",
+        "buyer": "Kreisverwaltung Dithmarschen - Der Landrat -",
+        "location": "DEF05",
+        "procedure_id": "146707aa-c4d9-4818-a062-c9233fe94a00",
+        "deadline": "2026-12-11T10:00:00+01:00",
+        "publication": "Wed, 11 Nov 2026 00:00:00 +0000",
+        "original_source": "https://ted.europa.eu/de/notice/-/detail/783708-2026",
+        "sources": [
+          "https://ted.europa.eu/de/notice/-/detail/783708-2026"
+        ],
+        "status": "ted_only",
+        "version": "01",
+        "source_status": "Abgelaufen",
+        "corrects": [],
+        "rss_present": false
+      }
+    },
+    {
+      "id": "c2d951e94be8f84a76d41aec1232d3126ff59c2559ab46ce63114f790cb0f32b",
+      "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/11/a939ed7c-6a26-49f4-af7d-4553b4587f51.html",
+      "kind": "left_feed",
+      "observed_at": "2026-12-11T22:57:31.366379+01:00",
+      "day": "2026-12-11",
+      "snapshot_id": "feed:d3d5f454eb516430e73b967cdd2b3d37c4af814d01e8e7fc7e92f74b42fa203a",
+      "changed_fields": [
+        "status"
+      ],
+      "report_required": false,
+      "reported_at": null,
+      "receipt_id": null,
+      "current_status": "not_in_feed",
+      "first_seen": "2026-11-14T05:43:32Z",
+      "last_seen": "2026-12-11T05:42:52.341969+01:00",
+      "after": {
+        "key": "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/11/a939ed7c-6a26-49f4-af7d-4553b4587f51.html",
+        "notice_id": "26041880",
+        "lot_id": "LOT-0000",
+        "rss_guid": "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/11/a939ed7c-6a26-49f4-af7d-4553b4587f51.html",
+        "title": "Interimsbau für das Schulzentrum West, Bauabschnitt 1 Conaineranlage, Erdarbeiten, Fundamente",
+        "rating": "Prüfen",
+        "buyer": "Stadt Schwabach",
+        "location": "91126 Schwabach DE2",
+        "procedure_id": null,
+        "deadline": "2026-12-11T10:00:00+01:00",
+        "publication": "Sat, 14 Nov 2026 07:00:19 +0000",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26041880&lotId=LOT-0000",
+        "sources": [
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26041880&lotId=LOT-0000",
+          "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/11/a939ed7c-6a26-49f4-af7d-4553b4587f51.html#track=feed-callforbids"
+        ],
+        "status": "not_in_feed",
+        "version": "1",
+        "source_status": "competition",
+        "corrects": []
+      }
     }
   ],
-  "pending_events": [],
+  "pending_events": [
+    {
+      "id": "070e9bc073837913641736e450000ae66309fca8b930afa7fbc74f61d6ec7abb",
+      "key": "ov:a46776ba-82d2-47e8-83b6-cd54341f8608:LOT-0001",
+      "kind": "changed",
+      "observed_at": "2026-12-11T22:57:31.366379+01:00",
+      "day": "2026-12-11",
+      "snapshot_id": "feed:d3d5f454eb516430e73b967cdd2b3d37c4af814d01e8e7fc7e92f74b42fa203a",
+      "changed_fields": [
+        "description",
+        "original_source",
+        "publication",
+        "rss_present",
+        "source_status",
+        "sources",
+        "status"
+      ],
+      "report_required": true,
+      "reported_at": null,
+      "receipt_id": null,
+      "current_status": "ted_only",
+      "first_seen": "2026-11-12T05:53:42Z",
+      "last_seen": "2026-12-11T22:57:31.366379+01:00",
+      "after": {
+        "key": "ov:a46776ba-82d2-47e8-83b6-cd54341f8608:LOT-0001",
+        "notice_id": "a46776ba-82d2-47e8-83b6-cd54341f8608",
+        "lot_id": "LOT-0001",
+        "rss_guid": "ov:a46776ba-82d2-47e8-83b6-cd54341f8608:LOT-0001",
+        "title": "VE01_Totalunternehmer/ Totalübernehmer-Leistung Planung und Bau Neubau Modulgebäude",
+        "rating": "Prüfen",
+        "buyer": "Kreisverwaltung Dithmarschen - Der Landrat -",
+        "location": "DEF05",
+        "procedure_id": "146707aa-c4d9-4818-a062-c9233fe94a00",
+        "deadline": "2026-12-11T10:00:00+01:00",
+        "publication": "Wed, 11 Nov 2026 00:00:00 +0000",
+        "original_source": "https://ted.europa.eu/de/notice/-/detail/783708-2026",
+        "sources": [
+          "https://ted.europa.eu/de/notice/-/detail/783708-2026"
+        ],
+        "status": "ted_only",
+        "version": "01",
+        "source_status": "Abgelaufen",
+        "corrects": [],
+        "rss_present": false
+      }
+    }
+  ],
   "counts": {
-    "daily_events": 11,
-    "pending_events": 0,
+    "daily_events": 13,
+    "pending_events": 1,
     "captured_entities": 277,
     "seen_events": 312,
     "new_rss_entries": 8,
