@@ -39681,7 +39681,9 @@
       },
       "report_required": true,
       "reported_at": null,
-      "receipt_id": null
+      "receipt_id": null,
+      "seen_at": "2026-12-11T12:11:20.150Z",
+      "seen_id": "radar-web:0c5e3880-6679-4a21-9144-5142f2602d18"
     },
     {
       "id": "f42becda761f5985c5bb6c6f0fb04d0f7473fcfd08d7240af33f8f17301ce8cd",
@@ -39742,7 +39744,9 @@
       },
       "report_required": true,
       "reported_at": null,
-      "receipt_id": null
+      "receipt_id": null,
+      "seen_at": "2026-12-11T12:11:20.150Z",
+      "seen_id": "radar-web:0c5e3880-6679-4a21-9144-5142f2602d18"
     },
     {
       "id": "f877ee8e550bd6c5e3bf4e18a1a8c9abf8ee7c3232be938851588ca1a2ccda00",
@@ -39808,7 +39812,9 @@
       },
       "report_required": true,
       "reported_at": null,
-      "receipt_id": null
+      "receipt_id": null,
+      "seen_at": "2026-12-11T12:11:20.150Z",
+      "seen_id": "radar-web:0c5e3880-6679-4a21-9144-5142f2602d18"
     },
     {
       "id": "ac225a49c5896a4bc8504a0ce3fc6d4d1c58b96701b99135da75f393f6ce1648",
@@ -39874,7 +39880,9 @@
       },
       "report_required": true,
       "reported_at": null,
-      "receipt_id": null
+      "receipt_id": null,
+      "seen_at": "2026-12-11T12:11:20.150Z",
+      "seen_id": "radar-web:0c5e3880-6679-4a21-9144-5142f2602d18"
     },
     {
       "id": "0b9356b5fb0e80df2fe82c88a1095095d7c5f109ff0c80adb4d932c41165c2f9",
@@ -39940,7 +39948,9 @@
       },
       "report_required": true,
       "reported_at": null,
-      "receipt_id": null
+      "receipt_id": null,
+      "seen_at": "2026-12-11T12:11:20.150Z",
+      "seen_id": "radar-web:0c5e3880-6679-4a21-9144-5142f2602d18"
     },
     {
       "id": "3496778eda5cd5f9a74b80e8f47217d57ea32b13acaa8cb759bde998e4221902",
@@ -40298,7 +40308,9 @@
       },
       "report_required": true,
       "reported_at": null,
-      "receipt_id": null
+      "receipt_id": null,
+      "seen_at": "2026-12-11T12:11:20.150Z",
+      "seen_id": "radar-web:0c5e3880-6679-4a21-9144-5142f2602d18"
     },
     {
       "id": "94835e4c01e84c2e08252857074e808393f808a1fea57097099cca7b8a15c2e0",
@@ -40353,7 +40365,9 @@
       },
       "report_required": true,
       "reported_at": null,
-      "receipt_id": null
+      "receipt_id": null,
+      "seen_at": "2026-12-11T12:11:20.150Z",
+      "seen_id": "radar-web:0c5e3880-6679-4a21-9144-5142f2602d18"
     },
     {
       "id": "982606c43d91b967e7a739b05d7b2fe8e4dd2cf956e49cf57f237e7da11c0261",
@@ -40409,7 +40423,9 @@
       },
       "report_required": true,
       "reported_at": null,
-      "receipt_id": null
+      "receipt_id": null,
+      "seen_at": "2026-12-11T12:11:20.150Z",
+      "seen_id": "radar-web:0c5e3880-6679-4a21-9144-5142f2602d18"
     },
     {
       "id": "53f4ca395db83ccae1cbfd70a41c3fc4d298ef45c00975e4d299b415f06bf4b1",
@@ -40471,7 +40487,9 @@
       },
       "report_required": true,
       "reported_at": null,
-      "receipt_id": null
+      "receipt_id": null,
+      "seen_at": "2026-12-11T12:11:20.150Z",
+      "seen_id": "radar-web:0c5e3880-6679-4a21-9144-5142f2602d18"
     },
     {
       "id": "b603d59809705c761bc7bd160d46b03ab9665dd9b6cfc75fafd7db22f37860be",
@@ -40526,7 +40544,9 @@
       },
       "report_required": true,
       "reported_at": null,
-      "receipt_id": null
+      "receipt_id": null,
+      "seen_at": "2026-12-11T12:11:20.150Z",
+      "seen_id": "radar-web:0c5e3880-6679-4a21-9144-5142f2602d18"
     },
     {
       "id": "353029f15598f7f674d363cb99bba452a1d309e8a135dd52054b6fee5985dec9",
@@ -40580,7 +40600,9 @@
       },
       "report_required": true,
       "reported_at": null,
-      "receipt_id": null
+      "receipt_id": null,
+      "seen_at": "2026-12-11T12:11:20.150Z",
+      "seen_id": "radar-web:0c5e3880-6679-4a21-9144-5142f2602d18"
     },
     {
       "id": "466579386dc739a1cd5767754578f2f91b660dab83b880394e1651b50ba4fcee",
@@ -40634,7 +40656,9 @@
       },
       "report_required": true,
       "reported_at": null,
-      "receipt_id": null
+      "receipt_id": null,
+      "seen_at": "2026-12-11T12:11:20.150Z",
+      "seen_id": "radar-web:0c5e3880-6679-4a21-9144-5142f2602d18"
     },
     {
       "id": "46347f195ef39ef3def6b900891d4a4c12d9fb210217077d68d319fd7c1130db",
@@ -40687,7 +40711,9 @@
       },
       "report_required": true,
       "reported_at": null,
-      "receipt_id": null
+      "receipt_id": null,
+      "seen_at": "2026-12-11T12:11:20.150Z",
+      "seen_id": "radar-web:0c5e3880-6679-4a21-9144-5142f2602d18"
     },
     {
       "id": "648c90fde9a9bac297eef35aff79756843611a6e18e00363f6355c8a718cb148",
@@ -40741,7 +40767,9 @@
       },
       "report_required": true,
       "reported_at": null,
-      "receipt_id": null
+      "receipt_id": null,
+      "seen_at": "2026-12-11T12:11:20.150Z",
+      "seen_id": "radar-web:0c5e3880-6679-4a21-9144-5142f2602d18"
     },
     {
       "id": "c6e746e71ecc04f13620114d0d869408e0c70c058d4d2ca779dbd430b5c41bc7",
@@ -40794,7 +40822,9 @@
       },
       "report_required": true,
       "reported_at": null,
-      "receipt_id": null
+      "receipt_id": null,
+      "seen_at": "2026-12-11T12:11:20.150Z",
+      "seen_id": "radar-web:0c5e3880-6679-4a21-9144-5142f2602d18"
     }
   ],
   "snapshots": [
@@ -41709,6 +41739,31 @@
       "actor": "browser:794987322a2866d0849eac9ff81fdfac97dc44f9f8959e57e21bf1ed0c7a55b2",
       "evidence": "radar-web:aa705017-20ee-48bc-bb11-ec40257dc2c7",
       "request_sha256": "925466195d2159a17cfebfb52d5a3de117ab283777835dbc895649a5d006a451"
+    },
+    {
+      "seen_id": "radar-web:0c5e3880-6679-4a21-9144-5142f2602d18",
+      "event_ids": [
+        "0b9356b5fb0e80df2fe82c88a1095095d7c5f109ff0c80adb4d932c41165c2f9",
+        "353029f15598f7f674d363cb99bba452a1d309e8a135dd52054b6fee5985dec9",
+        "46347f195ef39ef3def6b900891d4a4c12d9fb210217077d68d319fd7c1130db",
+        "466579386dc739a1cd5767754578f2f91b660dab83b880394e1651b50ba4fcee",
+        "53f4ca395db83ccae1cbfd70a41c3fc4d298ef45c00975e4d299b415f06bf4b1",
+        "648c90fde9a9bac297eef35aff79756843611a6e18e00363f6355c8a718cb148",
+        "7640477362a6a8578db8f6f110c05874d68bf83914597a909018c9454c12f5ab",
+        "87228553fa3868216a6699b7c9cf9fff80f5dbd8173229495a8f57c71d86d0d8",
+        "94835e4c01e84c2e08252857074e808393f808a1fea57097099cca7b8a15c2e0",
+        "982606c43d91b967e7a739b05d7b2fe8e4dd2cf956e49cf57f237e7da11c0261",
+        "ac225a49c5896a4bc8504a0ce3fc6d4d1c58b96701b99135da75f393f6ce1648",
+        "b603d59809705c761bc7bd160d46b03ab9665dd9b6cfc75fafd7db22f37860be",
+        "c6e746e71ecc04f13620114d0d869408e0c70c058d4d2ca779dbd430b5c41bc7",
+        "f42becda761f5985c5bb6c6f0fb04d0f7473fcfd08d7240af33f8f17301ce8cd",
+        "f877ee8e550bd6c5e3bf4e18a1a8c9abf8ee7c3232be938851588ca1a2ccda00"
+      ],
+      "seen_at": "2026-12-11T12:11:20.150Z",
+      "snapshot_commit": "7545dd83bc8043e79fce9c02a26947c4a1939017",
+      "actor": "browser:794987322a2866d0849eac9ff81fdfac97dc44f9f8959e57e21bf1ed0c7a55b2",
+      "evidence": "radar-web:0c5e3880-6679-4a21-9144-5142f2602d18",
+      "request_sha256": "760de51ed1e8183e0d32404684f1d17060310344d1396cb932d22b5e5d0cbb80"
     }
   ]
 }
