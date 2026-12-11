@@ -54,7 +54,9 @@
         "version": "01",
         "source_status": "competition",
         "corrects": []
-      }
+      },
+      "seen_at": "2026-12-11T12:10:51.767Z",
+      "seen_id": "radar-web:aa705017-20ee-48bc-bb11-ec40257dc2c7"
     },
     {
       "id": "7640477362a6a8578db8f6f110c05874d68bf83914597a909018c9454c12f5ab",
@@ -815,47 +817,6 @@
       }
     },
     {
-      "id": "92a038f3b433044f9728a410fc3947fde4f34eceabdb260f1e9cc7da2dd6a0c2",
-      "key": "ov:7a39f552-515d-4a0a-8c02-fb0b579f07c8:LOT-0001",
-      "kind": "changed",
-      "observed_at": "2026-12-11T05:42:52.341969+01:00",
-      "day": "2026-12-11",
-      "snapshot_id": "feed:7f5fe6b66a357825dbc5264e6f1aa4625cd0bccb65cadf413878e107e430f02e",
-      "changed_fields": [
-        "description",
-        "sources"
-      ],
-      "report_required": true,
-      "reported_at": null,
-      "receipt_id": null,
-      "current_status": "in_feed",
-      "first_seen": "2026-11-15T05:45:49Z",
-      "last_seen": "2026-12-11T05:42:52.341969+01:00",
-      "after": {
-        "key": "ov:7a39f552-515d-4a0a-8c02-fb0b579f07c8:LOT-0001",
-        "notice_id": "7a39f552-515d-4a0a-8c02-fb0b579f07c8",
-        "lot_id": "LOT-0001",
-        "rss_guid": "ov:7a39f552-515d-4a0a-8c02-fb0b579f07c8:LOT-0001",
-        "title": "Umweltbundesamt - Dahlemer Dreieck Liegenschaftsversorgung - Netzersatzanlage - 3121/2026",
-        "rating": "Prüfen",
-        "buyer": "Bundesamt für Bauwesen und Raumordnung, in Vertretung der Bundesanstalt für Immobilienaufgaben",
-        "location": "14195 Berlin DE300",
-        "procedure_id": "8f38724c-7280-4292-aa0f-9f2c6c44173c",
-        "deadline": "2026-12-15T10:00:00+01:00",
-        "publication": "Sat, 14 Nov 2026 14:24:04 +0000",
-        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=7a39f552-515d-4a0a-8c02-fb0b579f07c8&lotId=LOT-0001",
-        "sources": [
-          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=7a39f552-515d-4a0a-8c02-fb0b579f07c8&lotId=LOT-0001",
-          "https://ted.europa.eu/de/notice/-/detail/792964-2026",
-          "https://www.evergabe-online.de/tenderdetails.html?id=906682"
-        ],
-        "status": "in_feed",
-        "version": "01",
-        "source_status": "competition",
-        "corrects": []
-      }
-    },
-    {
       "id": "7640477362a6a8578db8f6f110c05874d68bf83914597a909018c9454c12f5ab",
       "key": "ov:77110a05-b867-4c3b-957f-f203025d6710:LOT-0000",
       "kind": "changed",
@@ -1382,9 +1343,9 @@
   ],
   "counts": {
     "daily_events": 11,
-    "pending_events": 16,
+    "pending_events": 15,
     "captured_entities": 277,
-    "seen_events": 296,
+    "seen_events": 297,
     "new_rss_entries": 8,
     "new_entities": 8,
     "identified_procedures_among_new": 8,

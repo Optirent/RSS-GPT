@@ -40234,7 +40234,9 @@
       },
       "report_required": true,
       "reported_at": null,
-      "receipt_id": null
+      "receipt_id": null,
+      "seen_at": "2026-12-11T12:10:51.767Z",
+      "seen_id": "radar-web:aa705017-20ee-48bc-bb11-ec40257dc2c7"
     },
     {
       "id": "7640477362a6a8578db8f6f110c05874d68bf83914597a909018c9454c12f5ab",
@@ -41696,6 +41698,17 @@
       "actor": "browser:794987322a2866d0849eac9ff81fdfac97dc44f9f8959e57e21bf1ed0c7a55b2",
       "evidence": "radar-web:fe2c84cb-6cc7-4176-8d19-92560b594b39",
       "request_sha256": "de383d749effffb7974a0457fca5ec92df2e7faece41729ff136262a80893a34"
+    },
+    {
+      "seen_id": "radar-web:aa705017-20ee-48bc-bb11-ec40257dc2c7",
+      "event_ids": [
+        "92a038f3b433044f9728a410fc3947fde4f34eceabdb260f1e9cc7da2dd6a0c2"
+      ],
+      "seen_at": "2026-12-11T12:10:51.767Z",
+      "snapshot_commit": "b14f8e556c5c8aadc1d34be32fbc41100d1d7c7a",
+      "actor": "browser:794987322a2866d0849eac9ff81fdfac97dc44f9f8959e57e21bf1ed0c7a55b2",
+      "evidence": "radar-web:aa705017-20ee-48bc-bb11-ec40257dc2c7",
+      "request_sha256": "925466195d2159a17cfebfb52d5a3de117ab283777835dbc895649a5d006a451"
     }
   ]
 }
