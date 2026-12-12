@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-11T22:57:31.366379+01:00",
-  "updated_at_display": "11.12.2026 22:57 CET",
-  "through": "2026-12-10",
-  "ov_target_through": "2026-12-10",
+  "updated_at": "2026-12-12T21:44:01.371599+01:00",
+  "updated_at_display": "12.12.2026 21:44 CET",
+  "through": "2026-12-11",
+  "ov_target_through": "2026-12-11",
   "ov_status": "complete",
   "ov_error": null,
   "service_status": "stale",
   "service_error": "HTTPError: HTTP Error 404: Not Found",
   "ted_status": "complete",
   "ted_error": null,
-  "ted_through": "2026-12-10",
-  "ted_imported": 20,
+  "ted_through": "2026-12-11",
+  "ted_imported": 28,
   "evergabe_status": "complete",
   "evergabe_error": null,
-  "evergabe_through": "2026-12-11T23:01:31.246141+01:00",
+  "evergabe_through": "2026-12-12T21:48:20.968458+01:00",
   "evergabe_notices": 20,
   "evergabe_query_counts": {
     "Containeranlage": 1,
@@ -46,12 +46,12 @@
   },
   "evergabe_duplicates_merged": 5,
   "bootstrap_since": "2026-09-01",
-  "items": 115,
-  "new_items": 8,
-  "new_passend": 1,
-  "new_pruefen": 7,
+  "items": 117,
+  "new_items": 3,
+  "new_passend": 0,
+  "new_pruefen": 3,
   "passend": 4,
-  "pruefen": 111,
+  "pruefen": 113,
   "cross_source_duplicates_merged": 18,
   "sources": [
     "service.bund.de",
@@ -85,6 +85,15 @@
       "sha256": [
         "e6a45e604354117592f6ba0720536032fac6bed6f0b101dc1480bfb4fa123d0c",
         "ccd3dfde11b643ea26b322b58b84d413a3f3b474a377b8f90cd84cadba6a947b"
+      ]
+    },
+    {
+      "period": "2026-12-11",
+      "source_period": "2026-12-11",
+      "notices": 720,
+      "sha256": [
+        "b92424614bb5cedc045634279c6c5c8cdd3a984bab3ca54feece384fd490ee62",
+        "b9a705b41dac1e892156e097f93f28c4c3649ff6ef05f1630e9717febcc8a99b"
       ]
     }
   ],

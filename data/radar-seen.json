@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "day": "2026-12-11",
+  "day": "2026-12-12",
   "seen_guids": [
     "https://www.evergabe-online.de/tenderdetails.html?id=910858",
     "https://www.evergabe-online.de/tenderdetails.html?id=911857",
@@ -71,6 +71,7 @@
     "ov:0cb71780-84e6-44ec-a33d-f8402d1feb9d:LOT-0000",
     "ov:10a1b80a-ad60-4d0d-8e6c-34f2eb3a242a:LOT-0001",
     "ov:17db92d7-1507-498d-8f9f-30537617f33b:LOT-0000",
+    "ov:1a1ca7e6-bccc-4afb-bc48-a53f9f87a091:LOT-0002",
     "ov:1aa87c32-db32-440b-bc68-14cc6b649ae4:LOT-0001",
     "ov:1d44d3e4-4daf-4a90-b648-8bf12e95683a:LOT-0001",
     "ov:1e75c950-5d24-4cb3-8241-b17f2053bf3c:LOT-0001",
@@ -129,6 +130,7 @@
     "ov:2a50eb37-64f6-4385-b27a-f5c2e9237613:LOT-0001",
     "ov:2f850761-a1f1-4974-9f01-9c0370b0379c:LOT-0001",
     "ov:30bbb5ef-a46a-4c39-8264-178b10d753d6:LOT-0001",
+    "ov:3898448a-d9c4-4d85-bb63-4f0cc043ce42:LOT-0001",
     "ov:38d7a957-2ca7-4865-aaed-1f1436846f48:LOT-0000",
     "ov:3a839008-0959-48be-b169-0261a27bec58:LOT-0001",
     "ov:3e78c319-55be-4152-8388-bc844ff04470:LOT-0001",
@@ -250,6 +252,7 @@
     "ov:dc147392-df33-43a8-b301-8cb7a57e9ddb:LOT-0001",
     "ov:dc9b6782-9331-4fd6-b5f5-235583095e6a:LOT-0001",
     "ov:e2c57071-a892-4b16-baee-cef9de039605:LOT-0000",
+    "ov:e399c357-c801-41f1-9f6a-0ab8c7ced0ac:LOT-0000",
     "ov:e409aa08-c4b6-48a8-9f84-bee8445acdb7:LOT-0001",
     "ov:e658a8e4-c64f-4eef-bf68-73a12323bbf6:LOT-0001",
     "ov:e658a8e4-c64f-4eef-bf68-73a12323bbf6:LOT-0002",
@@ -267,13 +270,8 @@
     "ov:ffee114f-ac01-46ab-9aab-30cb8f6320ba:LOT-0000"
   ],
   "new_guids": [
-    "https://www.evergabe-online.de/tenderdetails.html?id=910858",
-    "https://www.evergabe-online.de/tenderdetails.html?id=911857",
-    "https://www.evergabe-online.de/tenderdetails.html?id=912926",
-    "https://www.evergabe-online.de/tenderdetails.html?id=913436",
-    "ov:0c42701b-2702-43f8-89e0-fb7509681bed:LOT-0000",
-    "ov:5a69eb6d-282a-4686-9a63-85bc7e931ea5:LOT-0000",
-    "ov:770d1836-fdec-4b55-89f8-f4653f50fdd3:LOT-0000",
-    "ov:bace5c55-79dc-4f2e-938d-6fbf21888bf5:LOT-0001"
+    "ov:1a1ca7e6-bccc-4afb-bc48-a53f9f87a091:LOT-0002",
+    "ov:3898448a-d9c4-4d85-bb63-4f0cc043ce42:LOT-0001",
+    "ov:e399c357-c801-41f1-9f6a-0ab8c7ced0ac:LOT-0000"
   ]
 }
