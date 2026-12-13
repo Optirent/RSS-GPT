@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "day": "2026-12-12",
+  "day": "2026-12-13",
   "seen_guids": [
     "https://www.evergabe-online.de/tenderdetails.html?id=910858",
     "https://www.evergabe-online.de/tenderdetails.html?id=911857",
@@ -63,6 +63,7 @@
     "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0005",
     "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0006",
     "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0007",
+    "ov:04545ff6-42d4-4484-8a79-6bd2a932e57f:LOT-0001",
     "ov:04eb6b4d-f229-4f8a-91cd-d1233e9703e3:LOT-0000",
     "ov:0702e57e-931f-43b0-88e2-b54f687fafb0:LOT-0001",
     "ov:09899d3b-b735-41fa-9fab-a2f5fae4210c:LOT-0001",
@@ -270,8 +271,6 @@
     "ov:ffee114f-ac01-46ab-9aab-30cb8f6320ba:LOT-0000"
   ],
   "new_guids": [
-    "ov:1a1ca7e6-bccc-4afb-bc48-a53f9f87a091:LOT-0002",
-    "ov:3898448a-d9c4-4d85-bb63-4f0cc043ce42:LOT-0001",
-    "ov:e399c357-c801-41f1-9f6a-0ab8c7ced0ac:LOT-0000"
+    "ov:04545ff6-42d4-4484-8a79-6bd2a932e57f:LOT-0001"
   ]
 }

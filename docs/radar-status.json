@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-12T21:44:01.371599+01:00",
-  "updated_at_display": "12.12.2026 21:44 CET",
-  "through": "2026-12-11",
-  "ov_target_through": "2026-12-11",
+  "updated_at": "2026-12-13T20:55:29.878992+01:00",
+  "updated_at_display": "13.12.2026 20:55 CET",
+  "through": "2026-12-12",
+  "ov_target_through": "2026-12-12",
   "ov_status": "complete",
   "ov_error": null,
   "service_status": "stale",
   "service_error": "HTTPError: HTTP Error 404: Not Found",
   "ted_status": "complete",
   "ted_error": null,
-  "ted_through": "2026-12-11",
-  "ted_imported": 28,
-  "evergabe_status": "complete",
-  "evergabe_error": null,
+  "ted_through": "2026-12-12",
+  "ted_imported": 22,
+  "evergabe_status": "stale",
+  "evergabe_error": "IncompleteEvergabe: Unrecognized HTML notice for e-Vergabe ID 912851",
   "evergabe_through": "2026-12-12T21:48:20.968458+01:00",
   "evergabe_notices": 20,
   "evergabe_query_counts": {
@@ -46,12 +46,12 @@
   },
   "evergabe_duplicates_merged": 5,
   "bootstrap_since": "2026-09-01",
-  "items": 117,
-  "new_items": 3,
+  "items": 118,
+  "new_items": 1,
   "new_passend": 0,
-  "new_pruefen": 3,
+  "new_pruefen": 1,
   "passend": 4,
-  "pruefen": 113,
+  "pruefen": 114,
   "cross_source_duplicates_merged": 18,
   "sources": [
     "service.bund.de",
@@ -60,15 +60,6 @@
     "evergabe-online.de"
   ],
   "imports": [
-    {
-      "period": "2026-12-08",
-      "source_period": "2026-12-08",
-      "notices": 566,
-      "sha256": [
-        "f2493543e31f4a91fd74de718542a927a465a5a026b96b39ba3bd57d8db1bd4b",
-        "322f941019395c0e4ca7b523d79e63215c56bca37d0007fb7b98e4645332b147"
-      ]
-    },
     {
       "period": "2026-12-09",
       "source_period": "2026-12-09",
@@ -94,6 +85,15 @@
       "sha256": [
         "b92424614bb5cedc045634279c6c5c8cdd3a984bab3ca54feece384fd490ee62",
         "b9a705b41dac1e892156e097f93f28c4c3649ff6ef05f1630e9717febcc8a99b"
+      ]
+    },
+    {
+      "period": "2026-12-12",
+      "source_period": "2026-12-12",
+      "notices": 159,
+      "sha256": [
+        "59be13a703a26c5903cec785b5db7e8ba886ac6a2ee7472152c4fde545c23ebf",
+        "988c1870b346afa69d965939067e8cb9e5e7b6f43fd126b11039daf36b9e4819"
       ]
     }
   ],
