@@ -21,6 +21,36 @@ def row(source='öffentlichevergabe.de',lot='LOT-0001'):
     return dict(title='Lieferung Schulcontainer',buyer='Stadt Mainz',deadline='2026-12-01T10:00:00+01:00',deadline_kind='Angebotsfrist',deadline_has_time=True,description='Container',source=source,documents=[],publication='2026-11-01T10:00:00Z',location='Mainz',notice_id='N1',lot_id=lot,url='https://oeffentlichevergabe.de/ui/de/search/details?noticeId=N1&lotId='+lot,status='Aktuell',rating='Passend',reason='',groups=['2'],service_body='Angebotsfrist: 01.12.2026 10:00')
 
 class RadarTests(unittest.TestCase):
+    def test_new_service_feeds_keep_all_configured_terms(self):
+        import configparser, service_feeds
+        from urllib.parse import parse_qs, urlsplit
+        cfg=configparser.ConfigParser();cfg.read('config.ini',encoding='utf-8')
+        old=cfg.get('source001','url').strip('"').split(',')
+        feeds=service_feeds.urls(old)
+        self.assertEqual(len(feeds),25)
+        self.assertEqual([parse_qs(urlsplit(u).query)['q'][0] for u in feeds],
+                         [parse_qs(urlsplit(u).query)['templateQueryString'][0] for u in old])
+        self.assertTrue(all('procedureType%5B27%5D' in u for u in feeds))
+
+    def test_new_service_feed_retains_no_deadline_and_distinct_uids(self):
+        from radar import fetch_service
+        from urllib.parse import quote
+        url='https://service.bund.de/export/tender.rss?q=Containeranlage'
+        base='https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D='
+        feed=('<?xml version="1.0"?><rss xmlns:atom="http://www.w3.org/2005/Atom"><channel>'
+              '<atom:link rel="self" href="'+url+'"/>'
+              +''.join('<item><title>Containeranlage</title><link>'+base+uid+'</link><guid>'+base+uid+'</guid><description/></item>' for uid in ('123','456'))
+              +'</channel></rss>').encode()
+        with patch('radar.request_bytes',return_value=feed):
+            items=fetch_service(url)
+        rows,_=merge_rows([],items,NOW)
+        self.assertEqual(len(rows),2)
+        self.assertEqual({r['status'] for r in rows},{'Status prüfen'})
+        self.assertTrue(all(not r['deadline'] for r in rows))
+        self.assertEqual(len({r['guid'] for r in rows}),2)
+        with patch('radar.request_bytes',return_value=feed.replace(b'q=Containeranlage',b'q=Anders')):
+            with self.assertRaisesRegex(ValueError,'search term'):
+                fetch_service(url)
     def export_pair(self, ids, xml_ids):
         csv_data='noticeIdentifier,noticeVersion,publicationDate\n'+''.join(f'{nid},1,2026-11-05T10:00:00Z\n' for nid in ids)
         bodies=[]

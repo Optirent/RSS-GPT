@@ -20,7 +20,7 @@ import re
 import tempfile
 import time
 import unicodedata
-from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
+from urllib.parse import parse_qs, parse_qsl, urlencode, urlsplit, urlunsplit
 from urllib.request import Request, urlopen
 from urllib.error import URLError
 import xml.etree.ElementTree as ET
@@ -33,6 +33,7 @@ from oeffentlichevergabe import BERLIN, NS, clean, txt, parse_notice, relevance
 from optirent_filter import canonical_key, keep_entry, offer_deadline, source_content
 import radar_history
 import ted
+import service_feeds
 import evergabe
 
 API='https://oeffentlichevergabe.de/api/notice-exports'
@@ -169,22 +170,33 @@ def fetch_service(url):
     body=request_bytes(url)
     # HTML error pages and malformed RSS must not count as a successful empty feed.
     root=ET.fromstring(body)
-    if root.tag.split('}')[-1] not in ('rss','feed'):raise ValueError('Source returned no RSS/Atom feed')
+    if root.tag.split('}')[-1] != 'rss' or root.find('channel') is None:raise ValueError('Source returned no valid RSS channel')
+    self_link=root.find('./channel/{http://www.w3.org/2005/Atom}link[@rel="self"]')
+    requested=parse_qs(urlsplit(url).query).get('q', [])
+    returned=parse_qs(urlsplit(self_link.get('href','') if self_link is not None else '').query).get('q', [])
+    if len(requested)!=1 or returned!=requested:
+        raise ValueError('service.bund.de RSS does not confirm the requested search term')
     parsed=feedparser.parse(body)
-    return [service_row(e) for e in parsed.entries if e.get('link') and external_url(e['link'])]
+    rows=[]
+    for entry in parsed.entries:
+        if not entry.get('link') or not external_url(entry['link']) or not canonical_key({'link':entry['link']}):
+            raise ValueError('service.bund.de RSS entry has no valid identity')
+        rows.append(service_row(entry))
+    return rows
 
 def refresh_service(state, urls, now, previous_feed):
     if not state['service'] and previous_feed.exists():
         for entry in feedparser.parse(previous_feed.read_bytes()).entries:
             if entry.get('link') and 'oeffentlichevergabe.de' not in entry.link:
                 row=service_row(entry);state['service'][canonical_key({'link':row['url']})]=row
-    with ThreadPoolExecutor(max_workers=5) as pool:
+    urls=service_feeds.urls(urls)
+    with ThreadPoolExecutor(max_workers=2) as pool:
         # Propagate any source error. No persistent files have been touched yet.
         results=list(pool.map(fetch_service,urls))
     for rows in results:
         for row in rows:
             state['service'][canonical_key({'link':row['url']})]=row
-    state['service']={key:row for key,row in state['service'].items() if row['deadline'] and dt.datetime.fromisoformat(row['deadline'])>now}
+    state['service']={key:row for key,row in state['service'].items() if not row['deadline'] or dt.datetime.fromisoformat(row['deadline'])>now}
     print(f'service.bund.de: {len(urls)} Feeds gelesen, {len(state["service"])} offene Einträge gespeichert',flush=True)
 
 def ov_rows(state, now):
@@ -231,7 +243,7 @@ def merge_rows(ov, service, now):
     merged=0
     for source in service:
         row=dict(source)
-        if not keep_entry({'title':row['title'],'link':row['url'],'description':row.get('service_body','')},now=now)[0]:continue
+        if row['deadline'] and not keep_entry({'title':row['title'],'link':row['url'],'description':row.get('service_body','')},now=now)[0]:continue
         if signature(row) in blocked and signature(row) not in by_signature:continue
         candidates=by_signature.get(signature(row),[]) if signature(row) else []
         if not candidates:
@@ -244,7 +256,7 @@ def merge_rows(ov, service, now):
             # Preserve the original RSS identity when enriching an existing service.bund item.
             target['guid']=canonical_key({'link':row['url']});merged+=1
         else:
-            row.update(status='Aktuell',rating='Prüfen',reason='Treffer aus den bestehenden service.bund.de-Suchfeeds.',sources=[row['source']],links=[row['url']],guid=canonical_key({'link':row['url']}))
+            row.update(status='Aktuell' if row['deadline'] else 'Status prüfen',rating='Prüfen',reason='Treffer aus service.bund.de; fehlende Fristen und Einzelheiten bitte in der Originalquelle prüfen.' if not row['deadline'] else 'Treffer aus den service.bund.de-Suchfeeds.',sources=[row['source']],links=[row['url']],guid=canonical_key({'link':row['url']}))
             active.append(row)
     active.sort(key=lambda r:(r['rating']!='Passend',r['deadline'] or '9999',r['title']))
     return active,merged
@@ -1086,6 +1098,8 @@ def page_html(status):
             coverage = ('Vollständig bis ' if complete else 'Abruf unvollständig · letzter vollständiger Stand ') + through
         else:
             coverage = 'Abruf vollständig' if complete else 'Abruf unvollständig · letzter verfügbarer Bestand'
+        if prefix == 'service' and status.get('service_status') == 'partial':
+            coverage = '25 Suchfeeds abgerufen · Vollständigkeit und Fristen teilweise nicht belegt'
         sources.append(dict(name=name, complete=complete, coverage=coverage))
     if 'evergabe_status' in status:
         complete = status['evergabe_status'] == 'complete'
@@ -1104,6 +1118,8 @@ def publish(state, rows, status, root, seen_state, history_rows=None):
         warnings.append('öffentlichevergabe.de ist nur bis '+str(status['through'])+' vollständig importiert')
     if status.get('ted_status')=='stale':
         warnings.append('TED ist nur bis '+str(status.get('ted_through') or 'unbekannt')+' vollständig importiert')
+    if status.get('service_status')=='partial':
+        warnings.append('service.bund.de: 25 Suchfeeds abgerufen; Vollständigkeit und Fristen teilweise nicht belegt')
     if status.get('service_status')=='stale':
         warnings.append('service.bund.de konnte nicht aktuell abgerufen werden; letzter verfügbarer Bestand')
     if status.get('evergabe_status') in ('stale', 'partial'):
@@ -1129,6 +1145,7 @@ def publish(state, rows, status, root, seen_state, history_rows=None):
     radar_history.capture(history,observed,status['updated_at'],
                           'feed:'+hashlib.sha256(feed).hexdigest(),
                           {'ov_status':status.get('ov_status'),'through':status.get('through'),
+                           'service_status':status.get('service_status'),'service_feed_count':status.get('service_feed_count'),
                            'ted_status':status.get('ted_status'),'ted_through':status.get('ted_through'),
                            'evergabe_status':status.get('evergabe_status'),'evergabe_through':status.get('evergabe_through'),
                            'rss_entries':len(rows)})
@@ -1229,8 +1246,9 @@ def run(root=Path('.'), bootstrap_cache=None):
             'through':state.get('last_day') or 'nicht verfügbar',
             'ov_target_through':through.isoformat(),'ov_status':'stale' if ov_error else 'complete',
             'ov_error':ov_error,
-            'service_status':'stale' if service_error else 'complete',
+            'service_status':'stale' if service_error else 'partial',
             'service_error':service_error,
+            'service_feed_count':25 if not service_error else 0,
             'ted_status':'stale' if ted_error else 'complete',
             'ted_error':ted_error,'ted_through':(state.get('ted') or {}).get('last_day'),
             'ted_imported':ted_count,
@@ -1254,6 +1272,7 @@ def run(root=Path('.'), bootstrap_cache=None):
                            'evergabe-online.de coverage is a public search snapshot, not an export by publication day']
                            +(['öffentlichevergabe.de import is stale; verified watermark was preserved'] if ov_error else [])
                            +(['service.bund.de import is stale; prior service state was preserved'] if service_error else [])
+                           +(['service.bund.de search feeds were read; no source completeness watermark and some notices lack deadlines'] if not service_error else [])
                            +(['TED import is stale; verified watermark was preserved'] if ted_error else [])}
     publish(state,rows,status,root,seen_state,extras)
     print(json.dumps(status,ensure_ascii=False,indent=2))

@@ -72,6 +72,13 @@ class FilterTests(unittest.TestCase):
         b = item("Schule - Modulbau", link="https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/10/7065368.html")
         self.assertEqual(len(deduplicate_active([a, b], now=NOW)), 2)
 
+    def test_new_service_portal_uses_tender_uid_not_volatile_hash(self):
+        base='https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D='
+        a={'link':base+'123&cHash=abc'}; b={'link':base+'123&cHash=xyz'}; c={'link':base+'456&cHash=abc'}
+        self.assertEqual(canonical_key(a),canonical_key(b))
+        self.assertNotEqual(canonical_key(a),canonical_key(c))
+        self.assertEqual(canonical_key({'link':base+'bad'}),'')
+
     def test_participation_deadline_supported(self):
         x = item("Errichtung Schulcontainer")
         x["description"] = "Teilnahmefrist: <strong>09.11.2026 10:00</strong>"

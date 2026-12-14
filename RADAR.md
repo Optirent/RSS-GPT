@@ -1,5 +1,18 @@
 # OPTIRENT Ausschreibungsradar
 
+## Neue service.bund.de-Suchfeeds
+
+Die [25 Suchfeeds](SERVICE-FEEDS.md) werden aus den unveränderten Suchbegriffen
+und dem RSS-Link des neuen Portals erzeugt; die bisherige OPTIRENT-RSS-Adresse
+bleibt bestehen. Die neue `tenderUid` identifiziert einen Eintrag; der technische
+`cHash` ist kein Bestandteil seiner Identität. Ohne erkennbare Angebotsfrist werden
+Treffer als „Status prüfen“ beibehalten, nicht als sicher offen bewertet.
+Der Feed stellt teilweise keine Beschreibung, Frist oder prüfbare Gesamtzahl bereit.
+Deshalb bedeutet der erfolgreiche Abruf der 25 Feeds keine nachgewiesene vollständige
+Quellenabdeckung; der Quellenstatus bleibt `partial`, die Gesundheitsprüfung meldet
+das als Einschränkung. Bei einem Fehler in einem Feed bleibt der vorherige
+service.bund-Bestand unverändert. Unklare Dubletten mit älteren Links bleiben separat.
+
 ## e-Vergabe des Bundes
 
 Der tägliche Lauf liest die öffentliche [e-Vergabe-Ausschreibungssuche](https://www.evergabe-online.de/search.html)

@@ -71,6 +71,11 @@ def canonical_key(entry):
         return ""
     parts = urlsplit(link)
     path = re.sub(r"/subreport15/", "/subreport/", parts.path, flags=re.IGNORECASE)
+    if (parts.hostname or '').lower() in ('service.bund.de', 'www.service.bund.de') and path == '/ausschreibungen/ausschreibungen-detail':
+        uid = [v for k, v in parse_qsl(parts.query, keep_blank_values=True) if k == 'tx_tenders_tenders[tenderUid]']
+        if len(uid) != 1 or not uid[0].isdigit():
+            return ''
+        return urlunsplit(('https', 'service.bund.de', path, urlencode({'tx_tenders_tenders[tenderUid]':uid[0]}), ''))
     # service.bund identifies notices in the path; other portals often use query IDs.
     query = ""
     if not (parts.hostname or "").lower().endswith("service.bund.de"):

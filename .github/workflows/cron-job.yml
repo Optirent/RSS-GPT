@@ -11,6 +11,7 @@ on:
       - 'check_radar_health.py'
       - 'ted.py'
       - 'evergabe.py'
+      - 'service_feeds.py'
       - 'data/radar-receipts/*.json'
       - 'oeffentlichevergabe.py'
       - 'optirent_filter.py'
