@@ -2,8 +2,11 @@
 from urllib.parse import urlencode
 from ted import terms_from_urls
 
-FEED_BASE = 'https://service.bund.de/export/tender.rss?procedureType%5B0%5D=Auftragsvergabe&procedureType%5B1%5D=Baukonzession&procedureType%5B2%5D=beabsichtigte%20Beschr%C3%A4nkte%20Ausschreibung&procedureType%5B3%5D=Bekanntmachung%20%C3%BCber%20Wettbewerbe&procedureType%5B4%5D=Beschr%C3%A4nkte%20Ausschreibung&procedureType%5B5%5D=Beschr%C3%A4nkte%20Ausschreibung%20mit%20%C3%B6ffentlichem%20Teilnahmewettbewerb&procedureType%5B6%5D=Dienstleistungskonzession&procedureType%5B7%5D=Dynamisches%20Beschaffungssystem&procedureType%5B8%5D=Dynamisches%20elektronisches%20Verfahren&procedureType%5B9%5D=Elektronische%20Auktion&procedureType%5B10%5D=Ergebnisse%20von%20Wettbewerbern&procedureType%5B11%5D=Freih%C3%A4ndige%20Vergabe&procedureType%5B12%5D=Freih%C3%A4ndige%20Vergabe%20mit%20%C3%B6ffentlichem%20Teilnahmewettbewerb&procedureType%5B13%5D=Interessenbekundungsverfahren&procedureType%5B14%5D=Innovationspartnerschaft&procedureType%5B15%5D=Nicht%20Offenes%20Verfahren&procedureType%5B16%5D=Nicht%20Offenes%20Verfahren%20mit%20%C3%B6ffentlichem%20Teilnahmewettbewerb&procedureType%5B17%5D=Offenes%20Verfahren&procedureType%5B18%5D=%C3%96ffentliche%20Ausschreibung&procedureType%5B19%5D=%C3%96ffentlicher%20Teilnahmewettbewerb&procedureType%5B20%5D=Rahmenvereinbarungen&procedureType%5B21%5D=Verhandlungsverfahren&procedureType%5B22%5D=Verhandlungsverfahren%20mit%20%C3%B6ffentlichem%20Teilnahmewettbewerb&procedureType%5B23%5D=Verhandlungsvergabe&procedureType%5B24%5D=Verhandlungsvergabe%20mit%20%C3%B6ffentlichem%20Teilnahmewettbewerb&procedureType%5B25%5D=Vorinformationsverfahren&procedureType%5B26%5D=Wettbewerblicher%20Dialog&procedureType%5B27%5D=Zus%C3%A4tzliche%20Information'
+FEED_BASE = 'https://service.bund.de/export/tender.rss'
 
 
 def urls(configured_urls):
-    return [FEED_BASE + "&" + urlencode({"q": term}) for term in terms_from_urls(configured_urls)]
+    # No procedureType filter: even selecting every offered type excludes
+    # notices with missing or unmapped types in the new service.bund portal.
+    base = FEED_BASE.split('?', 1)[0]
+    return [base + "?" + urlencode({"q": term}) for term in terms_from_urls(configured_urls)]

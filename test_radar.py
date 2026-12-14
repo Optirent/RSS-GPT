@@ -30,7 +30,7 @@ class RadarTests(unittest.TestCase):
         self.assertEqual(len(feeds),25)
         self.assertEqual([parse_qs(urlsplit(u).query)['q'][0] for u in feeds],
                          [parse_qs(urlsplit(u).query)['templateQueryString'][0] for u in old])
-        self.assertTrue(all('procedureType%5B27%5D' in u for u in feeds))
+        self.assertTrue(all(set(parse_qs(urlsplit(u).query)) == {'q'} for u in feeds))
 
     def test_new_service_feed_retains_no_deadline_and_distinct_uids(self):
         from radar import fetch_service

@@ -3,7 +3,9 @@
 ## Neue service.bund.de-Suchfeeds
 
 Die [25 Suchfeeds](SERVICE-FEEDS.md) werden aus den unveränderten Suchbegriffen
-und dem RSS-Link des neuen Portals erzeugt; die bisherige OPTIRENT-RSS-Adresse
+und dem RSS-Link des neuen Portals ohne zusätzliche Verfahrensartfilter erzeugt;
+auch die Auswahl sämtlicher angebotener Verfahrensarten filterte im Test einzelne
+Treffer heraus. Die bisherige OPTIRENT-RSS-Adresse
 bleibt bestehen. Die neue `tenderUid` identifiziert einen Eintrag; der technische
 `cHash` ist kein Bestandteil seiner Identität. Ohne erkennbare Angebotsfrist werden
 Treffer als „Status prüfen“ beibehalten, nicht als sicher offen bewertet.
