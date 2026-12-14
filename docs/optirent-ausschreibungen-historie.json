@@ -41930,7 +41930,9 @@
       },
       "report_required": true,
       "reported_at": null,
-      "receipt_id": null
+      "receipt_id": null,
+      "seen_at": "2026-12-14T07:14:09.498Z",
+      "seen_id": "radar-web:dfd18f35-8a0f-45c0-9aba-249de7dfb8b1"
     }
   ],
   "snapshots": [
@@ -42909,6 +42911,17 @@
       "actor": "browser:794987322a2866d0849eac9ff81fdfac97dc44f9f8959e57e21bf1ed0c7a55b2",
       "evidence": "radar-web:0c5e3880-6679-4a21-9144-5142f2602d18",
       "request_sha256": "760de51ed1e8183e0d32404684f1d17060310344d1396cb932d22b5e5d0cbb80"
+    },
+    {
+      "seen_id": "radar-web:dfd18f35-8a0f-45c0-9aba-249de7dfb8b1",
+      "event_ids": [
+        "294c78ca0418f0457393f36c372022626042f0042c2d5dddbecf0ed7fe76335f"
+      ],
+      "seen_at": "2026-12-14T07:14:09.498Z",
+      "snapshot_commit": "d01ca8718720a36f2b915b8151ffc8997c3510b5",
+      "actor": "browser:794987322a2866d0849eac9ff81fdfac97dc44f9f8959e57e21bf1ed0c7a55b2",
+      "evidence": "radar-web:dfd18f35-8a0f-45c0-9aba-249de7dfb8b1",
+      "request_sha256": "2fcdb46f5bb432e375890e2268a76f685f84a65cb1531bda03a10999d1bcedbe"
     }
   ]
 }

@@ -68,7 +68,9 @@
         "version": "01",
         "source_status": "competition",
         "corrects": []
-      }
+      },
+      "seen_at": "2026-12-14T07:14:09.498Z",
+      "seen_id": "radar-web:dfd18f35-8a0f-45c0-9aba-249de7dfb8b1"
     }
   ],
   "pending_events": [
@@ -681,68 +683,13 @@
         ],
         "rss_present": false
       }
-    },
-    {
-      "id": "294c78ca0418f0457393f36c372022626042f0042c2d5dddbecf0ed7fe76335f",
-      "key": "ov:04545ff6-42d4-4484-8a79-6bd2a932e57f:LOT-0001",
-      "kind": "new",
-      "observed_at": "2026-12-13T20:55:29.878992+01:00",
-      "day": "2026-12-13",
-      "snapshot_id": "feed:e5b5f954dd61a19c2452053e98541b8adf99acc294a653dbd66ca41252f95c5e",
-      "changed_fields": [
-        "buyer",
-        "corrects",
-        "deadline",
-        "description",
-        "key",
-        "location",
-        "lot_id",
-        "notice_id",
-        "original_source",
-        "procedure_id",
-        "publication",
-        "rating",
-        "rss_guid",
-        "source_status",
-        "sources",
-        "status",
-        "title",
-        "version"
-      ],
-      "report_required": true,
-      "reported_at": null,
-      "receipt_id": null,
-      "current_status": "in_feed",
-      "first_seen": "2026-12-13T20:55:29.878992+01:00",
-      "last_seen": "2026-12-13T20:55:29.878992+01:00",
-      "after": {
-        "key": "ov:04545ff6-42d4-4484-8a79-6bd2a932e57f:LOT-0001",
-        "notice_id": "04545ff6-42d4-4484-8a79-6bd2a932e57f",
-        "lot_id": "LOT-0001",
-        "rss_guid": "ov:04545ff6-42d4-4484-8a79-6bd2a932e57f:LOT-0001",
-        "title": "Fliesenarbeiten",
-        "rating": "Prüfen",
-        "buyer": "Kreisausschuss Main-Taunus-Kreis, Hochbau- und Liegenschaftsamt",
-        "location": "65795 Hattersheim DE71A",
-        "procedure_id": "27d7ed34-d66a-4a54-9722-4a09f940f783",
-        "deadline": "2027-01-11T10:00:00+01:00",
-        "publication": "Sat, 12 Dec 2026 22:58:04 +0000",
-        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=04545ff6-42d4-4484-8a79-6bd2a932e57f&lotId=LOT-0001",
-        "sources": [
-          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=04545ff6-42d4-4484-8a79-6bd2a932e57f&lotId=LOT-0001"
-        ],
-        "status": "in_feed",
-        "version": "01",
-        "source_status": "competition",
-        "corrects": []
-      }
     }
   ],
   "counts": {
     "daily_events": 1,
-    "pending_events": 13,
+    "pending_events": 12,
     "captured_entities": 285,
-    "seen_events": 312,
+    "seen_events": 313,
     "new_rss_entries": 1,
     "new_entities": 1,
     "identified_procedures_among_new": 1,
