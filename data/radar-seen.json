@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "day": "2026-12-13",
+  "day": "2026-12-14",
   "seen_guids": [
     "https://www.evergabe-online.de/tenderdetails.html?id=910858",
     "https://www.evergabe-online.de/tenderdetails.html?id=911857",
@@ -131,6 +131,7 @@
     "ov:2a50eb37-64f6-4385-b27a-f5c2e9237613:LOT-0001",
     "ov:2f850761-a1f1-4974-9f01-9c0370b0379c:LOT-0001",
     "ov:30bbb5ef-a46a-4c39-8264-178b10d753d6:LOT-0001",
+    "ov:356ac438-071b-4eda-a21a-a842dd06a434:LOT-0000",
     "ov:3898448a-d9c4-4d85-bb63-4f0cc043ce42:LOT-0001",
     "ov:38d7a957-2ca7-4865-aaed-1f1436846f48:LOT-0000",
     "ov:3a839008-0959-48be-b169-0261a27bec58:LOT-0001",
@@ -239,17 +240,25 @@
     "ov:b51008c9-50b7-45e3-a7bb-b56da622181f:LOT-0000",
     "ov:bace5c55-79dc-4f2e-938d-6fbf21888bf5:LOT-0001",
     "ov:bd6a37bb-94f9-4a31-b137-cc159a88513f:LOT-0001",
+    "ov:c1e667be-264c-40f4-a820-17ad978398c9:LOT-0000",
+    "ov:c3f6a188-2ac6-4fa4-826b-64ede8845d92:LOT-0001",
+    "ov:c3f6a188-2ac6-4fa4-826b-64ede8845d92:LOT-0002",
+    "ov:c3f6a188-2ac6-4fa4-826b-64ede8845d92:LOT-0003",
+    "ov:c3f6a188-2ac6-4fa4-826b-64ede8845d92:LOT-0004",
+    "ov:c3f6a188-2ac6-4fa4-826b-64ede8845d92:LOT-0005",
     "ov:c494ac0a-d13e-471d-8ed2-89b7cd0bdd70:LOT-0000",
     "ov:c9247a7a-ff97-4425-a180-c1505b76e501:LOT-0000",
     "ov:ca59273a-6a20-45ea-9b61-5b3df8915e51:LOT-0001",
     "ov:cb514dd9-bf6b-44f7-ae2e-4e1bf6e7eb85:LOT-0001",
     "ov:cd73016f-857a-4d9f-bfb3-ab7ff7ca56d2:LOT-0001",
+    "ov:ce8bcbd6-e47a-420a-8e22-b4663cd15623:LOT-0000",
     "ov:cea8b49b-14c8-4757-8d90-d11dd96dd15c:LOT-0001",
     "ov:cfe2262a-e06e-4e74-9642-89d5b387422e:LOT-0001",
     "ov:d3e30040-e58c-4492-8821-370c58a7cf6a:LOT-0000",
     "ov:d519e908-7fb3-47b6-ad7d-31ed63cb44e5:LOT-0000",
     "ov:d6537b6c-23ed-4508-b94e-2dc79e65ab8e:LOT-0001",
     "ov:db5e7c90-b3ec-4379-8cd9-11fa284775e1:LOT-0001",
+    "ov:dc00f974-00a8-430b-bdfc-b27b4961988b:LOT-0000",
     "ov:dc147392-df33-43a8-b301-8cb7a57e9ddb:LOT-0001",
     "ov:dc9b6782-9331-4fd6-b5f5-235583095e6a:LOT-0001",
     "ov:e2c57071-a892-4b16-baee-cef9de039605:LOT-0000",
@@ -271,6 +280,14 @@
     "ov:ffee114f-ac01-46ab-9aab-30cb8f6320ba:LOT-0000"
   ],
   "new_guids": [
-    "ov:04545ff6-42d4-4484-8a79-6bd2a932e57f:LOT-0001"
+    "ov:356ac438-071b-4eda-a21a-a842dd06a434:LOT-0000",
+    "ov:c1e667be-264c-40f4-a820-17ad978398c9:LOT-0000",
+    "ov:c3f6a188-2ac6-4fa4-826b-64ede8845d92:LOT-0001",
+    "ov:c3f6a188-2ac6-4fa4-826b-64ede8845d92:LOT-0002",
+    "ov:c3f6a188-2ac6-4fa4-826b-64ede8845d92:LOT-0003",
+    "ov:c3f6a188-2ac6-4fa4-826b-64ede8845d92:LOT-0004",
+    "ov:c3f6a188-2ac6-4fa4-826b-64ede8845d92:LOT-0005",
+    "ov:ce8bcbd6-e47a-420a-8e22-b4663cd15623:LOT-0000",
+    "ov:dc00f974-00a8-430b-bdfc-b27b4961988b:LOT-0000"
   ]
 }
