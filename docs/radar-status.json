@@ -1,21 +1,22 @@
 {
-  "updated_at": "2026-12-14T08:28:42.277493+01:00",
-  "updated_at_display": "14.12.2026 08:28 CET",
+  "updated_at": "2026-12-14T11:21:25.975790+01:00",
+  "updated_at_display": "14.12.2026 11:21 CET",
   "through": "2026-12-13",
   "ov_target_through": "2026-12-13",
   "ov_status": "complete",
   "ov_error": null,
-  "service_status": "stale",
-  "service_error": "HTTPError: HTTP Error 404: Not Found",
+  "service_status": "partial",
+  "service_error": null,
+  "service_feed_count": 25,
   "ted_status": "complete",
   "ted_error": null,
   "ted_through": "2026-12-13",
-  "ted_imported": 15,
+  "ted_imported": 8,
   "evergabe_status": "complete",
   "evergabe_error": null,
-  "evergabe_through": "2026-12-14T08:32:24.117022+01:00",
-  "evergabe_notices": 22,
-  "evergabe_attempted_at": "2026-12-14T08:32:24.117022+01:00",
+  "evergabe_through": "2026-12-14T11:24:31.075048+01:00",
+  "evergabe_notices": 21,
+  "evergabe_attempted_at": "2026-12-14T11:24:31.075048+01:00",
   "evergabe_pending_details": {},
   "evergabe_query_counts": {
     "Containeranlage": 1,
@@ -43,18 +44,18 @@
     "Modulbauten": 0,
     "Modulgebäude": 0,
     "mobile Raumeinheiten": 0,
-    "Container": 21,
+    "Container": 20,
     "CPV 44211100": 3
   },
   "evergabe_duplicates_merged": 5,
   "bootstrap_since": "2026-09-01",
-  "items": 127,
-  "new_items": 9,
+  "items": 165,
+  "new_items": 62,
   "new_passend": 5,
-  "new_pruefen": 4,
+  "new_pruefen": 57,
   "passend": 9,
-  "pruefen": 118,
-  "cross_source_duplicates_merged": 18,
+  "pruefen": 156,
+  "cross_source_duplicates_merged": 17,
   "sources": [
     "service.bund.de",
     "öffentlichevergabe.de",
@@ -62,15 +63,6 @@
     "evergabe-online.de"
   ],
   "imports": [
-    {
-      "period": "2026-12-10",
-      "source_period": "2026-12-10",
-      "notices": 719,
-      "sha256": [
-        "e6a45e604354117592f6ba0720536032fac6bed6f0b101dc1480bfb4fa123d0c",
-        "ccd3dfde11b643ea26b322b58b84d413a3f3b474a377b8f90cd84cadba6a947b"
-      ]
-    },
     {
       "period": "2026-12-11",
       "source_period": "2026-12-11",
@@ -104,6 +96,6 @@
     "Uncertain cross-source duplicates remain separate",
     "Not all withdrawal notices carry explicit lot outcomes",
     "evergabe-online.de coverage is a public search snapshot, not an export by publication day",
-    "service.bund.de import is stale; prior service state was preserved"
+    "service.bund.de search feeds were read; no source completeness watermark and some notices lack deadlines"
   ]
 }
