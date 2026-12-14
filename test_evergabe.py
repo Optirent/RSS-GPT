@@ -1,6 +1,6 @@
 from datetime import datetime
 import unittest
-from unittest.mock import Mock
+from unittest.mock import Mock, patch
 
 import evergabe
 import radar
@@ -31,6 +31,42 @@ def detail(contents, date='10.12.2026 (letzte Änderung am 11.12.2026)'):
 
 
 class EvergabeTests(unittest.TestCase):
+    def test_partial_detail_preserves_old_row_and_retries_until_recovered(self):
+        fields = ['Lieferung Sanitärcontainer, Los 02', 'R', 'Stadt', 'Ort', 'National', '', '']
+        old, = evergabe.describe('10', fields, ['Container'], detail('<div class="nat-form"></div>'))
+        previous = {'through':'2026-12-12T21:48:00+01:00', 'rows':{old['guid']:old}}
+        portal = Mock()
+        portal.get.side_effect = lambda path: ('<html>invalid</html>', '') if 'id=10' in path else (detail('<div class="nat-form"></div>'), '')
+        with patch('evergabe.search',return_value={'10':fields,'20':fields}):
+            partial = evergabe.refresh([],portal,previous)
+        self.assertEqual(partial['through'],previous['through'])
+        self.assertEqual(partial['rows'][old['guid']],old)
+        self.assertIn('20', {row['portal_id'] for row in partial['rows'].values()})
+        self.assertEqual(set(partial['pending_details']),{'10'})
+        self.assertIn('10',partial['pending_details']['10']['error'])
+        portal.get.side_effect = None
+        portal.get.return_value = (detail('<div class="nat-form"></div>'), '')
+        with patch('evergabe.search',return_value={}):
+            recovered = evergabe.refresh([],portal,partial)
+        self.assertEqual(recovered['pending_details'],{})
+        self.assertIn('10',{row['portal_id'] for row in recovered['rows'].values()})
+        self.assertNotEqual(recovered['through'],previous['through'])
+
+    def test_search_failure_remains_fatal_and_preserves_input(self):
+        previous={'through':'2026-12-12T21:48:00+01:00','rows':{}}
+        with patch('evergabe.search',side_effect=evergabe.IncompleteEvergabe('bad search')):
+            with self.assertRaisesRegex(evergabe.IncompleteEvergabe,'bad search'):
+                evergabe.refresh([],Mock(),previous)
+        self.assertEqual(previous,{'through':'2026-12-12T21:48:00+01:00','rows':{}})
+
+    def test_global_detail_failure_is_not_mistaken_for_one_bad_notice(self):
+        portal=Mock()
+        portal.get.side_effect=evergabe.IncompleteEvergabe('Public search timed out before it could be verified')
+        fields=['Container', 'R', 'Stadt', 'Ort', 'National', '', '']
+        with patch('evergabe.search',return_value={'10':fields}):
+            with self.assertRaisesRegex(evergabe.IncompleteEvergabe,'timed out'):
+                evergabe.refresh([],portal)
+
     def test_public_page_validation_and_pagination(self):
         portal = Mock()
         portal.get.side_effect = [(search_page(rows_table(1,1,2,['10'])), evergabe.BASE + '/search.html?0'),

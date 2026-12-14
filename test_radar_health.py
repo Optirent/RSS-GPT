@@ -15,6 +15,8 @@ class RadarHealthTests(unittest.TestCase):
         self.assertTrue(any('öffentlichevergabe' in issue for issue in problems(status, now)))
         status['service_status'] = 'stale'
         self.assertTrue(any('service.bund.de' in issue for issue in problems(status, now)))
+        status.update(evergabe_status='partial', evergabe_through=now.isoformat())
+        self.assertTrue(any('evergabe-online.de' in issue for issue in problems(status, now)))
 
     def test_old_or_invalid_snapshot_is_rejected(self):
         now = dt.datetime.fromisoformat('2026-12-03T08:00:00+01:00')

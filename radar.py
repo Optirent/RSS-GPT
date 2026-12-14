@@ -1091,7 +1091,9 @@ def page_html(status):
         complete = status['evergabe_status'] == 'complete'
         last = status.get('evergabe_through')
         observed = dt.datetime.fromisoformat(last).astimezone(BERLIN).strftime('%d.%m.%Y %H:%M %Z') if last else 'unbekannt'
-        coverage = ('Portalbestand geprüft am ' if complete else 'Abruf unvollständig · letzter erfolgreicher Abruf ') + observed
+        coverage = ('Portalbestand geprüft am ' if complete else 'Abruf unvollständig · letzter vollständiger Abruf ') + observed
+        if status['evergabe_status'] == 'partial':
+            coverage += ' · einzelne Bekanntmachungen werden erneut geprüft'
         sources.append(dict(name=evergabe.SOURCE, complete=complete, coverage=coverage, error=status.get('evergabe_error')))
     return PAGE.render(updated_at=status['updated_at'], updated_at_display=status['updated_at_display'],
                        sources=sources).encode('utf-8')
@@ -1104,7 +1106,7 @@ def publish(state, rows, status, root, seen_state, history_rows=None):
         warnings.append('TED ist nur bis '+str(status.get('ted_through') or 'unbekannt')+' vollständig importiert')
     if status.get('service_status')=='stale':
         warnings.append('service.bund.de konnte nicht aktuell abgerufen werden; letzter verfügbarer Bestand')
-    if status.get('evergabe_status')=='stale':
+    if status.get('evergabe_status') in ('stale', 'partial'):
         warnings.append('evergabe-online.de: letzter erfolgreicher Abruf ' + (status.get('evergabe_through') or 'unbekannt'))
     source_warning=('ACHTUNG: '+'. '.join(warnings)+'.' if warnings else '')
     payloads={'docs/optirent-ausschreibungen.xml':rss_bytes(rows,dt.datetime.fromisoformat(status['updated_at']),source_warning),
@@ -1202,7 +1204,7 @@ def run(root=Path('.'), bootstrap_cache=None):
         extras.append(parsed)
     ev_error = None
     try:
-        state['evergabe'] = evergabe.refresh(ted.terms_from_urls(urls))
+        state['evergabe'] = evergabe.refresh(ted.terms_from_urls(urls), previous=state.get('evergabe'))
     except (URLError, TimeoutError, ValueError) as exc:
         ev_error = f'{type(exc).__name__}: {exc}'
         print(f'WARNUNG: evergabe-online.de unvollständig: {ev_error}; letzter Stand bleibt erhalten.',flush=True)
@@ -1232,8 +1234,11 @@ def run(root=Path('.'), bootstrap_cache=None):
             'ted_status':'stale' if ted_error else 'complete',
             'ted_error':ted_error,'ted_through':(state.get('ted') or {}).get('last_day'),
             'ted_imported':ted_count,
-            'evergabe_status':'stale' if ev_error else 'complete','evergabe_error':ev_error,
+            'evergabe_status':'stale' if ev_error else ('partial' if ev_state.get('pending_details') else 'complete'),
+            'evergabe_error':ev_error or ('Einzelne Bekanntmachungen konnten nicht gelesen werden; erneute Prüfung ausstehend' if ev_state.get('pending_details') else None),
             'evergabe_through':ev_state.get('through'),'evergabe_notices':ev_state.get('notices'),
+            'evergabe_attempted_at':ev_state.get('attempted_at'),
+            'evergabe_pending_details':{key:value['error'] for key,value in ev_state.get('pending_details', {}).items()},
             'evergabe_query_counts':ev_state.get('query_counts'),'evergabe_duplicates_merged':ev_merged,
             'bootstrap_since':'2026-09-01','items':len(rows),
             'new_items':sum(r['guid'] in today_new for r in rows),

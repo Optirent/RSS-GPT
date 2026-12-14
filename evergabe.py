@@ -278,8 +278,9 @@ def describe(identifier, fields, matches, body):
     return rows
 
 
-def refresh(terms, portal=None):
+def refresh(terms, portal=None, previous=None):
     portal = portal or PublicPortal()
+    previous = previous or {}
     queries = [({'searchString': term}, term) for term in [*terms, 'Container']]
     queries.append(({'cpv': CPV}, 'CPV 44211100'))
     hits, matches, counts = {}, defaultdict(list), {}
@@ -293,16 +294,47 @@ def refresh(terms, portal=None):
             matches[identifier].append(label)
     if len(hits) > 180:
         raise IncompleteEvergabe('Too many e-Vergabe details for one bounded run')
-    rows = {}
+    # Retry unresolved notices even if they disappeared from the latest search.
+    for identifier, pending in previous.get('pending_details', {}).items():
+        if identifier not in hits:
+            hits[identifier] = pending['fields']
+            matches[identifier] = pending['matches']
+    if len(hits) > 180:
+        raise IncompleteEvergabe('Too many e-Vergabe details including retries')
+    rows, pending_details = {}, {}
     for identifier, fields in hits.items():
-        body, _ = portal.get('/tenderdetails.html?id=' + identifier)
-        for row in describe(identifier, fields, matches[identifier], body):
+        detail_error = None
+        try:
+            body, _ = portal.get('/tenderdetails.html?id=' + identifier)
+        except IncompleteEvergabe as exc:
+            if not isinstance(exc.__cause__, HTTPError) or exc.__cause__.code not in (404, 410):
+                raise
+            detail_error = f'Unavailable e-Vergabe ID {identifier}: HTTP {exc.__cause__.code}'
+        if detail_error is None:
+            try:
+                parsed = describe(identifier, fields, matches[identifier], body)
+            except IncompleteEvergabe as exc:
+                detail_error = str(exc)
+        if detail_error:
+            pending_details[identifier] = dict(fields=fields, matches=list(matches[identifier]), error=detail_error)
+            print(f'WARNUNG: e-Vergabe ID {identifier} wird erneut geprüft: {detail_error}', flush=True)
+            continue
+        for row in parsed:
             current = rows.get(row['guid'])
             if current and current['version'] == row['version']:
                 raise IncompleteEvergabe(f'Ambiguous e-Vergabe notice identity {row["guid"]}')
             if not current or int(row['version']) > int(current['version']):
                 rows[row['guid']] = row
-    return {'through': datetime.now(BERLIN).isoformat(), 'query_counts': counts, 'notices': len(hits), 'rows': rows}
+    # Preserve previously known lots of failed notices, including all their IDs.
+    for key, row in previous.get('rows', {}).items():
+        if row.get('portal_id') in pending_details:
+            if key in rows and rows[key] != row:
+                raise IncompleteEvergabe(f'Conflicting retained e-Vergabe identity {key}')
+            rows[key] = row
+    attempted_at = datetime.now(BERLIN).isoformat()
+    return {'through': previous.get('through') if pending_details else attempted_at,
+            'attempted_at': attempted_at, 'query_counts': counts, 'notices': len(hits),
+            'pending_details': pending_details, 'rows': rows}
 
 
 def matching_keys(row, references):

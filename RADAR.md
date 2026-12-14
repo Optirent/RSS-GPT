@@ -13,6 +13,16 @@ Bei einem HTTP-Fehler, fehlenden Seiten oder unerwarteten Feldern bleibt der
 letzte vollständige Abruf gespeichert. Der Status weist Abrufzeit, Fehler,
 Trefferzahl je Suche und zusammengeführte Dubletten aus.
 
+Einzelne unlesbare Detailbekanntmachungen sowie konkret nicht vorhandene
+Detailseiten (HTTP 404/410) werden unter ihrer Portal-ID einschließlich
+Fehler und Suchtrefferdaten zur Wiederholung gespeichert. Ihre zuletzt
+bekannten Lose bleiben erhalten; andere lesbare Treffer werden übernommen.
+Der Status lautet `partial`, solange Einzelfehler offen sind; der Zeitpunkt
+des letzten vollständig geprüften Bestands bleibt unverändert. Auch wenn ein
+offener Eintrag nicht mehr in der Suche erscheint, wird sein Detail erneut
+geprüft. Fehler der Suche, globale Zugriffsfehler, Zeitüberschreitungen und
+mehrdeutige Identitäten stoppen weiterhin den gesamten Quellenimport.
+
 `evergabe_through` ist der Zeitpunkt der letzten vollständigen Suche im Portal,
 dessen sichtbarer Bestand vorwiegend laufende Verfahren und Vorinformationen
 enthält. Zugriff auf Vergabeunterlagen, geschützte Bereiche und systematischer
