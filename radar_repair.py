@@ -49,7 +49,11 @@ def load_export(root, cache=None, save=None, sleep=time.sleep):
             if not isinstance(items, list):
                 raise radar.IncompleteService('not a result list')
             for item in items:
-                row = radar.service_json_row(item, term)
+                try:
+                    row = radar.service_json_row(item, term)
+                except radar.IncompleteService as exc:
+                    errors.append(f'{term}: Eintrag {item.get("externalId") if isinstance(item, dict) else "?"}: {exc}')
+                    continue
                 key = canonical_key({'link': row['url']})
                 if key in found:
                     found[key]['groups'] = sorted(set(found[key]['groups']) | {term})

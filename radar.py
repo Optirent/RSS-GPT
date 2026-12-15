@@ -260,11 +260,19 @@ def fetch_service_json(term, url):
         raise IncompleteService(f'service.bund.de returned no JSON for "{term}"') from exc
     if not isinstance(data,list):
         raise IncompleteService(f'service.bund.de JSON for "{term}" is not a result list')
-    rows={}
+    rows,errors={},[]
     for item in data:
-        row=service_json_row(item,term)
+        try:
+            row=service_json_row(item,term)
+        except IncompleteService as exc:
+            # One unreadable entry must not discard the whole search.
+            ident=item.get('externalId') if isinstance(item,dict) else None
+            errors.append(f'{term}: Eintrag {ident or "ohne ID"}: {exc}')
+            continue
         rows[canonical_key({'link':row['url']})]=row
-    return rows
+    if data and not rows:
+        raise IncompleteService(f'No readable entry in service.bund.de JSON for "{term}"')
+    return rows,errors
 
 def refresh_service(state, urls, now, previous_feed, sleep=time.sleep):
     """Read all 25 searches; a failed search keeps its previously known rows.
@@ -281,10 +289,11 @@ def refresh_service(state, urls, now, previous_feed, sleep=time.sleep):
         if index:
             sleep(service_feeds.CRAWL_DELAY)
         try:
-            rows=fetch_service_json(term,url)
+            rows,entry_errors=fetch_service_json(term,url)
         except (IncompleteService, URLError, TimeoutError, OSError) as exc:
             errors.append(f'{term}: {type(exc).__name__}: {exc}')
             continue
+        errors.extend(entry_errors)
         ok_terms.append(term)
         for key,row in rows.items():
             if key in found:

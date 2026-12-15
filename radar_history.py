@@ -46,8 +46,9 @@ PLACEHOLDERS = {'unbekannt', 'keine frist angegeben – prüfen', 'keine frist a
 # defective value is a technical correction, not a new business event.
 CORRECTABLE = {'buyer', 'location', 'deadline', 'procedure_id', 'publication', 'source_status',
                'external_id', 'cpv', 'rss_present'}
-# Text derived from the fields above; a change alone is no business event.
-SECONDARY = {'description'}
+# Derived text and link metadata; a change alone is no business event. The record
+# is updated silently (the key and the tender itself stay the same).
+SECONDARY = {'description', 'rss_guid', 'sources', 'original_source'}
 
 
 def valid(value):

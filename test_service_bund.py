@@ -161,6 +161,17 @@ class ServiceRefreshTests(unittest.TestCase):
         self.assertEqual(state['service_meta']['last_complete'], NOW.isoformat())
         self.assertEqual(state['service'][KEY]['groups'], ['Modulbau', 'Raumcontainer'])
 
+    def test_one_unreadable_entry_is_skipped_and_marks_partial(self):
+        state = {'service': {}}
+        body = json.dumps([REINRAUM, item(detailUrl='https://example.test/fremd', externalId='BAD')]).encode()
+        with patch('radar.request_bytes', return_value=body):
+            radar.refresh_service(state, self.urls(), NOW, Path('none'), sleep=lambda s: None)
+        self.assertEqual(set(state['service']), {KEY})
+        self.assertFalse(state['service_meta']['complete'])
+        self.assertEqual(state['service_meta']['queries_ok'], 2)
+        self.assertTrue(any('BAD' in e for e in state['service_meta']['errors']))
+        self.assertNotIn('last_complete', state['service_meta'])
+
     def test_total_failure_raises_and_preserves_state(self):
         state = {'service': {'k': {'groups': ['Raumcontainer']}}}
         before = copy.deepcopy(state)
