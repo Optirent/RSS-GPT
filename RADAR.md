@@ -12,7 +12,9 @@ Treffer als „Status prüfen“ beibehalten, nicht als sicher offen bewertet.
 Der Feed stellt teilweise keine Beschreibung, Frist oder prüfbare Gesamtzahl bereit.
 Deshalb bedeutet der erfolgreiche Abruf der 25 Feeds keine nachgewiesene vollständige
 Quellenabdeckung; der Quellenstatus bleibt `partial`, die Gesundheitsprüfung meldet
-das als Einschränkung. Bei einem Fehler in einem Feed bleibt der vorherige
+das als GitHub-Warnung. Nur wenn alle 25 Feeds ohne Abruffehler gelesen wurden,
+zählt diese inhaltliche Einschränkung nicht als technischer Workflow-Fehler.
+Bei einem Fehler in einem Feed bleibt der vorherige
 service.bund-Bestand unverändert. Unklare Dubletten mit älteren Links bleiben separat.
 
 ## e-Vergabe des Bundes

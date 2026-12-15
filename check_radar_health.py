@@ -9,7 +9,10 @@ def problems(status, now):
     today = now.astimezone(ZoneInfo('Europe/Berlin')).date()
     target = today - dt.timedelta(days=1)
     errors = []
-    if status.get('service_status') != 'complete':
+    service_read = (status.get('service_status') == 'partial'
+                    and status.get('service_feed_count') == 25
+                    and status.get('service_error') is None)
+    if status.get('service_status') != 'complete' and not service_read:
         errors.append('service.bund.de: status is not complete')
     try:
         updated = dt.datetime.fromisoformat(status['updated_at'])
@@ -45,4 +48,8 @@ if __name__ == '__main__':
     failures = problems(data, dt.datetime.now(dt.timezone.utc))
     if failures:
         raise SystemExit('\n'.join(failures))
-    print('Radar snapshot and source watermarks are current.')
+    if data.get('service_status') == 'partial':
+        print('::warning::service.bund.de: 25 Suchfeeds abgerufen; Vollständigkeit und Fristen teilweise nicht belegt.')
+        print('Abruf technisch erfolgreich; service.bund.de bleibt inhaltlich eingeschränkt (partial).')
+    else:
+        print('Radar snapshot and source watermarks are current.')
