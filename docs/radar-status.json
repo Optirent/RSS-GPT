@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-14T23:37:41.760419+01:00",
-  "updated_at_display": "14.12.2026 23:37 CET",
-  "through": "2026-12-13",
-  "ov_target_through": "2026-12-13",
+  "updated_at": "2026-12-15T05:59:07.390740+01:00",
+  "updated_at_display": "15.12.2026 05:59 CET",
+  "through": "2026-12-14",
+  "ov_target_through": "2026-12-14",
   "ov_status": "complete",
   "ov_error": null,
   "service_status": "partial",
@@ -10,13 +10,13 @@
   "service_feed_count": 25,
   "ted_status": "complete",
   "ted_error": null,
-  "ted_through": "2026-12-13",
-  "ted_imported": 8,
+  "ted_through": "2026-12-14",
+  "ted_imported": 20,
   "evergabe_status": "complete",
   "evergabe_error": null,
-  "evergabe_through": "2026-12-14T23:40:43.501103+01:00",
+  "evergabe_through": "2026-12-15T06:02:50.491777+01:00",
   "evergabe_notices": 20,
-  "evergabe_attempted_at": "2026-12-14T23:40:43.501103+01:00",
+  "evergabe_attempted_at": "2026-12-15T06:02:50.491777+01:00",
   "evergabe_pending_details": {},
   "evergabe_query_counts": {
     "Containeranlage": 1,
@@ -47,15 +47,15 @@
     "Container": 19,
     "CPV 44211100": 3
   },
-  "evergabe_duplicates_merged": 5,
+  "evergabe_duplicates_merged": 10,
   "bootstrap_since": "2026-09-01",
   "items": 218,
-  "new_items": 117,
-  "new_passend": 5,
-  "new_pruefen": 112,
+  "new_items": 3,
+  "new_passend": 0,
+  "new_pruefen": 3,
   "passend": 9,
   "pruefen": 209,
-  "cross_source_duplicates_merged": 17,
+  "cross_source_duplicates_merged": 22,
   "sources": [
     "service.bund.de",
     "öffentlichevergabe.de",
@@ -88,6 +88,15 @@
       "sha256": [
         "35880767fd29bee9a2a101068e9eb593a66b52393712475aac674a18a1d1ca24",
         "6f3cd1b3d1ba3405f62aa115ae6a30fa1c190b333b1e2b63217c203e0613fef5"
+      ]
+    },
+    {
+      "period": "2026-12-14",
+      "source_period": "2026-12-14",
+      "notices": 72,
+      "sha256": [
+        "3bf81de4ba5dec2528addb38c6b7d441addab0a3c91adbb92c490484d204c06c",
+        "8f798655f1126dd097cd0f838e4b8a419669e8a16a2d07ca65aaba4b93ec3da8"
       ]
     }
   ],
