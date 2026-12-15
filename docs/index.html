@@ -13,7 +13,7 @@
   header, form { margin-bottom: 1.5rem }
   header ul { padding-left: 1.25rem }
   .warning { color: #86320d }
-  form { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 2fr) minmax(0, 1fr); gap: .75rem }
+  form { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr); gap: .75rem }
   label { display: grid; gap: .25rem; font-weight: 600 }
   input, select, button { font: inherit; color: inherit; background: white; padding: .6rem;
     border: 1px solid #8198a3; border-radius: .35rem; min-width: 0; width: 100%; box-sizing: border-box }
@@ -38,17 +38,17 @@
 <main>
   <header>
     <h1>OPTIRENT Ausschreibungsradar</h1>
-    <p>Datenstand <time id="snapshot" datetime="2026-12-15T05:59:07.390740+01:00">15.12.2026 05:59 CET</time></p>
+    <p>Datenstand <time id="snapshot" datetime="2026-12-15T11:20:15.828823+01:00">15.12.2026 11:20 CET</time></p>
     <p id="stale" class="warning" hidden>Der angezeigte Abrufstand stammt von einem früheren Berliner Kalendertag.</p>
     <ul aria-label="Quellenstatus">
       <li>
         <strong>öffentlichevergabe.de</strong> · Vollständig bis 2026-12-14      </li>
       <li>
         <strong>TED</strong> · Vollständig bis 2026-12-14      </li>
-      <li class="warning">
-        <strong>service.bund.de</strong> · 25 Suchfeeds abgerufen · Vollständigkeit und Fristen teilweise nicht belegt      </li>
       <li>
-        <strong>evergabe-online.de</strong> · Portalbestand geprüft am 15.12.2026 06:02 CET      </li>
+        <strong>service.bund.de</strong> · Abruf vollständig · 43 Bekanntmachungen ohne Angebotsfrist im Export      </li>
+      <li>
+        <strong>evergabe-online.de</strong> · Portalbestand geprüft am 15.12.2026 11:35 CET      </li>
     </ul>
     <p><a href="optirent-ausschreibungen.xml">RSS-Feed abonnieren</a> · <a href="radar-status.json">Abrufstatus</a></p>
   </header>
@@ -57,6 +57,7 @@
       <select id="scope">
         <option value="neu">Neue Ausschreibungen</option>
         <option value="aktiv">Alle aktiven Ausschreibungen</option>
+        <option value="pruefen">Frist unbekannt – prüfen</option>
         <option value="offen">Offene Meldungen</option>
         <option value="aenderungen">Änderungen und Berichtigungen</option>
         <option value="archiv">Archiv (Historie)</option>
@@ -65,6 +66,10 @@
     <label>Suche <input type="search" id="search" placeholder="Titel, Ort oder Vergabestelle"></label>
     <label>Einstufung
       <select id="rating"><option value="">Alle</option><option>Passend</option><option>Prüfen</option></select>
+    </label>
+    <label>Frist
+      <select id="deadline-filter"><option value="">Alle</option><option value="active">Frist läuft</option>
+        <option value="unknown_deadline">Frist unbekannt</option><option value="expired">Frist abgelaufen</option></select>
     </label>
   </form>
   <noscript><p>Für die Ansichten ist JavaScript erforderlich. Der <a href="optirent-ausschreibungen.xml">aktive RSS-Feed</a>,
@@ -120,9 +125,12 @@ const fieldLabels = {
 };
 const views = {
   neu: {file: deltaFile, unit: 'Neuaufnahmen'},
-  aktiv: {file: feedFile, unit: 'Feed-Einträge'},
+  aktiv: {file: feedFile, unit: 'aktive Ausschreibungen mit laufender Frist',
+    note: 'Aktiver Feed mit belegter, noch laufender Angebots- oder Teilnahmefrist. Einträge ohne belegte Frist stehen unter „Frist unbekannt – prüfen“.'},
+  pruefen: {file: feedFile, unit: 'Einträge ohne belegte Frist',
+    note: 'Aktive Einträge, für die die Quelle keine Angebots- oder Teilnahmefrist liefert. Bitte die Frist in der Originalbekanntmachung prüfen. Eine unbekannte Frist gilt nicht als abgelaufen.'},
   offen: {file: deltaFile, unit: 'offene Meldeereignisse',
-    note: 'Ereignisse ohne Gesehen- oder Zustellbestätigung, einschließlich abgelaufener Einträge und Einträge außerhalb des RSS-Feeds.'},
+    note: 'Ereignisse ohne Gesehen- oder Zustellbestätigung. Ereignisse zu nachweislich abgelaufenen Ausschreibungen werden technisch archiviert (keine Gesehen-Bestätigung) und stehen in der Historie. Einträge mit unbekannter Frist bleiben offen.'},
   aenderungen: {file: historyFile, unit: 'Änderungs- und Berichtigungsereignisse',
     note: 'Erfasste Änderungen und Berichtigungen aus der Historie, einschließlich bereits gemeldeter Ereignisse.'},
   archiv: {file: historyFile, unit: 'Bekanntmachungs-/Losdatensätze',
@@ -130,7 +138,7 @@ const views = {
 };
 
 const byId = id => document.getElementById(id);
-const scope = byId('scope'), search = byId('search'), rating = byId('rating');
+const scope = byId('scope'), search = byId('search'), rating = byId('rating'), deadlineFilter = byId('deadline-filter');
 const results = byId('results'), count = byId('count'), error = byId('error'), retry = byId('retry');
 const seenAll = byId('seen-all'), seenStatus = byId('seen-status'), seenDialog = byId('seen-dialog');
 const deviceButton = byId('seen-device'), deviceDialog = byId('device-dialog');
@@ -177,10 +185,12 @@ function readFeed(xml) {
         lotId ||= url.searchParams.get('lotId');
       }
     }
+    const known = value => value && value !== 'unbekannt' ? value : '';
     return {
-      key, title, rating, notice_id: noticeId, lot_id: lotId,
-      original_source: original, buyer: buyer?.replace(/^Vergabestelle:\s*/, ''),
-      location: location?.replace(/^Erfüllungsort:\s*/, ''), deadline_text: deadline?.trim(),
+      key, title, rating, notice_id: noticeId, lot_id: lotId, publication: text('pubDate'),
+      original_source: original, buyer: known(buyer?.replace(/^Vergabestelle:\s*/, '').trim()),
+      location: known(location?.replace(/^Erfüllungsort:\s*/, '').trim()), deadline_text: deadline?.trim(),
+      deadline: /Keine Frist/.test(deadline || '') ? '' : (deadline || '').replace(/^[^:]*:\s*/, '').trim(),
       description: [assessment, description, groups].map(p => p?.textContent).filter(Boolean).join('\n'),
       sources: Array.from(body.content.querySelectorAll('a[href]'), a => a.getAttribute('href'))
     };
@@ -465,7 +475,9 @@ function stamp(value, dateOnly = false) {
 
 function deadlineInfo(row) {
   if (row.deadline_text) return row.deadline_text;
-  if (!row.deadline) return 'Keine Frist angegeben – prüfen';
+  if (!row.deadline || /Keine Frist/.test(row.deadline)) return 'Keine Frist angegeben – prüfen';
+  // German dates (dd.mm.yyyy) must not pass through Date(), which reads them as US dates.
+  if (/^\d{2}\.\d{2}\.\d{4}/.test(row.deadline)) return 'Erfasste Frist: ' + row.deadline;
   // The compact history format lacks a date-only flag. A synthesized end of day
   // must not be presented as a time supplied by the authority.
   const dayOnly = /^\d{4}-\d{2}-\d{2}(?:$|T23:59:59)/.test(row.deadline);
@@ -487,6 +499,16 @@ function deadlinePassed(row) {
   return Date.parse(row.deadline) <= Date.parse(snapshot);
 }
 
+// active | unknown_deadline | expired. An unknown deadline never counts as expired.
+function deadlineState(row, event) {
+  if (event?.sales_state) return event.sales_state;
+  const value = row?.deadline || '';
+  if (!value || /Keine Frist|^unbekannt$/i.test(value)) return 'unknown_deadline';
+  const legacy = /^\d{2}\.\d{2}\.\d{4}/.test(value);
+  if (!legacy && !Number.isFinite(Date.parse(value))) return 'unknown_deadline';
+  return deadlinePassed(row) ? 'expired' : 'active';
+}
+
 function eventName(event) {
   return eventLabels[event.kind] || event.kind;
 }
@@ -495,6 +517,8 @@ function eventState(event) {
   const states = [];
   if (event.seen_at) states.push('Gesehen am ' + stamp(event.seen_at));
   if (event.reported_at) states.push('Gemeldet am ' + stamp(event.reported_at));
+  if (event.archived) states.push('Technisch archiviert am ' + stamp(event.archived.at)
+    + ' (Frist abgelaufen' + (event.archived.deadline ? ': ' + event.archived.deadline : '') + '; keine Gesehen-Bestätigung)');
   return states.join(' · ') || (event.report_required ? 'Offen' : 'Ohne Meldepflicht');
 }
 
@@ -554,13 +578,18 @@ function renderCard(row, event, record, history) {
   } else {
     title.textContent = titleText;
   }
+  const state = deadlineState(row, event);
+  card.dataset.deadline = state;
   card.append(title, element('p', 'Vergabestelle: ' + (row.buyer || 'unbekannt')
-    + ' · Ort: ' + (row.location || 'unbekannt')), element('p', deadlineInfo(row)));
+    + ' · Ort: ' + (row.location || 'unbekannt')),
+    element('p', deadlineInfo(row) + (state === 'unknown_deadline' ? ' · Frist unbekannt – prüfen' : '')));
   const availability = windowStatus(record?.current || row, event?.current_status || record?.current.status || row.status);
   if (availability) card.append(element('p', availability));
-  if (event) card.append(element('p', 'Erfasst am ' + stamp(event.observed_at) + ' · ' + eventState(event)));
-  if (record && !event) card.append(element('p', 'Erstmals erfasst am ' + stamp(record.first_seen)
-    + ' · Zuletzt erfasst am ' + stamp(record.last_seen)));
+  const firstSeen = event?.first_seen || record?.first_seen;
+  card.append(element('p', 'Veröffentlicht am ' + stamp(row.publication, true)
+    + (firstSeen ? ' · Erstmals erfasst am ' + stamp(firstSeen) : '')));
+  if (event) card.append(element('p', 'Ereignis erfasst am ' + stamp(event.observed_at) + ' · ' + eventState(event)));
+  if (record && !event) card.append(element('p', 'Zuletzt erfasst am ' + stamp(record.last_seen)));
   if (row.lot_id || row.procedure_id) {
     card.append(element('small', 'Verfahrenskennung: ' + (row.procedure_id || 'unbekannt')
       + ' · Los-ID: ' + (row.lot_id || 'unbekannt')));
@@ -598,15 +627,18 @@ function newerFirst(left, right) {
 }
 
 function viewRows(view, data) {
-  if (view === 'aktiv') return data.map(row => ({row}));
+  if (view === 'aktiv') return data.filter(row => deadlineState(row) !== 'unknown_deadline').map(row => ({row}));
+  if (view === 'pruefen') return data.filter(row => deadlineState(row) === 'unknown_deadline').map(row => ({row}));
   if (view === 'archiv') return Object.values(data.records)
     .sort((a, b) => newerFirst(a.last_seen, b.last_seen) || a.current.title.localeCompare(b.current.title, 'de'))
     .map(record => ({row: record.current, record, history: data}));
   const events = view === 'offen' ? data.pending_events : view === 'neu'
     ? data.daily_events.filter(event => event.kind === 'new')
     : data.events.filter(event => event.kind === 'changed' || event.kind === 'correction');
+  // Show the latest corrected data of the record; the event keeps its original
+  // before/after values for the change list.
   return [...events].sort((a, b) => newerFirst(a.observed_at, b.observed_at)).map(event => ({
-    row: event.after, event, record: data.records?.[event.key]
+    row: event.current || data.records?.[event.key]?.current || event.after, event, record: data.records?.[event.key]
   }));
 }
 
@@ -619,7 +651,8 @@ function filter() {
   const query = normalize(search.value);
   let matches = 0;
   for (const {card, searchText, row} of visibleCards) {
-    card.hidden = Boolean((rating.value && row.rating !== rating.value) || !searchText.includes(query));
+    card.hidden = Boolean((rating.value && row.rating !== rating.value) || !searchText.includes(query)
+      || (deadlineFilter.value && card.dataset.deadline !== deadlineFilter.value));
     if (!card.hidden) matches++;
   }
   const total = visibleCards.length;
@@ -692,6 +725,7 @@ function syncView() {
 }
 search.addEventListener('input', filter);
 rating.addEventListener('change', filter);
+deadlineFilter.addEventListener('change', filter);
 scope.addEventListener('change', () => { location.hash = scope.value; });
 byId('filters').addEventListener('submit', event => event.preventDefault());
 retry.addEventListener('click', show);
