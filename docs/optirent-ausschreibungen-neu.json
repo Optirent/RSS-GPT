@@ -59,7 +59,9 @@
         "version": "02",
         "source_status": "competition",
         "corrects": []
-      }
+      },
+      "seen_at": "2026-12-15T07:25:28.004Z",
+      "seen_id": "radar-web:e0c52390-5676-4166-9959-18b88a82f2c2"
     },
     {
       "id": "50ec3e84fd13ab45f44bb41e7d1d8f167fcc866dd489a5b3804eb8bdbb2fe868",
@@ -8182,50 +8184,6 @@
       }
     },
     {
-      "id": "eeffe43283986edc42512e6969472b0c06ce001baf2cc24e5c9bb409aa089570",
-      "key": "ov:c3f6a188-2ac6-4fa4-826b-64ede8845d92:LOT-0001",
-      "kind": "changed",
-      "observed_at": "2026-12-15T05:59:07.390740+01:00",
-      "day": "2026-12-15",
-      "snapshot_id": "feed:4312e38bbf26a41a2fbec1ac8bdb23840987a0546a91c365828b4a55a2da4b57",
-      "changed_fields": [
-        "buyer",
-        "description",
-        "location",
-        "original_source",
-        "sources"
-      ],
-      "report_required": true,
-      "reported_at": null,
-      "receipt_id": null,
-      "current_status": "in_feed",
-      "first_seen": "2026-12-14T08:28:42.277493+01:00",
-      "last_seen": "2026-12-15T05:59:07.390740+01:00",
-      "after": {
-        "key": "ov:c3f6a188-2ac6-4fa4-826b-64ede8845d92:LOT-0001",
-        "notice_id": "c3f6a188-2ac6-4fa4-826b-64ede8845d92",
-        "lot_id": "LOT-0001",
-        "rss_guid": "ov:c3f6a188-2ac6-4fa4-826b-64ede8845d92:LOT-0001",
-        "title": "Aufstellen, Vorhalten und Abbauen von Containern zum Rudolstadt-Festival 2027 und 2028, Los 1 Innenstadt",
-        "rating": "Passend",
-        "buyer": "Stadtverwaltung Rudolstadt",
-        "location": "07407 Rudolstadt DEG0U",
-        "procedure_id": "7299f341-14da-4f66-8ebe-c6579facdf3b",
-        "deadline": "2027-01-18T10:00:00+01:00",
-        "publication": "Mon, 14 Dec 2026 00:00:00 +0100",
-        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=c3f6a188-2ac6-4fa4-826b-64ede8845d92&lotId=LOT-0001",
-        "sources": [
-          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=c3f6a188-2ac6-4fa4-826b-64ede8845d92&lotId=LOT-0001",
-          "https://ted.europa.eu/de/notice/-/detail/866596-2026",
-          "https://www.evergabe-online.de/tenderdetails.html?id=913682"
-        ],
-        "status": "in_feed",
-        "version": "02",
-        "source_status": "competition",
-        "corrects": []
-      }
-    },
-    {
       "id": "50ec3e84fd13ab45f44bb41e7d1d8f167fcc866dd489a5b3804eb8bdbb2fe868",
       "key": "ov:c3f6a188-2ac6-4fa4-826b-64ede8845d92:LOT-0002",
       "kind": "changed",
@@ -9806,9 +9764,9 @@
   ],
   "counts": {
     "daily_events": 41,
-    "pending_events": 183,
+    "pending_events": 182,
     "captured_entities": 407,
-    "seen_events": 325,
+    "seen_events": 326,
     "new_rss_entries": 3,
     "new_entities": 5,
     "identified_procedures_among_new": 4,
