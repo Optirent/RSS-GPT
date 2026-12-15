@@ -211,6 +211,21 @@ class ArchiveTests(unittest.TestCase):
         self.assertEqual(pending[0]['current']['location'], 'Köln')
         self.assertEqual(pending[0]['sales_state'], 'active')
 
+    def test_leaked_label_of_record_outside_feed_is_blanked_without_event(self):
+        self.capture([broken_row()], NOW - dt.timedelta(days=1), 's1')
+        self.capture([], NOW, 's2')
+        record = self.h['records'][KEY]
+        self.assertEqual(record['current']['buyer'], '')
+        self.assertEqual(record['corrections'][-1]['fields']['buyer'],
+                         {'before': 'Erfüllungsort:', 'after': ''})
+        kinds = [e['kind'] for e in self.h['events']]
+        self.assertEqual(kinds, ['new', 'left_feed'])
+        pending = h.delta(self.h)['pending_events']
+        self.assertEqual(len(pending), 1)  # unknown deadline stays open
+        self.assertEqual(pending[0]['sales_state'], 'unknown_deadline')
+        self.capture([], NOW + dt.timedelta(hours=1), 's3')
+        self.assertEqual(len(record['corrections']), 1)  # idempotent
+
     def test_correction_to_proven_past_deadline_archives_without_seen(self):
         self.capture([broken_row()], NOW - dt.timedelta(days=1), 's1')
         eid = self.h['events'][0]['id']

@@ -290,9 +290,36 @@ def capture(history, rows, observed_at, snapshot_id, metadata=None):
             old = copy.deepcopy(record['current'])
             record['current']['status'] = 'not_in_feed'
             event(record, 'left_feed', old, record['current'])
+    strip_leaked_labels(history, observed_at, snapshot_id, skip=current)
     archive_expired(history, observed_at, snapshot_id)
     history['snapshots'].append(dict(id=snapshot_id, observed_at=observed_at, day=day,
                                    entries=len(rows), **(metadata or {})))
+
+
+LABEL_FIELDS = ('buyer', 'location', 'deadline')
+
+
+def strip_leaked_labels(history, observed_at, snapshot_id, skip=()):
+    """Blank field values that are only a leaked caption (e.g. "Erfüllungsort:").
+
+    Records that are no longer in any source keep their last imported values, so
+    a defective import would stay visible forever. The value becomes unknown,
+    which is logged as a technical correction; no event is created. Records seen
+    in this snapshot (skip) carry freshly parsed values. Idempotent.
+    """
+    for key, record in history['records'].items():
+        if key in skip:
+            continue
+        current = record['current']
+        fixed = {}
+        for field in LABEL_FIELDS:
+            value = clean(current.get(field))
+            if value and (value.endswith(':') or FIELD_LABEL.match(value)):
+                fixed[field] = dict(before=current[field], after='')
+                current[field] = ''
+        if fixed:
+            record.setdefault('corrections', []).append(dict(
+                observed_at=observed_at, snapshot_id=snapshot_id, fields=fixed))
 
 
 def archive_expired(history, observed_at, snapshot_id):

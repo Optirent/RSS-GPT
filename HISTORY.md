@@ -137,6 +137,9 @@ Verfahrenskennung, Veröffentlichung, Quellenstatus, Bekanntmachungs-ID und CPV.
 (`description`, `sources`, `original_source`, `rss_guid`, etwa bei Zusammenführung
 eines service.bund.de-Treffers mit einer amtlichen Bekanntmachung) lösen ebenfalls
 kein Ereignis aus; der Datensatz wird still aktualisiert.
+Datensätze, die in keiner Quelle mehr vorkommen, behalten ihren letzten Stand;
+enthält dieser nur eine übernommene Beschriftung (z. B. „Erfüllungsort:“), wird
+der Wert auf „unbekannt“ gesetzt und ebenfalls unter `corrections` protokolliert.
 Jede Änderung eines bereits belegten fachlichen Werts (Titel, Frist, Vergabestelle,
 Los, Version, Berichtigungsverweis …) bleibt ein meldepflichtiges Ereignis.
 
