@@ -49,7 +49,7 @@ if __name__ == '__main__':
     if failures:
         raise SystemExit('\n'.join(failures))
     if data.get('service_status') == 'partial':
-        print('::warning::service.bund.de: 25 Suchfeeds abgerufen; Vollständigkeit und Fristen teilweise nicht belegt.')
-        print('Abruf technisch erfolgreich; service.bund.de bleibt inhaltlich eingeschränkt (partial).')
-    else:
-        print('Radar snapshot and source watermarks are current.')
+        print('::warning::service.bund.de: nicht alle Suchen gelesen; letzter bekannter Bestand für fehlgeschlagene Suchen.')
+    if data.get('service_unknown_deadlines'):
+        print(f"::notice::service.bund.de: {data['service_unknown_deadlines']} Bekanntmachungen ohne Angebotsfrist im Export (Prüfgruppe).")
+    print('Radar snapshot and source watermarks are current.')

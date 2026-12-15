@@ -15,9 +15,13 @@ werden nicht zusammengeführt. Freitext-Lose werden nicht erfunden.
 - `daily_events`: alle Ereignisse des letzten Erfassungstags (Europe/Berlin),
   auch bei mehreren Läufen an diesem Tag. Am nächsten Tag beginnt nur diese Liste neu.
 - `pending_events`: sämtliche meldepflichtigen Ereignisse ohne Gesehen- oder
-  Zustellbestätigung, unabhängig von Alter, Frist, Einstufung und aktuellem
+  Zustellbestätigung, unabhängig von Alter, Einstufung und aktuellem
   Feed-Vorkommen. Wenn entweder `seen_at` oder `reported_at` vorliegt,
-  entfällt das Ereignis aus der offenen Liste.
+  entfällt das Ereignis aus der offenen Liste. Seit 15.12.2026 entfallen auch
+  Ereignisse zu Ausschreibungen mit **nachweislich abgelaufener** Frist; sie
+  werden technisch archiviert (siehe „Fristen und technische Archivierung“).
+  Jedes Ereignis enthält `sales_state` (`active` oder `unknown_deadline`) und
+  `current` (letzter, ggf. korrigierter Datenstand des Datensatzes).
 - Zähler für RSS-Neueinträge, normalisierte neue Datensätze, identifizierte
   Verfahrenskennungen und explizite Los-IDs. Unbekannte Verfahrenskennungen werden
   separat ausgewiesen; LOT-0000 belegt keine Anzahl fachlicher Lose.
@@ -99,6 +103,97 @@ lässt sich eine Freigabe widerrufen. Die private GitHub-App ist auf
 `Optirent/RSS-GPT` beschränkt. Ihr Schlüssel liegt als Secret im Schreibdienst.
 Der bisherige manuelle GitHub-Workflow steht für die Administration weiterhin
 zur Verfügung.
+
+## Fristen und technische Archivierung (15.12.2026)
+
+| Zustand | Verhalten |
+|---|---|
+| Frist in der Zukunft | aktiver Feed, Ansicht „Alle aktiven Ausschreibungen“ |
+| Frist nachweislich überschritten | verlässt den aktiven Feed (`left_feed`, ohne Meldepflicht); offene Ereignisse werden archiviert; Datensatz bleibt in der Historie |
+| Frist unbekannt | bleibt aktiv, Ansicht „Frist unbekannt – prüfen“, Ereignisse bleiben offen (`sales_state: unknown_deadline`) |
+| Frist verlängert, wieder in der Zukunft | neues meldepflichtiges Ereignis (`changed` bzw. `reappeared` mit `deadline` in `changed_fields`) |
+| Nur nicht mehr im Feed | keine Aufhebung; `left_feed` ohne Meldepflicht |
+
+Eine unbekannte Frist gilt nie als abgelaufen; das Alter einer Bekanntmachung ist
+kein Archivierungsgrund. Eine Frist ohne Uhrzeit endet mit dem Berliner
+Kalendertag; es wird keine Uhrzeit angezeigt oder erfunden.
+
+**Technische Archivierung** (`radar_history.archive_expired`): Ein offenes
+Ereignis, dessen Datensatz eine belegte, überschrittene Frist hat, erhält
+`archived = {at, snapshot_id, reason: "deadline_expired", deadline}` und
+`report_required: false`. `seen_at`, `seen_id`, `reported_at` und `receipt_id`
+bleiben unverändert leer: Archivierung ist **keine** Gesehen- und keine
+Zustellbestätigung. Ereignis-IDs bleiben erhalten. Der externe Gesehen-Dienst
+zählt offene Ereignisse über `report_required`, `seen_at` und `reported_at`;
+archivierte Ereignisse sind dadurch auch dort nicht mehr offen.
+
+**Technische Korrekturen** erzeugen kein Meldeereignis: Wird ein fehlender oder
+fehlerhafter Wert (leer, Platzhalter „Keine Frist angegeben – prüfen“ oder
+versehentlich übernommene Feldbeschriftung wie „Erfüllungsort:“) durch einen
+belegten Quellwert ersetzt, wird das unter `records[...].corrections` mit
+Vorher-/Nachherwert protokolliert. Das gilt für Vergabestelle, Ort, Frist,
+Verfahrenskennung, Veröffentlichung, Quellenstatus, Bekanntmachungs-ID und CPV.
+Änderungen nur an der abgeleiteten Beschreibung lösen ebenfalls kein Ereignis aus.
+Jede Änderung eines bereits belegten fachlichen Werts (Titel, Frist, Vergabestelle,
+Los, Version, Berichtigungsverweis …) bleibt ein meldepflichtiges Ereignis.
+
+### Hinweise für die ChatGPT-Berichtsautomation
+
+- Meldewarteschlange bleibt `pending_events` in `docs/optirent-ausschreibungen-neu.json`.
+  Sie enthält keine nachweislich abgelaufenen Ausschreibungen mehr.
+- Für Inhalte (Vergabestelle, Ort, Frist) `current` verwenden, nicht `after`:
+  `after` ist der Stand bei Ereigniserfassung und kann fehlerhafte Altwerte enthalten.
+- `sales_state: "active"` = laufende Frist; `sales_state: "unknown_deadline"` =
+  separat als „Frist unbekannt – prüfen“ berichten, nicht als abgelaufen.
+- Zähler `counts.pending_active`, `counts.pending_unknown_deadline` und
+  `counts.archived_events` beschreiben den Stand des letzten Radarlaufs. Nach
+  einer Gesehen-Bestätigung über die Webseite gilt die Länge von
+  `pending_events`.
+- Zustellquittungen weiterhin nur für exakte IDs aus `pending_events`.
+
+## service.bund.de: Ursache und Korrektur (15.12.2026)
+
+Seit Umstellung auf das neue Portal (14.12.2026) enthält der RSS-Export
+`/export/tender.rss` keine strukturierten Angaben mehr: Die Beschreibung ist
+leer oder enthält nur Freitext. Der bisherige Import las Vergabestelle, Ort und
+Frist aus diesem Text. Dabei übersprang der Feldparser bei leerem Wert den
+Zeilenumbruch und übernahm die nächste Beschriftung („Erfüllungsort:“) als
+Vergabestelle. Ohne lesbare Frist galten alle Treffer als „Status prüfen“ und
+damit als aktiv, auch seit Wochen abgelaufene Bekanntmachungen (der Export
+enthält auch abgelaufene Einträge).
+
+Der Import liest jetzt den JSON-Export derselben 25 Suchen
+(`/export/tender.json?q=…`). Er enthält `bidDeadline` (mit Uhrzeit),
+`contractingAuthority`, `place`, `cpv`, `externalId` (ID der Vergabeplattform)
+und den vollständigen Detaillink. Detailseiten werden nicht abgerufen:
+`robots.txt` schließt `/ausschreibungen` für automatische Abrufe aus. Zwischen
+den Abfragen werden die geforderten 30 s eingehalten. Detaillinks werden immer
+vollständig mit `cHash` verwendet; ohne `cHash` liefert das Portal eine andere
+Ausschreibung aus. Eine fehlgeschlagene Suche behält ihren letzten bekannten
+Bestand und setzt den Status `partial`; nur ein vollständiger Abruf aktualisiert
+`service_last_complete`. Schlägt jede Suche fehl, bleibt der letzte Bestand erhalten.
+
+Rückwirkende Bereinigung: `python radar_repair.py --out <Verzeichnis>` simuliert
+den nächsten Lauf auf einer Kopie der Historie (Dry-Run, ohne Schreiben) und
+listet je Datensatz Grund, Vorher-/Nachherwerte und archivierte Ereignisse. Der
+Workflow „OPTIRENT Bereinigung Dry-Run“ führt das auf Entwicklungszweigen gegen
+den aktuellen Datenstand von `main` aus und legt Bericht und Rohdaten unter
+`data/repair-reports/` ab. Die produktive Bereinigung ist der nächste reguläre
+Radarlauf mit demselben Code.
+
+## evergabe-online.de: Fehlerbehandlung
+
+Am 13.12.2026 brach ein einzelner unlesbarer Bekanntmachungstext (ID 912851,
+`Unrecognized HTML notice`) den gesamten Quellenimport ab, weil damals jeder
+Detailfehler den Abruf beendete. Seit Commit `b132a235` (14.12.2026) werden
+unlesbare Einzelbekanntmachungen in `pending_details` mit Fehlerursache
+vorgemerkt, beim nächsten Lauf erneut versucht, ihre bekannten Daten beibehalten
+und der Status auf `partial` gesetzt. Seit 15.12.2026 gilt das auch für
+HTTP-Fehler einzelner Detailseiten (bisher nur 404/410). Systemische Fehler
+(Suchschnittstelle, Zeitbudget, robots.txt, keine einzige lesbare Detailseite)
+bewahren weiterhin den letzten gültigen Bestand. `radar-status.json` weist
+`evergabe_last_attempt`, `evergabe_last_success`, `evergabe_last_complete`,
+`evergabe_details_read`, `evergabe_details_failed` und `evergabe_errors` aus.
 
 ## Migration am 25.11.2026
 

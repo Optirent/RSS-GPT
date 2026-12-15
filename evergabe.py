@@ -301,13 +301,15 @@ def refresh(terms, portal=None, previous=None):
             matches[identifier] = pending['matches']
     if len(hits) > 180:
         raise IncompleteEvergabe('Too many e-Vergabe details including retries')
-    rows, pending_details = {}, {}
+    rows, pending_details, details_read = {}, {}, 0
     for identifier, fields in hits.items():
         detail_error = None
         try:
             body, _ = portal.get('/tenderdetails.html?id=' + identifier)
         except IncompleteEvergabe as exc:
-            if not isinstance(exc.__cause__, HTTPError) or exc.__cause__.code not in (404, 410):
+            # An HTTP error on one notice page affects only that notice. Time
+            # budget, robots.txt and URL checks are systemic and stay fatal.
+            if not isinstance(exc.__cause__, HTTPError):
                 raise
             detail_error = f'Unavailable e-Vergabe ID {identifier}: HTTP {exc.__cause__.code}'
         if detail_error is None:
@@ -316,15 +318,22 @@ def refresh(terms, portal=None, previous=None):
             except IncompleteEvergabe as exc:
                 detail_error = str(exc)
         if detail_error:
-            pending_details[identifier] = dict(fields=fields, matches=list(matches[identifier]), error=detail_error)
+            pending_details[identifier] = dict(fields=fields, matches=list(matches[identifier]), error=detail_error,
+                                               first_failed=previous.get('pending_details', {}).get(identifier, {}).get(
+                                                   'first_failed', datetime.now(BERLIN).isoformat()))
             print(f'WARNUNG: e-Vergabe ID {identifier} wird erneut geprüft: {detail_error}', flush=True)
             continue
+        details_read += 1
         for row in parsed:
             current = rows.get(row['guid'])
             if current and current['version'] == row['version']:
                 raise IncompleteEvergabe(f'Ambiguous e-Vergabe notice identity {row["guid"]}')
             if not current or int(row['version']) > int(current['version']):
                 rows[row['guid']] = row
+    if hits and not details_read and len(pending_details) > 1:
+        # No notice page at all could be read: the page structure is no longer
+        # reliably interpretable. Keep the last valid inventory.
+        raise IncompleteEvergabe(f'No e-Vergabe notice page could be read ({len(pending_details)} failures)')
     # Preserve previously known lots of failed notices, including all their IDs.
     for key, row in previous.get('rows', {}).items():
         if row.get('portal_id') in pending_details:
@@ -334,6 +343,7 @@ def refresh(terms, portal=None, previous=None):
     attempted_at = datetime.now(BERLIN).isoformat()
     return {'through': previous.get('through') if pending_details else attempted_at,
             'attempted_at': attempted_at, 'query_counts': counts, 'notices': len(hits),
+            'details_read': details_read,
             'pending_details': pending_details, 'rows': rows}
 
 

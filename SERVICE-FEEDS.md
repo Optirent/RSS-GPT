@@ -1,6 +1,8 @@
 # service.bund.de: Suchfeeds für OPTIRENT
 
-Die Adressen entsprechen den 25 konfigurierten Suchbegriffen und verwenden keine zusätzlichen Verfahrensartfilter. Ein Feed kann Fristen und Beschreibungen nicht oder nur teilweise enthalten; eine vollständige Abdeckung ist nicht nachgewiesen.
+Die Adressen entsprechen den 25 konfigurierten Suchbegriffen und verwenden keine zusätzlichen Verfahrensartfilter.
+
+Seit 15.12.2026 liest der Radar dieselben Suchen als JSON (`https://service.bund.de/export/tender.json?q=<Begriff>`), weil der RSS-Export keine Vergabestelle, keinen Ort und keine Frist mehr enthält. Der JSON-Export liefert `bidDeadline`, `contractingAuthority`, `place`, `cpv`, `externalId` und den Detaillink. Fehlt `bidDeadline`, erscheint der Eintrag unter „Frist unbekannt – prüfen“. Detailseiten werden gemäß `robots.txt` nicht automatisch abgerufen; zwischen den Abfragen liegen 30 s (Crawl-delay). Die RSS-Adressen unten bleiben zum manuellen Abonnieren gültig.
 
 - [Containeranlage](https://service.bund.de/export/tender.rss?q=Containeranlage)
 - [Containeranlagen](https://service.bund.de/export/tender.rss?q=Containeranlagen)

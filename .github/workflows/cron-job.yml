@@ -3,6 +3,8 @@ name: OPTIRENT RSS-Feed
 on:
   workflow_dispatch:
   push:
+    # Development branches must never trigger a production refresh of main.
+    branches: [main]
     paths:
       - 'config.ini'
       - 'main.py'
@@ -34,7 +36,8 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    # service.bund.de asks for 30 s between requests (25 searches ≈ 13 minutes).
+    timeout-minutes: 55
     steps:
       - name: Check out repository
         uses: actions/checkout@v4

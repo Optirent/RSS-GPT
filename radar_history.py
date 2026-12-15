@@ -38,6 +38,67 @@ def digest(value):
                                      separators=(',', ':')).encode()).hexdigest()
 
 
+FIELD_LABEL = re.compile(r'^\s*(?:Vergabestelle|Erfüllungsort|Ort|Angebotsfrist|Teilnahmefrist|Bewerbungsfrist|'
+                         r'Ausschreibungsfrist|Frist(?: für den Eingang der (?:Angebote|Teilnahmeanträge))?|'
+                         r'Vergabenummer|Bekanntmachungs-ID|CPV)\b[^:\n]{0,40}:', re.I)
+PLACEHOLDERS = {'unbekannt', 'keine frist angegeben – prüfen', 'keine frist angegeben - prüfen'}
+# Fields whose former value may be a defective import. Replacing a missing or
+# defective value is a technical correction, not a new business event.
+CORRECTABLE = {'buyer', 'location', 'deadline', 'procedure_id', 'publication', 'source_status',
+               'external_id', 'cpv', 'rss_present'}
+# Text derived from the fields above; a change alone is no business event.
+SECONDARY = {'description'}
+
+
+def valid(value):
+    """Cleaned value, or None for empty values, placeholders and leaked captions."""
+    value = clean(value)
+    if (not value or value.endswith(':') or FIELD_LABEL.match(value)
+            or value.casefold() in PLACEHOLDERS):
+        return None
+    return value
+
+
+def missing(value):
+    if value is None or value == [] or value == '':
+        return True
+    return isinstance(value, str) and valid(value) is None
+
+
+def deadline_end(value):
+    """Return the end of a recorded offer/participation deadline, or None if unknown.
+
+    Accepts ISO timestamps and the RSS labels "dd.mm.yyyy HH:MM" and
+    "dd.mm.yyyy (ohne Uhrzeit)". A date-only deadline ends with that Berlin day.
+    Unknown or unparseable values never count as expired.
+    """
+    if not isinstance(value, str) or valid(value) is None:
+        return None
+    text = clean(value)
+    match = re.fullmatch(r'(\d{1,2})\.(\d{1,2})\.(\d{4})(?:\s+(\d{1,2}):(\d{2})(?:\s*Uhr)?)?(?:\s*\(ohne Uhrzeit\))?', text)
+    try:
+        if match:
+            day, month, year, hour, minute = match.groups()
+            if hour is None:
+                return dt.datetime(int(year), int(month), int(day), 23, 59, 59, tzinfo=BERLIN)
+            return dt.datetime(int(year), int(month), int(day), int(hour), int(minute), tzinfo=BERLIN)
+        if re.fullmatch(r'\d{4}-\d{2}-\d{2}', text):
+            day = dt.date.fromisoformat(text)
+            return dt.datetime(day.year, day.month, day.day, 23, 59, 59, tzinfo=BERLIN)
+        parsed = dt.datetime.fromisoformat(text.replace('Z', '+00:00'))
+    except ValueError:
+        return None
+    return parsed.replace(tzinfo=BERLIN) if parsed.tzinfo is None else parsed
+
+
+def sales_state(row, at):
+    """Classify a record for sales work without treating unknown deadlines as expired."""
+    end = deadline_end((row or {}).get('deadline'))
+    if end is None:
+        return 'unknown_deadline'
+    return 'expired' if end <= at else 'active'
+
+
 def identity(guid, links):
     """Use explicit IDs only; never infer distinct lots from free text."""
     for link in links:
@@ -71,11 +132,12 @@ def parse_feed(data, state=None):
             key = guid
         lines = soup.get_text('\n', strip=True)
         def field(label):
-            match = re.search(re.escape(label) + r'\s*:\s*([^\n]+)', lines, re.I)
-            return clean(match.group(1)) if match else None
+            # Horizontal whitespace only: an empty value must not take the next caption.
+            match = re.search(r'(?:^|\n)' + re.escape(label) + r'[ \t]*:[ \t]*([^\n]*)', lines, re.I)
+            return valid(match.group(1)) if match else None
         title = clean(item.findtext('title'))
         rating = re.match(r'^\[(.*?)\]\s*', title)
-        rows.append(dict(key=key, notice_id=nid or None, lot_id=lot or None,
+        row = dict(key=key, notice_id=nid or None, lot_id=lot or None,
                          rss_guid=guid, title=title[rating.end():] if rating else title,
                          rating=rating.group(1) if rating else None,
                          buyer=field('Vergabestelle'), location=field('Erfüllungsort'), procedure_id=field('Vergabenummer'),
@@ -83,7 +145,14 @@ def parse_feed(data, state=None):
                          publication=clean(item.findtext('pubDate')) or None,
                          description=clean(soup.get_text(' ', strip=True)),
                          original_source=item.findtext('link'), sources=links,
-                         status='in_feed'))
+                         status='in_feed')
+        # Optional identifiers are only stored when the source provides them, so
+        # existing records keep an identical representation.
+        for name, label in (('external_id', 'Bekanntmachungs-ID'), ('cpv', 'CPV')):
+            value = field(label)
+            if value:
+                row[name] = value
+        rows.append(row)
     if len({r['key'] for r in rows}) != len(rows):
         raise ValueError('Ambiguous duplicate normalized identities')
     for row in rows:
@@ -134,6 +203,8 @@ def validate(history):
         if e['reported_at'] and (e['receipt_id'] not in receipts or
                                 e['id'] not in receipts[e['receipt_id']]['event_ids']):
             raise ValueError('Reported event has no receipt')
+        if e.get('archived') and (e['report_required'] or e['reported_at'] or e.get('seen_at')):
+            raise ValueError('Archived event must not be open, reported or seen')
         seen_id = e.get('seen_id')
         if e.get('seen_at') or seen_id:
             if (seen_id not in seen or e['id'] not in seen[seen_id]['event_ids']
@@ -170,11 +241,11 @@ def capture(history, rows, observed_at, snapshot_id, metadata=None):
     current = {r['key'] for r in rows}
     if len(current) != len(rows):
         raise ValueError('Duplicate identities')
-    def event(record, kind, before, after):
+    def event(record, kind, before, after, business=None):
         number = len(record['event_ids']) + 1
         eid = digest([record['key'], number, kind, after])
-        changed = sorted(k for k in set(before or {}) | set(after)
-                         if (before or {}).get(k) != after.get(k))
+        changed = business if business is not None else sorted(
+            k for k in set(before or {}) | set(after) if (before or {}).get(k) != after.get(k))
         history['events'].append(dict(id=eid, key=record['key'], kind=kind,
             observed_at=observed_at, day=day, snapshot_id=snapshot_id,
             changed_fields=changed, before=before, after=copy.deepcopy(after),
@@ -191,10 +262,25 @@ def capture(history, rows, observed_at, snapshot_id, metadata=None):
             history['records'][key] = record
         old = record['current']
         if old != row:
-            kind = 'new' if old is None else ('reappeared' if old['status'] == 'not_in_feed' else 'changed')
-            if old is None and row.get('corrects'):
-                kind = 'correction'
-            event(record, kind, copy.deepcopy(old), row)
+            if old is None:
+                event(record, 'correction' if row.get('corrects') else 'new', None, row)
+            else:
+                changed = sorted(k for k in set(old) | set(row) if old.get(k) != row.get(k))
+                corrections = [k for k in changed if k not in old or (k in CORRECTABLE and missing(old.get(k)))]
+                business = [k for k in changed if k not in corrections and k not in SECONDARY]
+                if corrections:
+                    # Traceable technical correction of defective or missing source data.
+                    record.setdefault('corrections', []).append(dict(
+                        observed_at=observed_at, snapshot_id=snapshot_id,
+                        fields={k: dict(before=old.get(k), after=row.get(k)) for k in corrections}))
+                if business:
+                    if row['status'] == 'not_in_feed' and old['status'] != 'not_in_feed':
+                        kind = 'left_feed'
+                    elif old['status'] == 'not_in_feed':
+                        kind = 'reappeared'
+                    else:
+                        kind = 'changed'
+                    event(record, kind, copy.deepcopy(old), row, business)
         record['current'] = row
         record['last_seen'] = observed_at
         record['aliases'] = sorted(set(record['aliases']) | {row['rss_guid']})
@@ -203,8 +289,33 @@ def capture(history, rows, observed_at, snapshot_id, metadata=None):
             old = copy.deepcopy(record['current'])
             record['current']['status'] = 'not_in_feed'
             event(record, 'left_feed', old, record['current'])
+    archive_expired(history, observed_at, snapshot_id)
     history['snapshots'].append(dict(id=snapshot_id, observed_at=observed_at, day=day,
                                    entries=len(rows), **(metadata or {})))
+
+
+def archive_expired(history, observed_at, snapshot_id):
+    """Remove open events of records with a proven past deadline from the queue.
+
+    This is neither a seen confirmation nor a delivery receipt: seen_at, seen_id,
+    reported_at and receipt_id stay untouched. The event keeps its ID and records
+    why and when it was archived. Unknown deadlines are never archived. A later
+    deadline extension creates a new reportable event.
+    """
+    at = dt.datetime.fromisoformat(observed_at)
+    events = {e['id']: e for e in history['events']}
+    archived = 0
+    for record in history['records'].values():
+        if sales_state(record['current'], at) != 'expired':
+            continue
+        for eid in record['event_ids']:
+            item = events[eid]
+            if is_pending(item):
+                item['report_required'] = False
+                item['archived'] = dict(at=observed_at, snapshot_id=snapshot_id, reason='deadline_expired',
+                                        deadline=record['current'].get('deadline'))
+                archived += 1
+    return archived
 
 
 def acknowledge(history, event_ids, report_id, evidence, reported_at):
@@ -301,16 +412,26 @@ def delta(history):
     pending = [e for e in history['events'] if is_pending(e)]
     new = [e for e in daily if e['kind'] == 'new']
     procedures = {e['after'].get('procedure_id') for e in new} - {None, ''}
+    at = dt.datetime.fromisoformat(latest['observed_at']) if latest else None
     def compact(event):
         # The report input stays small; complete before/after content is in history.
+        record = history['records'][event['key']]
         return {**{k:v for k,v in event.items() if k not in ('before','after')},
-                'current_status': history['records'][event['key']]['current']['status'],
-                'first_seen': history['records'][event['key']]['first_seen'],
-                'last_seen': history['records'][event['key']]['last_seen'],
+                'current_status': record['current']['status'],
+                'first_seen': record['first_seen'],
+                'last_seen': record['last_seen'],
+                # Sales classification of the record's latest (corrected) data.
+                'sales_state': sales_state(record['current'], at) if at else 'unknown_deadline',
+                'current': {k:v for k,v in record['current'].items() if k != 'description'},
                 'after': {k:v for k,v in event['after'].items() if k != 'description'}}
+    pending_compact = list(map(compact, pending))
     return dict(schema=1, day=day, snapshot=latest, daily_events=list(map(compact,daily)),
-                pending_events=list(map(compact,pending)), counts=dict(daily_events=len(daily),
+                pending_events=pending_compact, counts=dict(daily_events=len(daily),
                 pending_events=len(pending), captured_entities=len(history['records']),
+                pending_active=sum(e['sales_state'] == 'active' for e in pending_compact),
+                pending_unknown_deadline=sum(e['sales_state'] == 'unknown_deadline' for e in pending_compact),
+                archived_events=sum(bool(e.get('archived')) for e in history['events']),
+                expired_records=sum(sales_state(r['current'], at) == 'expired' for r in history['records'].values()) if at else 0,
                 seen_events=sum(bool(e.get('seen_at')) for e in history['events']),
                 new_rss_entries=len({e['after']['rss_guid'] for e in new if e['after'].get('rss_present',True)}),
                 new_entities=len(new), identified_procedures_among_new=len(procedures),
@@ -320,7 +441,10 @@ def delta(history):
                 migration=history.get('migration'),
                 limitations=['LOT-0000 is a source lot ID, not evidence of separate specialist lots.',
                              'Feed absence is not cancellation; procedure IDs may be unknown.',
-                             'User confirmations close open events without recording report delivery.'])
+                             'User confirmations close open events without recording report delivery.',
+                             'Events of records with a proven past deadline are archived (field "archived", '
+                             'report_required false) and leave pending_events; this is no seen or delivery receipt.',
+                             'pending_events entries with sales_state "unknown_deadline" need a manual deadline check.'])
 
 
 def payloads(history):

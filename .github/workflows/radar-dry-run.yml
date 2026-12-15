@@ -1,0 +1,56 @@
+name: OPTIRENT Bereinigung Dry-Run
+
+# Simulates the corrected service.bund.de import against the CURRENT data of
+# main without changing main. The report is committed to the development branch.
+on:
+  workflow_dispatch:
+  push:
+    branches: ['fix/**']
+    paths:
+      - 'radar.py'
+      - 'radar_history.py'
+      - 'radar_repair.py'
+      - 'service_feeds.py'
+      - '.github/workflows/radar-dry-run.yml'
+
+concurrency:
+  group: optirent-dry-run
+  queue: max
+
+permissions:
+  contents: write
+
+jobs:
+  dry-run:
+    if: github.ref != 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - name: Run tests
+        run: python -m unittest discover -p 'test_*.py' -v
+      - name: Dry run against the current data of main
+        run: |
+          git fetch origin main
+          main_commit=$(git rev-parse origin/main)
+          git checkout origin/main -- docs data
+          python radar_repair.py --out "$RUNNER_TEMP/report" --save-cache "$RUNNER_TEMP/report/export"
+          git checkout HEAD -- docs data
+          stamp=$(TZ=Europe/Berlin date +%Y-%m-%d-%H%M)
+          target="data/repair-reports/$stamp"
+          mkdir -p "$target"
+          # Raw public export is kept, so the dry run is reproducible with --cache.
+          cp -r "$RUNNER_TEMP/report/dry-run.json" "$RUNNER_TEMP/report/export" "$target/"
+          { echo "Datenstand main: $main_commit"; echo; cat "$RUNNER_TEMP/report/dry-run.md"; } > "$target/dry-run.md"
+          cat "$target/dry-run.md" >> "$GITHUB_STEP_SUMMARY"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add "$target"
+          git commit -m "Dry-Run Bereinigung service.bund.de ($stamp, main $main_commit)"
+          git push origin "HEAD:$GITHUB_REF_NAME"

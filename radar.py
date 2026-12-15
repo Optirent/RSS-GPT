@@ -150,12 +150,26 @@ def external_url(url):
     params=[(k,v) for k,v in parse_qsl(p.query,keep_blank_values=True) if not k.lower().startswith('utm_') and k.lower() not in ('fbclid','gclid')]
     return urlunsplit(('https',p.netloc.lower(),p.path.rstrip('/'),urlencode(sorted(params)),''))
 
+# Field captions that must never be stored as field values.
+FIELD_LABEL=re.compile(r'^\s*(?:Vergabestelle|Erfüllungsort|Ort|Angebotsfrist|Teilnahmefrist|Bewerbungsfrist|'
+                       r'Ausschreibungsfrist|Frist(?: für den Eingang der (?:Angebote|Teilnahmeanträge))?|'
+                       r'Vergabenummer|Bekanntmachungs-ID|CPV)\b[^:\n]{0,40}:',re.I)
+
+def field_value(value):
+    """Return a cleaned source value, or '' for empty values and leaked captions."""
+    value=clean(html.unescape(value or ''))
+    if (not value or value.endswith(':') or FIELD_LABEL.match(value) or value.startswith('Keine Frist angegeben')
+            or value.casefold()=='unbekannt'):
+        return ''
+    return value
+
 def service_row(entry):
     body=source_content(entry); soup=BeautifulSoup(body,'html.parser')
     lines=soup.get_text('\n',strip=True)
     def field(label):
-        m=re.search(re.escape(label)+r'\s*:\s*([^\n]+)',lines,re.I)
-        return clean(m.group(1)) if m else ''
+        # Horizontal whitespace only: an empty value must not swallow the next caption.
+        m=re.search(re.escape(label)+r'[ \t]*:[ \t]*([^\n]*)',lines,re.I)
+        return field_value(m.group(1)) if m else ''
     end=offer_deadline(entry)
     pub=entry.get('published') or entry.get('updated') or ''
     try: pub=parsedate_to_datetime(pub).isoformat()
@@ -184,20 +198,114 @@ def fetch_service(url):
         rows.append(service_row(entry))
     return rows
 
-def refresh_service(state, urls, now, previous_feed):
-    if not state['service'] and previous_feed.exists():
-        for entry in feedparser.parse(previous_feed.read_bytes()).entries:
-            if entry.get('link') and 'oeffentlichevergabe.de' not in entry.link:
-                row=service_row(entry);state['service'][canonical_key({'link':row['url']})]=row
-    urls=service_feeds.urls(urls)
-    with ThreadPoolExecutor(max_workers=2) as pool:
-        # Propagate any source error. No persistent files have been touched yet.
-        results=list(pool.map(fetch_service,urls))
-    for rows in results:
-        for row in rows:
-            state['service'][canonical_key({'link':row['url']})]=row
-    state['service']={key:row for key,row in state['service'].items() if not row['deadline'] or dt.datetime.fromisoformat(row['deadline'])>now}
-    print(f'service.bund.de: {len(urls)} Feeds gelesen, {len(state["service"])} offene Einträge gespeichert',flush=True)
+SERVICE_FIELDS=('externalId','title','creationDate','contractingAuthority','place','bidDeadline','cpv','detailUrl')
+
+class IncompleteService(ValueError):
+    """A service.bund.de export could not be read or interpreted reliably."""
+
+def service_deadline(value):
+    """Parse the structured bid deadline in Europe/Berlin without inventing a time.
+
+    The export renders deadlines that the portal shows as a bare date as local
+    midnight. Such values are kept as date-only deadlines that end with the day.
+    """
+    if value in (None,''):
+        return None,False
+    if not isinstance(value,str):
+        raise IncompleteService('Unrecognized bidDeadline value')
+    try:
+        parsed=dt.datetime.fromisoformat(value.replace('Z','+00:00'))
+    except ValueError as exc:
+        raise IncompleteService('Unrecognized bidDeadline value') from exc
+    parsed=parsed.replace(tzinfo=BERLIN) if parsed.tzinfo is None else parsed.astimezone(BERLIN)
+    if (parsed.hour,parsed.minute,parsed.second)==(0,0,0):
+        return parsed.replace(hour=23,minute=59,second=59),False
+    return parsed,True
+
+def service_json_row(item, term):
+    if not isinstance(item,dict) or any(k not in item for k in SERVICE_FIELDS):
+        raise IncompleteService('service.bund.de JSON entry lacks expected fields')
+    url=item['detailUrl'] if isinstance(item['detailUrl'],str) else ''
+    if not external_url(url) or not canonical_key({'link':url}).startswith('https://service.bund.de/ausschreibungen/'):
+        raise IncompleteService('service.bund.de JSON entry has no valid identity')
+    title=field_value(item['title'] if isinstance(item['title'],str) else '')
+    if not title:
+        raise IncompleteService('service.bund.de JSON entry has no title')
+    end,has_time=service_deadline(item['bidDeadline'])
+    publication=''
+    if isinstance(item['creationDate'],str) and item['creationDate']:
+        try:
+            publication=dt.datetime.fromisoformat(item['creationDate'].replace('Z','+00:00')).isoformat()
+        except ValueError as exc:
+            raise IncompleteService('Unrecognized creationDate value') from exc
+    remark=item.get('remark') if isinstance(item.get('remark'),str) else ''
+    soup=BeautifulSoup(remark,'html.parser')
+    place=item['place'] if isinstance(item['place'],str) else ''
+    cpv=sorted({c for c in re.findall(r'\b\d{8}(?:-\d)?\b',item['cpv'] or '')}) if isinstance(item['cpv'],str) else []
+    return dict(title=title,url=url,buyer=field_value(item['contractingAuthority'] if isinstance(item['contractingAuthority'],str) else ''),
+        location=field_value(place.splitlines()[0] if place.strip() else ''),description=soup.get_text(' ',strip=True),
+        deadline=end.isoformat() if end else '',deadline_kind='Angebotsfrist' if end else '',deadline_has_time=has_time,
+        publication=publication,source='service.bund.de',groups=[term],kind='competition',lot_id='',notice_id='',
+        external_id=field_value(str(item['externalId'] or '')),cpv=cpv,
+        category=field_value(item.get('category') if isinstance(item.get('category'),str) else ''),
+        procedure_type=field_value(item.get('procedureType') if isinstance(item.get('procedureType'),str) else ''),
+        regulation=field_value(item.get('procurementRegulation') if isinstance(item.get('procurementRegulation'),str) else ''),
+        documents=[a.get('href','') for a in soup.find_all('a',href=True)],service_body='')
+
+def fetch_service_json(term, url):
+    body=request_bytes(url)
+    try:
+        data=json.loads(body)
+    except (ValueError,UnicodeDecodeError) as exc:
+        raise IncompleteService(f'service.bund.de returned no JSON for "{term}"') from exc
+    if not isinstance(data,list):
+        raise IncompleteService(f'service.bund.de JSON for "{term}" is not a result list')
+    rows={}
+    for item in data:
+        row=service_json_row(item,term)
+        rows[canonical_key({'link':row['url']})]=row
+    return rows
+
+def refresh_service(state, urls, now, previous_feed, sleep=time.sleep):
+    """Read all 25 searches; a failed search keeps its previously known rows.
+
+    Raises IncompleteService only if no search could be read at all, so the last
+    valid inventory is preserved unchanged.
+    """
+    previous=state.get('service') or {}
+    meta=dict(state.get('service_meta') or {})
+    attempted=now.isoformat()
+    found,errors,ok_terms=({},[],[])
+    queries=service_feeds.json_urls(urls)
+    for index,(term,url) in enumerate(queries):
+        if index:
+            sleep(service_feeds.CRAWL_DELAY)
+        try:
+            rows=fetch_service_json(term,url)
+        except (IncompleteService, URLError, TimeoutError, OSError) as exc:
+            errors.append(f'{term}: {type(exc).__name__}: {exc}')
+            continue
+        ok_terms.append(term)
+        for key,row in rows.items():
+            if key in found:
+                found[key]['groups']=sorted(set(found[key]['groups'])|{term})
+            else:
+                found[key]=row
+    if not ok_terms:
+        raise IncompleteService('No service.bund.de search could be read: '+'; '.join(errors[:3]))
+    failed=set(term for term,_ in queries)-set(ok_terms)
+    # Feed absence is no cancellation: rows of failed searches remain until read again.
+    for key,row in previous.items():
+        if key not in found and failed & set(row.get('groups') or []):
+            found[key]=row
+    state['service']=found
+    complete=not errors
+    meta.update(attempted_at=attempted,last_success=attempted,queries=len(queries),queries_ok=len(ok_terms),
+                errors=errors,notices=len(found),complete=complete)
+    if complete:
+        meta['last_complete']=attempted
+    state['service_meta']=meta
+    print(f'service.bund.de: {len(ok_terms)}/{len(queries)} Suchen gelesen, {len(found)} Bekanntmachungen gespeichert',flush=True)
 
 def ov_rows(state, now):
     rows=[]
@@ -241,9 +349,13 @@ def merge_rows(ov, service, now):
     # Known closed/non-relevant original offers suppress exact stale cross-source copies.
     blocked={signature(r) for r in ov if r['status'] in ('Abgeschlossen','Abgelaufen') or r['rating']=='Nicht passend'}-{None}
     merged=0
+    from optirent_filter import UNRELATED_TRADES
     for source in service:
         row=dict(source)
-        if row['deadline'] and not keep_entry({'title':row['title'],'link':row['url'],'description':row.get('service_body','')},now=now)[0]:continue
+        # A proven past deadline removes the entry from the active feed; an
+        # unknown deadline never counts as expired.
+        if row['deadline'] and dt.datetime.fromisoformat(row['deadline'])<=now:continue
+        if UNRELATED_TRADES.search(row['title']):continue
         if signature(row) in blocked and signature(row) not in by_signature:continue
         candidates=by_signature.get(signature(row),[]) if signature(row) else []
         if not candidates:
@@ -335,7 +447,11 @@ def deadline_label(r):
 
 def description_html(r):
     e=html.escape
-    parts=[f'<p><b>{e(r["rating"])}</b> – {e(r["reason"])}</p>',f'<p>Vergabestelle: {e(r["buyer"])}<br>Erfüllungsort: {e(r["location"])}<br>{e(r["deadline_kind"] or "Frist")}: {e(deadline_label(r))}</p>',f'<p>{e(r["description"])}</p>',f'<p>Quellen: {e(", ".join(r["sources"]))}<br>Suchgruppen: {e(", ".join(r["groups"]))}</p>']
+    # Values follow the caption on the same line; the web view reads the first three.
+    extra=''
+    if r.get('external_id'):extra+=f'<br>Bekanntmachungs-ID: {e(r["external_id"])}'
+    if r.get('cpv'):extra+=f'<br>CPV: {e(", ".join(r["cpv"]))}'
+    parts=[f'<p><b>{e(r["rating"])}</b> – {e(r["reason"])}</p>',f'<p>Vergabestelle: {e(r["buyer"] or "unbekannt")}<br>Erfüllungsort: {e(r["location"] or "unbekannt")}<br>{e(r["deadline_kind"] or "Frist")}: {e(deadline_label(r))}{extra}</p>',f'<p>{e(r["description"])}</p>',f'<p>Quellen: {e(", ".join(r["sources"]))}<br>Suchgruppen: {e(", ".join(r["groups"]))}</p>']
     parts+=['<p><a href="'+e(url,quote=True)+'">Originalbekanntmachung</a></p>' for url in r['links'] if external_url(url)]
     return ''.join(parts)
 
@@ -370,7 +486,7 @@ PAGE = Template(r'''<!doctype html>
   header, form { margin-bottom: 1.5rem }
   header ul { padding-left: 1.25rem }
   .warning { color: #86320d }
-  form { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 2fr) minmax(0, 1fr); gap: .75rem }
+  form { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr); gap: .75rem }
   label { display: grid; gap: .25rem; font-weight: 600 }
   input, select, button { font: inherit; color: inherit; background: white; padding: .6rem;
     border: 1px solid #8198a3; border-radius: .35rem; min-width: 0; width: 100%; box-sizing: border-box }
@@ -411,6 +527,7 @@ PAGE = Template(r'''<!doctype html>
       <select id="scope">
         <option value="neu">Neue Ausschreibungen</option>
         <option value="aktiv">Alle aktiven Ausschreibungen</option>
+        <option value="pruefen">Frist unbekannt – prüfen</option>
         <option value="offen">Offene Meldungen</option>
         <option value="aenderungen">Änderungen und Berichtigungen</option>
         <option value="archiv">Archiv (Historie)</option>
@@ -419,6 +536,10 @@ PAGE = Template(r'''<!doctype html>
     <label>Suche <input type="search" id="search" placeholder="Titel, Ort oder Vergabestelle"></label>
     <label>Einstufung
       <select id="rating"><option value="">Alle</option><option>Passend</option><option>Prüfen</option></select>
+    </label>
+    <label>Frist
+      <select id="deadline-filter"><option value="">Alle</option><option value="active">Frist läuft</option>
+        <option value="unknown_deadline">Frist unbekannt</option><option value="expired">Frist abgelaufen</option></select>
     </label>
   </form>
   <noscript><p>Für die Ansichten ist JavaScript erforderlich. Der <a href="optirent-ausschreibungen.xml">aktive RSS-Feed</a>,
@@ -474,9 +595,12 @@ const fieldLabels = {
 };
 const views = {
   neu: {file: deltaFile, unit: 'Neuaufnahmen'},
-  aktiv: {file: feedFile, unit: 'Feed-Einträge'},
+  aktiv: {file: feedFile, unit: 'aktive Ausschreibungen mit laufender Frist',
+    note: 'Aktiver Feed mit belegter, noch laufender Angebots- oder Teilnahmefrist. Einträge ohne belegte Frist stehen unter „Frist unbekannt – prüfen“.'},
+  pruefen: {file: feedFile, unit: 'Einträge ohne belegte Frist',
+    note: 'Aktive Einträge, für die die Quelle keine Angebots- oder Teilnahmefrist liefert. Bitte die Frist in der Originalbekanntmachung prüfen. Eine unbekannte Frist gilt nicht als abgelaufen.'},
   offen: {file: deltaFile, unit: 'offene Meldeereignisse',
-    note: 'Ereignisse ohne Gesehen- oder Zustellbestätigung, einschließlich abgelaufener Einträge und Einträge außerhalb des RSS-Feeds.'},
+    note: 'Ereignisse ohne Gesehen- oder Zustellbestätigung. Ereignisse zu nachweislich abgelaufenen Ausschreibungen werden technisch archiviert (keine Gesehen-Bestätigung) und stehen in der Historie. Einträge mit unbekannter Frist bleiben offen.'},
   aenderungen: {file: historyFile, unit: 'Änderungs- und Berichtigungsereignisse',
     note: 'Erfasste Änderungen und Berichtigungen aus der Historie, einschließlich bereits gemeldeter Ereignisse.'},
   archiv: {file: historyFile, unit: 'Bekanntmachungs-/Losdatensätze',
@@ -484,7 +608,7 @@ const views = {
 };
 
 const byId = id => document.getElementById(id);
-const scope = byId('scope'), search = byId('search'), rating = byId('rating');
+const scope = byId('scope'), search = byId('search'), rating = byId('rating'), deadlineFilter = byId('deadline-filter');
 const results = byId('results'), count = byId('count'), error = byId('error'), retry = byId('retry');
 const seenAll = byId('seen-all'), seenStatus = byId('seen-status'), seenDialog = byId('seen-dialog');
 const deviceButton = byId('seen-device'), deviceDialog = byId('device-dialog');
@@ -531,10 +655,12 @@ function readFeed(xml) {
         lotId ||= url.searchParams.get('lotId');
       }
     }
+    const known = value => value && value !== 'unbekannt' ? value : '';
     return {
-      key, title, rating, notice_id: noticeId, lot_id: lotId,
-      original_source: original, buyer: buyer?.replace(/^Vergabestelle:\s*/, ''),
-      location: location?.replace(/^Erfüllungsort:\s*/, ''), deadline_text: deadline?.trim(),
+      key, title, rating, notice_id: noticeId, lot_id: lotId, publication: text('pubDate'),
+      original_source: original, buyer: known(buyer?.replace(/^Vergabestelle:\s*/, '').trim()),
+      location: known(location?.replace(/^Erfüllungsort:\s*/, '').trim()), deadline_text: deadline?.trim(),
+      deadline: /Keine Frist/.test(deadline || '') ? '' : (deadline || '').replace(/^[^:]*:\s*/, '').trim(),
       description: [assessment, description, groups].map(p => p?.textContent).filter(Boolean).join('\n'),
       sources: Array.from(body.content.querySelectorAll('a[href]'), a => a.getAttribute('href'))
     };
@@ -819,7 +945,9 @@ function stamp(value, dateOnly = false) {
 
 function deadlineInfo(row) {
   if (row.deadline_text) return row.deadline_text;
-  if (!row.deadline) return 'Keine Frist angegeben – prüfen';
+  if (!row.deadline || /Keine Frist/.test(row.deadline)) return 'Keine Frist angegeben – prüfen';
+  // German dates (dd.mm.yyyy) must not pass through Date(), which reads them as US dates.
+  if (/^\d{2}\.\d{2}\.\d{4}/.test(row.deadline)) return 'Erfasste Frist: ' + row.deadline;
   // The compact history format lacks a date-only flag. A synthesized end of day
   // must not be presented as a time supplied by the authority.
   const dayOnly = /^\d{4}-\d{2}-\d{2}(?:$|T23:59:59)/.test(row.deadline);
@@ -841,6 +969,16 @@ function deadlinePassed(row) {
   return Date.parse(row.deadline) <= Date.parse(snapshot);
 }
 
+// active | unknown_deadline | expired. An unknown deadline never counts as expired.
+function deadlineState(row, event) {
+  if (event?.sales_state) return event.sales_state;
+  const value = row?.deadline || '';
+  if (!value || /Keine Frist|^unbekannt$/i.test(value)) return 'unknown_deadline';
+  const legacy = /^\d{2}\.\d{2}\.\d{4}/.test(value);
+  if (!legacy && !Number.isFinite(Date.parse(value))) return 'unknown_deadline';
+  return deadlinePassed(row) ? 'expired' : 'active';
+}
+
 function eventName(event) {
   return eventLabels[event.kind] || event.kind;
 }
@@ -849,6 +987,8 @@ function eventState(event) {
   const states = [];
   if (event.seen_at) states.push('Gesehen am ' + stamp(event.seen_at));
   if (event.reported_at) states.push('Gemeldet am ' + stamp(event.reported_at));
+  if (event.archived) states.push('Technisch archiviert am ' + stamp(event.archived.at)
+    + ' (Frist abgelaufen' + (event.archived.deadline ? ': ' + event.archived.deadline : '') + '; keine Gesehen-Bestätigung)');
   return states.join(' · ') || (event.report_required ? 'Offen' : 'Ohne Meldepflicht');
 }
 
@@ -908,13 +1048,18 @@ function renderCard(row, event, record, history) {
   } else {
     title.textContent = titleText;
   }
+  const state = deadlineState(row, event);
+  card.dataset.deadline = state;
   card.append(title, element('p', 'Vergabestelle: ' + (row.buyer || 'unbekannt')
-    + ' · Ort: ' + (row.location || 'unbekannt')), element('p', deadlineInfo(row)));
+    + ' · Ort: ' + (row.location || 'unbekannt')),
+    element('p', deadlineInfo(row) + (state === 'unknown_deadline' ? ' · Frist unbekannt – prüfen' : '')));
   const availability = windowStatus(record?.current || row, event?.current_status || record?.current.status || row.status);
   if (availability) card.append(element('p', availability));
-  if (event) card.append(element('p', 'Erfasst am ' + stamp(event.observed_at) + ' · ' + eventState(event)));
-  if (record && !event) card.append(element('p', 'Erstmals erfasst am ' + stamp(record.first_seen)
-    + ' · Zuletzt erfasst am ' + stamp(record.last_seen)));
+  const firstSeen = event?.first_seen || record?.first_seen;
+  card.append(element('p', 'Veröffentlicht am ' + stamp(row.publication, true)
+    + (firstSeen ? ' · Erstmals erfasst am ' + stamp(firstSeen) : '')));
+  if (event) card.append(element('p', 'Ereignis erfasst am ' + stamp(event.observed_at) + ' · ' + eventState(event)));
+  if (record && !event) card.append(element('p', 'Zuletzt erfasst am ' + stamp(record.last_seen)));
   if (row.lot_id || row.procedure_id) {
     card.append(element('small', 'Verfahrenskennung: ' + (row.procedure_id || 'unbekannt')
       + ' · Los-ID: ' + (row.lot_id || 'unbekannt')));
@@ -952,15 +1097,18 @@ function newerFirst(left, right) {
 }
 
 function viewRows(view, data) {
-  if (view === 'aktiv') return data.map(row => ({row}));
+  if (view === 'aktiv') return data.filter(row => deadlineState(row) !== 'unknown_deadline').map(row => ({row}));
+  if (view === 'pruefen') return data.filter(row => deadlineState(row) === 'unknown_deadline').map(row => ({row}));
   if (view === 'archiv') return Object.values(data.records)
     .sort((a, b) => newerFirst(a.last_seen, b.last_seen) || a.current.title.localeCompare(b.current.title, 'de'))
     .map(record => ({row: record.current, record, history: data}));
   const events = view === 'offen' ? data.pending_events : view === 'neu'
     ? data.daily_events.filter(event => event.kind === 'new')
     : data.events.filter(event => event.kind === 'changed' || event.kind === 'correction');
+  // Show the latest corrected data of the record; the event keeps its original
+  // before/after values for the change list.
   return [...events].sort((a, b) => newerFirst(a.observed_at, b.observed_at)).map(event => ({
-    row: event.after, event, record: data.records?.[event.key]
+    row: event.current || data.records?.[event.key]?.current || event.after, event, record: data.records?.[event.key]
   }));
 }
 
@@ -973,7 +1121,8 @@ function filter() {
   const query = normalize(search.value);
   let matches = 0;
   for (const {card, searchText, row} of visibleCards) {
-    card.hidden = Boolean((rating.value && row.rating !== rating.value) || !searchText.includes(query));
+    card.hidden = Boolean((rating.value && row.rating !== rating.value) || !searchText.includes(query)
+      || (deadlineFilter.value && card.dataset.deadline !== deadlineFilter.value));
     if (!card.hidden) matches++;
   }
   const total = visibleCards.length;
@@ -1046,6 +1195,7 @@ function syncView() {
 }
 search.addEventListener('input', filter);
 rating.addEventListener('change', filter);
+deadlineFilter.addEventListener('change', filter);
 scope.addEventListener('change', () => { location.hash = scope.value; });
 byId('filters').addEventListener('submit', event => event.preventDefault());
 retry.addEventListener('click', show);
@@ -1099,7 +1249,10 @@ def page_html(status):
         else:
             coverage = 'Abruf vollständig' if complete else 'Abruf unvollständig · letzter verfügbarer Bestand'
         if prefix == 'service' and status.get('service_status') == 'partial':
-            coverage = '25 Suchfeeds abgerufen · Vollständigkeit und Fristen teilweise nicht belegt'
+            coverage = (f'{status.get("service_queries_ok", "?")} von {status.get("service_queries", 25)} Suchen gelesen'
+                        ' · fehlgeschlagene Suchen behalten den letzten bekannten Bestand')
+        if prefix == 'service' and status.get('service_unknown_deadlines'):
+            coverage += f' · {status["service_unknown_deadlines"]} Bekanntmachungen ohne Angebotsfrist im Export'
         sources.append(dict(name=name, complete=complete, coverage=coverage))
     if 'evergabe_status' in status:
         complete = status['evergabe_status'] == 'complete'
@@ -1112,14 +1265,20 @@ def page_html(status):
     return PAGE.render(updated_at=status['updated_at'], updated_at_display=status['updated_at_display'],
                        sources=sources).encode('utf-8')
 
-def publish(state, rows, status, root, seen_state, history_rows=None):
+def publish(state, rows, status, root, seen_state, history_rows=None, known_history_rows=None):
+    """known_history_rows update only notices the history already knows.
+
+    They carry corrected data for notices that left the active feed (for example
+    with a proven past deadline) without opening records for long-expired notices.
+    """
     warnings=[]
     if status.get('ov_status')=='stale':
         warnings.append('öffentlichevergabe.de ist nur bis '+str(status['through'])+' vollständig importiert')
     if status.get('ted_status')=='stale':
         warnings.append('TED ist nur bis '+str(status.get('ted_through') or 'unbekannt')+' vollständig importiert')
     if status.get('service_status')=='partial':
-        warnings.append('service.bund.de: 25 Suchfeeds abgerufen; Vollständigkeit und Fristen teilweise nicht belegt')
+        warnings.append('service.bund.de: '+str(status.get('service_queries_ok','?'))+' von '
+                        +str(status.get('service_queries',25))+' Suchen gelesen; für fehlgeschlagene Suchen gilt der letzte bekannte Bestand')
     if status.get('service_status')=='stale':
         warnings.append('service.bund.de konnte nicht aktuell abgerufen werden; letzter verfügbarer Bestand')
     if status.get('evergabe_status') in ('stale', 'partial'):
@@ -1142,6 +1301,10 @@ def publish(state, rows, status, root, seen_state, history_rows=None):
     if history_rows:
         current={r['key'] for r in observed}
         observed.extend(r for r in history_rows if r['key'] not in current)
+    if known_history_rows:
+        current={r['key'] for r in observed}
+        observed.extend(r for r in known_history_rows
+                        if r['key'] not in current and r['key'] in history['records'])
     radar_history.capture(history,observed,status['updated_at'],
                           'feed:'+hashlib.sha256(feed).hexdigest(),
                           {'ov_status':status.get('ov_status'),'through':status.get('through'),
@@ -1185,10 +1348,27 @@ def run(root=Path('.'), bootstrap_cache=None):
     except (URLError, TimeoutError, ET.ParseError, ValueError) as exc:
         service_error=f'{type(exc).__name__}: {exc}'
         print(f'WARNUNG: service.bund.de unvollständig: {service_error}; letzter Stand bleibt erhalten.',flush=True)
+        # Record the failed attempt without touching the last valid inventory.
+        meta=dict(state.get('service_meta') or {})
+        meta.update(attempted_at=now.isoformat(),errors=[service_error],complete=False,queries_ok=0)
+        state['service_meta']=meta
     else:
         state=service_candidate
     official_rows=ov_rows(state,now)
     rows,merged=merge_rows(official_rows,state['service'].values(),now)
+    service_all=list(state['service'].values())
+    service_expired=[r for r in service_all if r['deadline'] and dt.datetime.fromisoformat(r['deadline'])<=now]
+    service_counts=dict(unknown_deadlines=sum(not r['deadline'] for r in service_all),expired=len(service_expired),
+                        active=len(service_all)-len(service_expired)-sum(not r['deadline'] for r in service_all))
+    # Expired service notices leave the active feed. History learns their proven
+    # deadline, so earlier open events can be archived without a seen receipt.
+    service_history=[]
+    for r in service_expired:
+        item=dict(r,rating='Prüfen',reason='Treffer aus den service.bund.de-Suchfeeds; Angebotsfrist abgelaufen.',
+                  sources=[r['source']],links=[r['url']],guid=canonical_key({'link':r['url']}))
+        parsed=radar_history.parse_feed(rss_bytes([item],now),state)[0]
+        parsed.update(status='not_in_feed',rss_present=False,source_status='Abgelaufen')
+        service_history.append(parsed)
     ted_error=None; ted_count=0
     try:
         ted_count=ted.refresh(state,through,ted.terms_from_urls(urls),ingest,initial_state)
@@ -1242,13 +1422,37 @@ def run(root=Path('.'), bootstrap_cache=None):
     present_extras = {r['key'] for r in extras}
     extras.extend(r for r in ev_extras if r['key'] not in present_extras)
     today_new=track_new(seen_state,rows,now)
+    service_meta=state.get('service_meta') or {}
+    service_status='stale' if service_error else ('complete' if service_meta.get('complete') else 'partial')
+    ev_rows=list(ev_state.get('rows',{}).values())
+    ev_expired=sum(bool(r['deadline']) and dt.datetime.fromisoformat(r['deadline'])<=now for r in ev_rows)
+    ev_unknown=sum(not r['deadline'] for r in ev_rows)
+    if not ev_error and not ev_state.get('pending_details'):
+        state['evergabe_last_complete']=ev_state.get('through')
+    if not ev_error:
+        state['evergabe_last_success']=ev_state.get('attempted_at')
     status={'updated_at':now.isoformat(),'updated_at_display':now.strftime('%d.%m.%Y %H:%M %Z'),
             'through':state.get('last_day') or 'nicht verfügbar',
             'ov_target_through':through.isoformat(),'ov_status':'stale' if ov_error else 'complete',
             'ov_error':ov_error,
-            'service_status':'stale' if service_error else 'partial',
-            'service_error':service_error,
-            'service_feed_count':25 if not service_error else 0,
+            'service_status':service_status,
+            'service_error':service_error or ('; '.join(service_meta.get('errors') or []) or None),
+            'service_feed_count':service_meta.get('queries_ok',0) if not service_error else 0,
+            'service_source':'JSON-Export /export/tender.json (25 Suchbegriffe)',
+            'service_last_attempt':service_meta.get('attempted_at'),
+            'service_last_success':service_meta.get('last_success'),
+            'service_last_complete':service_meta.get('last_complete'),
+            'service_queries':service_meta.get('queries',25),
+            'service_queries_ok':service_meta.get('queries_ok',0) if not service_error else 0,
+            'service_notices_found':len(service_all),
+            'service_detail_pages':'nicht abgerufen: robots.txt von service.bund.de schließt /ausschreibungen für automatische Abrufe aus; Felder stammen aus dem JSON-Export',
+            'service_detail_pages_read':0,
+            'service_detail_pages_failed':0,
+            'service_unknown_deadlines':service_counts['unknown_deadlines'],
+            'service_expired':service_counts['expired'],
+            'service_active':service_counts['active'],
+            'service_duplicates_merged':merged,
+            'service_errors':[service_error] if service_error else (service_meta.get('errors') or []),
             'ted_status':'stale' if ted_error else 'complete',
             'ted_error':ted_error,'ted_through':(state.get('ted') or {}).get('last_day'),
             'ted_imported':ted_count,
@@ -1258,6 +1462,15 @@ def run(root=Path('.'), bootstrap_cache=None):
             'evergabe_attempted_at':ev_state.get('attempted_at'),
             'evergabe_pending_details':{key:value['error'] for key,value in ev_state.get('pending_details', {}).items()},
             'evergabe_query_counts':ev_state.get('query_counts'),'evergabe_duplicates_merged':ev_merged,
+            'evergabe_last_attempt':now.isoformat() if ev_error else ev_state.get('attempted_at'),
+            'evergabe_last_success':state.get('evergabe_last_success'),
+            'evergabe_last_complete':state.get('evergabe_last_complete') or ev_state.get('through'),
+            'evergabe_queries_ok':len(ev_state.get('query_counts') or {}) if not ev_error else 0,
+            'evergabe_details_read':ev_state.get('details_read'),
+            'evergabe_details_failed':len(ev_state.get('pending_details', {})),
+            'evergabe_unknown_deadlines':ev_unknown,'evergabe_expired':ev_expired,
+            'evergabe_active':len(ev_rows)-ev_expired-ev_unknown,
+            'evergabe_errors':([ev_error] if ev_error else [])+[f'{key}: {value["error"]}' for key,value in ev_state.get('pending_details', {}).items()],
             'bootstrap_since':'2026-09-01','items':len(rows),
             'new_items':sum(r['guid'] in today_new for r in rows),
             'new_passend':sum(r['guid'] in today_new and r['rating']=='Passend' for r in rows),
@@ -1272,9 +1485,10 @@ def run(root=Path('.'), bootstrap_cache=None):
                            'evergabe-online.de coverage is a public search snapshot, not an export by publication day']
                            +(['öffentlichevergabe.de import is stale; verified watermark was preserved'] if ov_error else [])
                            +(['service.bund.de import is stale; prior service state was preserved'] if service_error else [])
-                           +(['service.bund.de search feeds were read; no source completeness watermark and some notices lack deadlines'] if not service_error else [])
+                           +(['service.bund.de: some searches failed; their previously known notices were kept'] if service_status=='partial' else [])
+                           +(['service.bund.de JSON export has no bidDeadline for some notices; these are listed for manual review'] if service_counts['unknown_deadlines'] else [])
                            +(['TED import is stale; verified watermark was preserved'] if ted_error else [])}
-    publish(state,rows,status,root,seen_state,extras)
+    publish(state,rows,status,root,seen_state,extras,service_history)
     print(json.dumps(status,ensure_ascii=False,indent=2))
 
 if __name__=='__main__':
