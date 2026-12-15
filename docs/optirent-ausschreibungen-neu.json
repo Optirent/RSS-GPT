@@ -2,8 +2,8 @@
   "schema": 1,
   "day": "2026-12-15",
   "snapshot": {
-    "id": "feed:649562c4eef35096a17eb964569d4d2956f7ea05d3708fafaf82fe5eea74fd21",
-    "observed_at": "2026-12-15T11:20:15.828823+01:00",
+    "id": "feed:fafed961e6305d080c948be6fa87c9cf42d81580adc5e3b83bc0bdb5b2ae8ddd",
+    "observed_at": "2026-12-15T11:42:01.175026+01:00",
     "day": "2026-12-15",
     "entries": 285,
     "ov_status": "complete",
@@ -13,7 +13,7 @@
     "ted_status": "complete",
     "ted_through": "2026-12-14",
     "evergabe_status": "complete",
-    "evergabe_through": "2026-12-15T11:35:37.755451+01:00",
+    "evergabe_through": "2026-12-15T11:57:38.832234+01:00",
     "rss_entries": 157
   },
   "daily_events": [
@@ -38,7 +38,7 @@
       "seen_id": "radar-web:e0c52390-5676-4166-9959-18b88a82f2c2",
       "current_status": "in_feed",
       "first_seen": "2026-12-14T08:28:42.277493+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:c3f6a188-2ac6-4fa4-826b-64ede8845d92:LOT-0001",
@@ -107,7 +107,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T08:28:42.277493+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:c3f6a188-2ac6-4fa4-826b-64ede8845d92:LOT-0002",
@@ -176,7 +176,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T08:28:42.277493+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:c3f6a188-2ac6-4fa4-826b-64ede8845d92:LOT-0003",
@@ -245,7 +245,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T08:28:42.277493+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:c3f6a188-2ac6-4fa4-826b-64ede8845d92:LOT-0004",
@@ -314,7 +314,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T08:28:42.277493+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:c3f6a188-2ac6-4fa4-826b-64ede8845d92:LOT-0005",
@@ -380,7 +380,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T08:28:42.277493+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:c1e667be-264c-40f4-a820-17ad978398c9:LOT-0000",
@@ -448,7 +448,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-13T20:55:29.878992+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:04545ff6-42d4-4484-8a79-6bd2a932e57f:LOT-0001",
@@ -512,7 +512,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T08:28:42.277493+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:ce8bcbd6-e47a-420a-8e22-b4663cd15623:LOT-0000",
@@ -576,7 +576,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T08:28:42.277493+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:356ac438-071b-4eda-a21a-a842dd06a434:LOT-0000",
@@ -644,7 +644,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T08:28:42.277493+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:dc00f974-00a8-430b-bdfc-b27b4961988b:LOT-0000",
@@ -713,7 +713,7 @@
       },
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=22023",
@@ -781,7 +781,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-15T05:59:07.390740+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=30265",
@@ -837,7 +837,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=25842",
@@ -898,7 +898,7 @@
       },
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=22203",
@@ -955,7 +955,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=24018",
@@ -1016,7 +1016,7 @@
       },
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=22842",
@@ -1073,7 +1073,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=23216",
@@ -1134,7 +1134,7 @@
       },
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=22654",
@@ -1197,7 +1197,7 @@
       },
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=23047",
@@ -1260,7 +1260,7 @@
       },
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=22866",
@@ -1317,7 +1317,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=24029",
@@ -1372,7 +1372,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=22344",
@@ -1433,7 +1433,7 @@
       },
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=22698",
@@ -1496,7 +1496,7 @@
       },
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=22705",
@@ -1559,7 +1559,7 @@
       },
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=22457",
@@ -1622,7 +1622,7 @@
       },
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=21777",
@@ -1685,7 +1685,7 @@
       },
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=22044",
@@ -1748,7 +1748,7 @@
       },
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=22459",
@@ -1811,7 +1811,7 @@
       },
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=22732",
@@ -1874,7 +1874,7 @@
       },
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=22005",
@@ -1931,7 +1931,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=23180",
@@ -1992,7 +1992,7 @@
       },
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=22409",
@@ -2055,7 +2055,7 @@
       },
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=22025",
@@ -2112,7 +2112,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=24034",
@@ -2184,7 +2184,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-15T05:59:07.390740+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:65d2e3cf-f774-41e9-8441-12e50d06b1d1:LOT-0001",
@@ -2262,7 +2262,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-15T05:59:07.390740+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:cbd9066b-80bd-433a-a9f9-aed72835a4db:LOT-0001",
@@ -2331,7 +2331,7 @@
       },
       "current_status": "ted_only",
       "first_seen": "2026-11-14T05:43:32Z",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "ov:66c91d10-2a39-4f68-b2c5-4bd1e999dd43:LOT-0000",
@@ -2402,7 +2402,7 @@
       },
       "current_status": "ted_only",
       "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "ov:ea713167-21f1-4510-bd8b-5cc027906b4d:LOT-0000",
@@ -2467,7 +2467,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-18T05:56:31Z",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:af21dfb5-6ac7-496c-a1f6-541851313e5a:LOT-0000",
@@ -2548,7 +2548,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-12-15T05:59:07.390740+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:169b08c6-1b80-42c2-b0ef-344e615b9dee:LOT-0000",
@@ -2629,7 +2629,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-12-15T05:59:07.390740+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:e3d9d781-310e-453e-8bb6-575346830292:LOT-0001",
@@ -2709,7 +2709,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-15T11:20:15.828823+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:26097128:LOT-0000",
@@ -2788,7 +2788,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-15T11:20:15.828823+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:26068678:LOT-0000",
@@ -2867,7 +2867,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-15T11:20:15.828823+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:26072136:LOT-0000",
@@ -2950,7 +2950,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-15T11:20:15.828823+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:26072140:LOT-0000",
@@ -3020,7 +3020,7 @@
       },
       "current_status": "ted_only",
       "first_seen": "2026-11-15T05:45:49Z",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "ov:7a39f552-515d-4a0a-8c02-fb0b579f07c8:LOT-0001",
@@ -3091,7 +3091,7 @@
       },
       "current_status": "ted_only",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0001",
@@ -3166,7 +3166,7 @@
       },
       "current_status": "ted_only",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0002",
@@ -3241,7 +3241,7 @@
       },
       "current_status": "ted_only",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0003",
@@ -3316,7 +3316,7 @@
       },
       "current_status": "ted_only",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0004",
@@ -3391,7 +3391,7 @@
       },
       "current_status": "ted_only",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0005",
@@ -3466,7 +3466,7 @@
       },
       "current_status": "ted_only",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0006",
@@ -3541,7 +3541,7 @@
       },
       "current_status": "ted_only",
       "first_seen": "2026-11-26T10:59:36.123855+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "ov:02857639-cfaa-4900-b001-8a4ad0ce035f:LOT-0007",
@@ -3609,7 +3609,7 @@
       "receipt_id": null,
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=1885",
@@ -3669,7 +3669,7 @@
       "receipt_id": null,
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=2312",
@@ -3729,7 +3729,7 @@
       "receipt_id": null,
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=2313",
@@ -3789,7 +3789,7 @@
       "receipt_id": null,
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=2766",
@@ -3849,7 +3849,7 @@
       "receipt_id": null,
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=20916",
@@ -3909,7 +3909,7 @@
       "receipt_id": null,
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=21777",
@@ -3969,7 +3969,7 @@
       "receipt_id": null,
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=22044",
@@ -4029,7 +4029,7 @@
       "receipt_id": null,
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=22409",
@@ -4089,7 +4089,7 @@
       "receipt_id": null,
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=22457",
@@ -4149,7 +4149,7 @@
       "receipt_id": null,
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=22698",
@@ -4209,7 +4209,7 @@
       "receipt_id": null,
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=22842",
@@ -4269,7 +4269,7 @@
       "receipt_id": null,
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=22732",
@@ -4329,7 +4329,7 @@
       "receipt_id": null,
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=22459",
@@ -4389,7 +4389,7 @@
       "receipt_id": null,
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=22866",
@@ -4449,7 +4449,7 @@
       "receipt_id": null,
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=22023",
@@ -4509,7 +4509,7 @@
       "receipt_id": null,
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=24159",
@@ -4571,7 +4571,7 @@
       "receipt_id": null,
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=24180",
@@ -4633,7 +4633,7 @@
       "receipt_id": null,
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=2926",
@@ -4695,7 +4695,7 @@
       "receipt_id": null,
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=2461",
@@ -4755,7 +4755,7 @@
       "receipt_id": null,
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=22005",
@@ -4815,7 +4815,7 @@
       "receipt_id": null,
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=23047",
@@ -4875,7 +4875,7 @@
       "receipt_id": null,
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=22203",
@@ -4935,7 +4935,7 @@
       "receipt_id": null,
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=19410",
@@ -4997,7 +4997,7 @@
       "receipt_id": null,
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=19485",
@@ -5059,7 +5059,7 @@
       "receipt_id": null,
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=19685",
@@ -5121,7 +5121,7 @@
       "receipt_id": null,
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=19725",
@@ -5183,7 +5183,7 @@
       "receipt_id": null,
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=19728",
@@ -5245,7 +5245,7 @@
       "receipt_id": null,
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=19758",
@@ -5307,7 +5307,7 @@
       "receipt_id": null,
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=22025",
@@ -5367,7 +5367,7 @@
       "receipt_id": null,
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=26020",
@@ -5429,7 +5429,7 @@
       "receipt_id": null,
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=26514",
@@ -5491,7 +5491,7 @@
       "receipt_id": null,
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=29242",
@@ -5553,7 +5553,7 @@
       "receipt_id": null,
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=22654",
@@ -5613,7 +5613,7 @@
       "receipt_id": null,
       "current_status": "not_in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "expired",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=22705",
@@ -6556,8 +6556,8 @@
         "rss_guid": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=23706",
         "title": "Baustelleneinrichtung - Denkmalgerechte Sanierung und Umbau Schloss Droyßig",
         "rating": "Prüfen",
-        "buyer": "Erfüllungsort:",
-        "location": "Angebotsfrist: Keine Frist angegeben – prüfen",
+        "buyer": "",
+        "location": "",
         "procedure_id": null,
         "deadline": "Keine Frist angegeben – prüfen",
         "publication": "Mon, 07 Dec 2026 12:46:04 +0100",
@@ -6610,8 +6610,8 @@
         "rss_guid": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=20198",
         "title": "Bildungscampus - Neue Oberschule in Görlitz | Los 2703 - Mobile Trennwände | Offenes Verfahren gemäß § 3 Nr. 1 VOB/A EU",
         "rating": "Prüfen",
-        "buyer": "Erfüllungsort:",
-        "location": "Angebotsfrist: Keine Frist angegeben – prüfen",
+        "buyer": "",
+        "location": "",
         "procedure_id": null,
         "deadline": "Keine Frist angegeben – prüfen",
         "publication": "Mon, 16 Nov 2026 07:22:03 +0100",
@@ -6664,8 +6664,8 @@
         "rss_guid": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=812",
         "title": "Errichtung eines modularen Sanitärkomplexes im Erholungspark Mondsee, Los 2: Modulbau mit Sekundärdach",
         "rating": "Prüfen",
-        "buyer": "Erfüllungsort:",
-        "location": "Angebotsfrist: Keine Frist angegeben – prüfen",
+        "buyer": "",
+        "location": "",
         "procedure_id": null,
         "deadline": "Keine Frist angegeben – prüfen",
         "publication": "Mon, 30 Nov 2026 14:59:21 +0100",
@@ -6718,8 +6718,8 @@
         "rss_guid": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=21612",
         "title": "Erweiterung Förderschule Gerhard Schöne WMS - Los 11 Bautischlerarbeiten,",
         "rating": "Prüfen",
-        "buyer": "Erfüllungsort:",
-        "location": "Angebotsfrist: Keine Frist angegeben – prüfen",
+        "buyer": "",
+        "location": "",
         "procedure_id": null,
         "deadline": "Keine Frist angegeben – prüfen",
         "publication": "Tue, 24 Nov 2026 09:54:03 +0100",
@@ -6772,8 +6772,8 @@
         "rss_guid": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=21364",
         "title": "Stadt Zerbst/Anhalt - Anlieferung und Aufbau einer Messehalle für eine Veranstaltung im Schlossgarten Zerbst/Anhalt für Mai 2027",
         "rating": "Prüfen",
-        "buyer": "Erfüllungsort:",
-        "location": "Angebotsfrist: Keine Frist angegeben – prüfen",
+        "buyer": "",
+        "location": "",
         "procedure_id": null,
         "deadline": "Keine Frist angegeben – prüfen",
         "publication": "Tue, 17 Nov 2026 09:00:03 +0100",
@@ -6826,8 +6826,8 @@
         "rss_guid": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=18261",
         "title": "Umstrukturierung Stromversorgung 1. BA - Neubau Leitwarte Werkfeuerwehr | Generalunternehmer Modulbau",
         "rating": "Prüfen",
-        "buyer": "Erfüllungsort:",
-        "location": "Angebotsfrist: Keine Frist angegeben – prüfen",
+        "buyer": "",
+        "location": "",
         "procedure_id": null,
         "deadline": "Keine Frist angegeben – prüfen",
         "publication": "Wed, 25 Nov 2026 05:47:10 +0100",
@@ -6880,8 +6880,8 @@
         "rss_guid": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=4640",
         "title": "Verbesserung Betreuungs- und Essenssituation an der Mönchhofschule in Heidelberg -Containeranlage-",
         "rating": "Prüfen",
-        "buyer": "Erfüllungsort:",
-        "location": "Angebotsfrist: Keine Frist angegeben – prüfen",
+        "buyer": "",
+        "location": "",
         "procedure_id": null,
         "deadline": "Keine Frist angegeben – prüfen",
         "publication": "Thu, 26 Nov 2026 07:53:15 +0100",
@@ -6934,8 +6934,8 @@
         "rss_guid": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=6929",
         "title": "Sonderpädagogisches Förderzentrum Viechtach - Interimsmaßnahme schulvorbereitende Einrichtung: Tiefbauarbeiten - Fundamentarbeiten für Containeranlage",
         "rating": "Prüfen",
-        "buyer": "Erfüllungsort:",
-        "location": "Angebotsfrist: Keine Frist angegeben – prüfen",
+        "buyer": "",
+        "location": "",
         "procedure_id": null,
         "deadline": "Keine Frist angegeben – prüfen",
         "publication": "Tue, 30 Jun 2026 11:57:44 +0200",
@@ -6998,7 +6998,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T08:28:42.277493+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:c1e667be-264c-40f4-a820-17ad978398c9:LOT-0000",
@@ -7081,7 +7081,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T08:28:42.277493+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:ce8bcbd6-e47a-420a-8e22-b4663cd15623:LOT-0000",
@@ -7160,7 +7160,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T08:28:42.277493+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:356ac438-071b-4eda-a21a-a842dd06a434:LOT-0000",
@@ -7243,7 +7243,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T08:28:42.277493+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:dc00f974-00a8-430b-bdfc-b27b4961988b:LOT-0000",
@@ -7308,7 +7308,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-18T05:56:31Z",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:af21dfb5-6ac7-496c-a1f6-541851313e5a:LOT-0000",
@@ -7387,7 +7387,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T08:28:42.277493+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:c3f6a188-2ac6-4fa4-826b-64ede8845d92:LOT-0001",
@@ -7467,7 +7467,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T08:28:42.277493+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:c3f6a188-2ac6-4fa4-826b-64ede8845d92:LOT-0002",
@@ -7547,7 +7547,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T08:28:42.277493+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:c3f6a188-2ac6-4fa4-826b-64ede8845d92:LOT-0003",
@@ -7627,7 +7627,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T08:28:42.277493+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:c3f6a188-2ac6-4fa4-826b-64ede8845d92:LOT-0004",
@@ -7707,7 +7707,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T08:28:42.277493+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:c3f6a188-2ac6-4fa4-826b-64ede8845d92:LOT-0005",
@@ -8105,7 +8105,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=15456",
@@ -8181,8 +8181,8 @@
         "rss_guid": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=23706",
         "title": "Baustelleneinrichtung - Denkmalgerechte Sanierung und Umbau Schloss Droyßig",
         "rating": "Prüfen",
-        "buyer": "Erfüllungsort:",
-        "location": "Angebotsfrist: Keine Frist angegeben – prüfen",
+        "buyer": "",
+        "location": "",
         "procedure_id": null,
         "deadline": "Keine Frist angegeben – prüfen",
         "publication": "Mon, 07 Dec 2026 12:46:04 +0100",
@@ -8246,8 +8246,8 @@
         "rss_guid": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=20198",
         "title": "Bildungscampus - Neue Oberschule in Görlitz | Los 2703 - Mobile Trennwände | Offenes Verfahren gemäß § 3 Nr. 1 VOB/A EU",
         "rating": "Prüfen",
-        "buyer": "Erfüllungsort:",
-        "location": "Angebotsfrist: Keine Frist angegeben – prüfen",
+        "buyer": "",
+        "location": "",
         "procedure_id": null,
         "deadline": "Keine Frist angegeben – prüfen",
         "publication": "Mon, 16 Nov 2026 07:22:03 +0100",
@@ -8302,7 +8302,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=25842",
@@ -8368,7 +8368,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=24018",
@@ -8434,7 +8434,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=20460",
@@ -8509,8 +8509,8 @@
         "rss_guid": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=812",
         "title": "Errichtung eines modularen Sanitärkomplexes im Erholungspark Mondsee, Los 2: Modulbau mit Sekundärdach",
         "rating": "Prüfen",
-        "buyer": "Erfüllungsort:",
-        "location": "Angebotsfrist: Keine Frist angegeben – prüfen",
+        "buyer": "",
+        "location": "",
         "procedure_id": null,
         "deadline": "Keine Frist angegeben – prüfen",
         "publication": "Mon, 30 Nov 2026 14:59:21 +0100",
@@ -8565,7 +8565,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=23216",
@@ -8640,8 +8640,8 @@
         "rss_guid": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=21612",
         "title": "Erweiterung Förderschule Gerhard Schöne WMS - Los 11 Bautischlerarbeiten,",
         "rating": "Prüfen",
-        "buyer": "Erfüllungsort:",
-        "location": "Angebotsfrist: Keine Frist angegeben – prüfen",
+        "buyer": "",
+        "location": "",
         "procedure_id": null,
         "deadline": "Keine Frist angegeben – prüfen",
         "publication": "Tue, 24 Nov 2026 09:54:03 +0100",
@@ -8696,7 +8696,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=26775",
@@ -8763,7 +8763,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=24029",
@@ -8829,7 +8829,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=25787",
@@ -8896,7 +8896,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=26829",
@@ -8962,7 +8962,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=29572",
@@ -9028,7 +9028,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=22344",
@@ -9094,7 +9094,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=15332",
@@ -9161,7 +9161,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=13815",
@@ -9228,7 +9228,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=24166",
@@ -9294,7 +9294,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=20995",
@@ -9361,7 +9361,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=23180",
@@ -9427,7 +9427,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=20247",
@@ -9494,7 +9494,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=24008",
@@ -9561,7 +9561,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=23273",
@@ -9628,7 +9628,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=9016",
@@ -9695,7 +9695,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=18205",
@@ -9762,7 +9762,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=26251",
@@ -9838,8 +9838,8 @@
         "rss_guid": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=21364",
         "title": "Stadt Zerbst/Anhalt - Anlieferung und Aufbau einer Messehalle für eine Veranstaltung im Schlossgarten Zerbst/Anhalt für Mai 2027",
         "rating": "Prüfen",
-        "buyer": "Erfüllungsort:",
-        "location": "Angebotsfrist: Keine Frist angegeben – prüfen",
+        "buyer": "",
+        "location": "",
         "procedure_id": null,
         "deadline": "Keine Frist angegeben – prüfen",
         "publication": "Tue, 17 Nov 2026 09:00:03 +0100",
@@ -9903,8 +9903,8 @@
         "rss_guid": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=18261",
         "title": "Umstrukturierung Stromversorgung 1. BA - Neubau Leitwarte Werkfeuerwehr | Generalunternehmer Modulbau",
         "rating": "Prüfen",
-        "buyer": "Erfüllungsort:",
-        "location": "Angebotsfrist: Keine Frist angegeben – prüfen",
+        "buyer": "",
+        "location": "",
         "procedure_id": null,
         "deadline": "Keine Frist angegeben – prüfen",
         "publication": "Wed, 25 Nov 2026 05:47:10 +0100",
@@ -9959,7 +9959,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=4721",
@@ -10025,7 +10025,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=27045",
@@ -10101,8 +10101,8 @@
         "rss_guid": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=4640",
         "title": "Verbesserung Betreuungs- und Essenssituation an der Mönchhofschule in Heidelberg -Containeranlage-",
         "rating": "Prüfen",
-        "buyer": "Erfüllungsort:",
-        "location": "Angebotsfrist: Keine Frist angegeben – prüfen",
+        "buyer": "",
+        "location": "",
         "procedure_id": null,
         "deadline": "Keine Frist angegeben – prüfen",
         "publication": "Thu, 26 Nov 2026 07:53:15 +0100",
@@ -10157,7 +10157,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=23442",
@@ -10224,7 +10224,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=24034",
@@ -10290,7 +10290,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=26698",
@@ -10356,7 +10356,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=25502",
@@ -10423,7 +10423,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=7310",
@@ -10490,7 +10490,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=11169",
@@ -10557,7 +10557,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=17682",
@@ -10624,7 +10624,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=10841",
@@ -10691,7 +10691,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=25262",
@@ -10758,7 +10758,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=24959",
@@ -10825,7 +10825,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=10345",
@@ -10892,7 +10892,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=3849",
@@ -10958,7 +10958,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=9437",
@@ -11025,7 +11025,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=10782",
@@ -11092,7 +11092,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=11490",
@@ -11159,7 +11159,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=24817",
@@ -11226,7 +11226,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=25007",
@@ -11293,7 +11293,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=6975",
@@ -11360,7 +11360,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=11751",
@@ -11427,7 +11427,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=16124",
@@ -11494,7 +11494,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=7830",
@@ -11561,7 +11561,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=15682",
@@ -11628,7 +11628,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=23536",
@@ -11695,7 +11695,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=4898",
@@ -11762,7 +11762,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=9743",
@@ -11829,7 +11829,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=16273",
@@ -11896,7 +11896,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=18604",
@@ -11963,7 +11963,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=7272",
@@ -12030,7 +12030,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=7421",
@@ -12097,7 +12097,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=10348",
@@ -12164,7 +12164,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=25012",
@@ -12231,7 +12231,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=15355",
@@ -12298,7 +12298,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=15480",
@@ -12365,7 +12365,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=7275",
@@ -12441,8 +12441,8 @@
         "rss_guid": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=6929",
         "title": "Sonderpädagogisches Förderzentrum Viechtach - Interimsmaßnahme schulvorbereitende Einrichtung: Tiefbauarbeiten - Fundamentarbeiten für Containeranlage",
         "rating": "Prüfen",
-        "buyer": "Erfüllungsort:",
-        "location": "Angebotsfrist: Keine Frist angegeben – prüfen",
+        "buyer": "",
+        "location": "",
         "procedure_id": null,
         "deadline": "Keine Frist angegeben – prüfen",
         "publication": "Tue, 30 Jun 2026 11:57:44 +0200",
@@ -12497,7 +12497,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=15126",
@@ -12564,7 +12564,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=17681",
@@ -12631,7 +12631,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=28939",
@@ -12698,7 +12698,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=19386",
@@ -12764,7 +12764,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=19914",
@@ -12830,7 +12830,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=20060",
@@ -12896,7 +12896,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=15817",
@@ -12963,7 +12963,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:27:06.182780+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=13586",
@@ -13023,7 +13023,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T08:28:42.277493+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:c3f6a188-2ac6-4fa4-826b-64ede8845d92:LOT-0002",
@@ -13092,7 +13092,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T08:28:42.277493+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:c3f6a188-2ac6-4fa4-826b-64ede8845d92:LOT-0003",
@@ -13161,7 +13161,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T08:28:42.277493+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:c3f6a188-2ac6-4fa4-826b-64ede8845d92:LOT-0004",
@@ -13230,7 +13230,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T08:28:42.277493+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:c3f6a188-2ac6-4fa4-826b-64ede8845d92:LOT-0005",
@@ -13296,7 +13296,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T08:28:42.277493+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:c1e667be-264c-40f4-a820-17ad978398c9:LOT-0000",
@@ -13364,7 +13364,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-13T20:55:29.878992+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:04545ff6-42d4-4484-8a79-6bd2a932e57f:LOT-0001",
@@ -13428,7 +13428,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T08:28:42.277493+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:ce8bcbd6-e47a-420a-8e22-b4663cd15623:LOT-0000",
@@ -13492,7 +13492,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T08:28:42.277493+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:356ac438-071b-4eda-a21a-a842dd06a434:LOT-0000",
@@ -13560,7 +13560,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T08:28:42.277493+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:dc00f974-00a8-430b-bdfc-b27b4961988b:LOT-0000",
@@ -13634,7 +13634,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-15T05:59:07.390740+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=30265",
@@ -13690,7 +13690,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=25842",
@@ -13745,7 +13745,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=24018",
@@ -13800,7 +13800,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=23216",
@@ -13855,7 +13855,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=24029",
@@ -13910,7 +13910,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=22344",
@@ -13965,7 +13965,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=23180",
@@ -14020,7 +14020,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-14T11:21:25.975790+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=24034",
@@ -14092,7 +14092,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-15T05:59:07.390740+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:65d2e3cf-f774-41e9-8441-12e50d06b1d1:LOT-0001",
@@ -14170,7 +14170,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-15T05:59:07.390740+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:cbd9066b-80bd-433a-a9f9-aed72835a4db:LOT-0001",
@@ -14233,7 +14233,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-11-18T05:56:31Z",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:af21dfb5-6ac7-496c-a1f6-541851313e5a:LOT-0000",
@@ -14314,7 +14314,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-12-15T05:59:07.390740+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:169b08c6-1b80-42c2-b0ef-344e615b9dee:LOT-0000",
@@ -14395,7 +14395,7 @@
       "receipt_id": null,
       "current_status": "ted_only",
       "first_seen": "2026-12-15T05:59:07.390740+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:e3d9d781-310e-453e-8bb6-575346830292:LOT-0001",
@@ -14475,7 +14475,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-15T11:20:15.828823+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:26097128:LOT-0000",
@@ -14554,7 +14554,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-15T11:20:15.828823+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:26068678:LOT-0000",
@@ -14633,7 +14633,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-15T11:20:15.828823+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:26072136:LOT-0000",
@@ -14716,7 +14716,7 @@
       "receipt_id": null,
       "current_status": "in_feed",
       "first_seen": "2026-12-15T11:20:15.828823+01:00",
-      "last_seen": "2026-12-15T11:20:15.828823+01:00",
+      "last_seen": "2026-12-15T11:42:01.175026+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:26072140:LOT-0000",
