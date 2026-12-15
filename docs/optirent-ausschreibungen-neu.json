@@ -7079,7 +7079,9 @@
         "source_status": "Status prüfen",
         "corrects": [],
         "rss_present": false
-      }
+      },
+      "seen_at": "2026-12-15T12:27:07.022Z",
+      "seen_id": "radar-web:8a78a59f-296f-4571-9f6d-242f687641d7"
     },
     {
       "id": "53d47dfd07a7d119733a348aa61474f99dfd412c93bb5f81f927b064119afe6c",
@@ -10314,82 +10316,16 @@
       }
     }
   ],
-  "pending_events": [
-    {
-      "id": "04788bb9cc2850b21448f4f09c6056a50bc3dd1ae2407e762178fa2dff6f54d2",
-      "key": "ov:6ac9a8ce-84e5-4274-874b-0bc3d659cd95:LOT-0001",
-      "kind": "changed",
-      "observed_at": "2026-12-15T12:34:33.332448+01:00",
-      "day": "2026-12-15",
-      "snapshot_id": "feed:62e5f3c077bc5dcfd9ca7b54b2e6cbeb4b343602e0337aa27b090657c68861bf",
-      "changed_fields": [
-        "source_status",
-        "status"
-      ],
-      "report_required": true,
-      "reported_at": null,
-      "receipt_id": null,
-      "current_status": "ted_only",
-      "first_seen": "2026-11-25T10:29:16.790523+01:00",
-      "last_seen": "2026-12-15T12:34:33.332448+01:00",
-      "sales_state": "unknown_deadline",
-      "current": {
-        "key": "ov:6ac9a8ce-84e5-4274-874b-0bc3d659cd95:LOT-0001",
-        "notice_id": "6ac9a8ce-84e5-4274-874b-0bc3d659cd95",
-        "lot_id": "LOT-0001",
-        "rss_guid": "ov:6ac9a8ce-84e5-4274-874b-0bc3d659cd95:LOT-0001",
-        "title": "Markterkundung für die Erweiterung des Maßregelvollzugs in Niedersachsen am Standort Göttingen.",
-        "rating": "Prüfen",
-        "buyer": "Land Niedersachsen",
-        "location": "37081 Göttingen DE91C",
-        "procedure_id": null,
-        "deadline": null,
-        "publication": "Fri, 20 Nov 2026 00:00:00 +0000",
-        "original_source": "https://ted.europa.eu/de/notice/-/detail/810245-2026",
-        "sources": [
-          "https://ted.europa.eu/de/notice/-/detail/810245-2026"
-        ],
-        "status": "ted_only",
-        "cpv": "45000000, 45200000, 45215100, 45216113",
-        "version": "01",
-        "source_status": "Status prüfen",
-        "corrects": [],
-        "rss_present": false
-      },
-      "after": {
-        "key": "ov:6ac9a8ce-84e5-4274-874b-0bc3d659cd95:LOT-0001",
-        "notice_id": "6ac9a8ce-84e5-4274-874b-0bc3d659cd95",
-        "lot_id": "LOT-0001",
-        "rss_guid": "ov:6ac9a8ce-84e5-4274-874b-0bc3d659cd95:LOT-0001",
-        "title": "Markterkundung für die Erweiterung des Maßregelvollzugs in Niedersachsen am Standort Göttingen.",
-        "rating": "Prüfen",
-        "buyer": "Land Niedersachsen",
-        "location": "37081 Göttingen DE91C",
-        "procedure_id": null,
-        "deadline": null,
-        "publication": "Fri, 20 Nov 2026 00:00:00 +0000",
-        "original_source": "https://ted.europa.eu/de/notice/-/detail/810245-2026",
-        "sources": [
-          "https://ted.europa.eu/de/notice/-/detail/810245-2026"
-        ],
-        "status": "ted_only",
-        "cpv": "45000000, 45200000, 45215100, 45216113",
-        "version": "01",
-        "source_status": "Status prüfen",
-        "corrects": [],
-        "rss_present": false
-      }
-    }
-  ],
+  "pending_events": [],
   "counts": {
     "daily_events": 166,
-    "pending_events": 1,
+    "pending_events": 0,
     "captured_entities": 411,
     "pending_active": 0,
     "pending_unknown_deadline": 1,
     "archived_events": 78,
     "expired_records": 217,
-    "seen_events": 442,
+    "seen_events": 443,
     "new_rss_entries": 6,
     "new_entities": 8,
     "identified_procedures_among_new": 4,
