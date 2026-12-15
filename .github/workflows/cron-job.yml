@@ -15,6 +15,9 @@ on:
       - 'evergabe.py'
       - 'service_feeds.py'
       - 'data/radar-receipts/*.json'
+      # A changed manual archive list must take effect without waiting for the daily run.
+      - 'data/radar-manual-archive.json'
+      - 'radar_manual.py'
       - 'oeffentlichevergabe.py'
       - 'optirent_filter.py'
       - 'test_*.py'
