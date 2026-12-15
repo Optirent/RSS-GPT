@@ -1,0 +1,1245 @@
+{
+  "generated_at": "2026-12-15T11:45:01.745397+01:00",
+  "mode": "dry-run",
+  "history_snapshot": "feed:649562c4eef35096a17eb964569d4d2956f7ea05d3708fafaf82fe5eea74fd21",
+  "export_terms_failed": [],
+  "export_notices": 105,
+  "before": {
+    "records": 411,
+    "in_feed": 157,
+    "in_feed_known_deadline": 101,
+    "in_feed_unknown_deadline": 56,
+    "pending_events": 116,
+    "seen_events": 326,
+    "reported_events": 126,
+    "archived_events": 78,
+    "events": 808
+  },
+  "after": {
+    "records": 411,
+    "in_feed": 157,
+    "in_feed_known_deadline": 101,
+    "in_feed_unknown_deadline": 56,
+    "pending_events": 116,
+    "seen_events": 326,
+    "reported_events": 126,
+    "archived_events": 78,
+    "events": 808
+  },
+  "new_events": [],
+  "new_reportable_events": 0,
+  "archived_open_events": 0,
+  "corrected_records": 0,
+  "corrected_deadlines": 0,
+  "corrected_buyer_or_location": 0,
+  "lost_confirmations": [],
+  "service_records": [
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=15456",
+      "title": "2026-0692 GU-Leistung, Modulbau Ersatzneubau Jugendzentrum Tempoli , Ehrenstraße 107, 47198 Duisburg",
+      "state": "active",
+      "reason": "Frist läuft",
+      "before": {
+        "buyer": "Wirtschaftsbetriebe Duisburg - AöR",
+        "location": "Duisburg",
+        "deadline": "17.12.2026 10:00"
+      },
+      "after": {
+        "buyer": "Wirtschaftsbetriebe Duisburg - AöR",
+        "location": "Duisburg",
+        "deadline": "17.12.2026 10:00",
+        "external_id": "116254"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=20247",
+      "title": "Neubau des Forschungsgebäudes Laborverbundneubau IFW | ct.qmat, Los 3422 - Systemwände Büro",
+      "state": "active",
+      "reason": "Frist läuft",
+      "before": {
+        "buyer": "Leibniz-Institut für Festkörper- und Werkstoffforschung Dresden e. V.",
+        "location": "Dresden",
+        "deadline": "17.12.2026 10:00"
+      },
+      "after": {
+        "buyer": "Leibniz-Institut für Festkörper- und Werkstoffforschung Dresden e. V.",
+        "location": "Dresden",
+        "deadline": "17.12.2026 10:00",
+        "external_id": "7099403"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=9016",
+      "title": "Neubau von OP-Sälen in Modulbauweise - Schlosser- und Metallbauarbeiten",
+      "state": "active",
+      "reason": "Frist läuft",
+      "before": {
+        "buyer": "Landratsamt Ostalbkreis - Zentrale Vergabestelle",
+        "location": "Aalen",
+        "deadline": "17.12.2026 10:00"
+      },
+      "after": {
+        "buyer": "Landratsamt Ostalbkreis - Zentrale Vergabestelle",
+        "location": "Aalen",
+        "deadline": "17.12.2026 10:00",
+        "external_id": "354121"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=22344",
+      "title": "Kläranlagen (KA) Hemer, (KA) Arnsberg-Neheim",
+      "state": "active",
+      "reason": "Frist läuft",
+      "before": {
+        "buyer": "Ruhrverband Planung und Bau",
+        "location": "Hagen",
+        "deadline": "17.12.2026 11:00"
+      },
+      "after": {
+        "buyer": "Ruhrverband Planung und Bau",
+        "location": "Hagen",
+        "deadline": "17.12.2026 11:00",
+        "external_id": "E84586354"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=25787",
+      "title": "Holzmodulbau Dependance Peter-Wust-Gymnasium in Merzig",
+      "state": "active",
+      "reason": "Frist läuft",
+      "before": {
+        "buyer": "Landkreis Merzig-Wadern",
+        "location": "Merzig",
+        "deadline": "17.12.2026 12:00"
+      },
+      "after": {
+        "buyer": "Landkreis Merzig-Wadern",
+        "location": "Merzig",
+        "deadline": "17.12.2026 12:00",
+        "external_id": "449973G361984"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=30265",
+      "title": "Bildungscampus - Neue Oberschule in Görlitz | Los 2703 - Mobile Trennwände | Offenes Verfahren gemäß § 3 Nr. 1 VOB/A EU",
+      "state": "active",
+      "reason": "Frist läuft",
+      "before": {
+        "buyer": "Stadtverwaltung Görlitz",
+        "location": "Görlitz",
+        "deadline": "18.12.2026 08:00"
+      },
+      "after": {
+        "buyer": "Stadtverwaltung Görlitz",
+        "location": "Görlitz",
+        "deadline": "18.12.2026 08:00",
+        "external_id": "7123571"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=15332",
+      "title": "Modulbau Ersatzneubau Jugendzentrum Speiseraum OGS Heideschule; Stadt Schwerte",
+      "state": "active",
+      "reason": "Frist läuft",
+      "before": {
+        "buyer": "Stadt Schwerte - Zentrale Vergabestelle",
+        "location": "Schwerte",
+        "deadline": "18.12.2026 08:00"
+      },
+      "after": {
+        "buyer": "Stadt Schwerte - Zentrale Vergabestelle",
+        "location": "Schwerte",
+        "deadline": "18.12.2026 08:00",
+        "external_id": "115781"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=18205",
+      "title": "Raummodulanlage",
+      "state": "active",
+      "reason": "Frist läuft",
+      "before": {
+        "buyer": "RWTH Aachen University",
+        "location": "Aldenhoven",
+        "deadline": "21.12.2026 12:00"
+      },
+      "after": {
+        "buyer": "RWTH Aachen University",
+        "location": "Aldenhoven",
+        "deadline": "21.12.2026 12:00",
+        "external_id": "230289"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=23216",
+      "title": "Ersatzneubau 3-Feld-Sporthalle am Campus Kietz in Hagenow",
+      "state": "active",
+      "reason": "Frist läuft",
+      "before": {
+        "buyer": "Stadt Hagenow",
+        "location": "Hagenow",
+        "deadline": "05.01.2027 09:30"
+      },
+      "after": {
+        "buyer": "Stadt Hagenow",
+        "location": "Hagenow",
+        "deadline": "05.01.2027 09:30",
+        "external_id": "E48517924"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=24034",
+      "title": "Werner-Heisenberg-Gymnasium, Neubau Modulgebäude",
+      "state": "active",
+      "reason": "Frist läuft",
+      "before": {
+        "buyer": "Kreisverwaltung Dithmarschen - Der Landrat -",
+        "location": "Heide",
+        "deadline": "05.01.2027 11:00"
+      },
+      "after": {
+        "buyer": "Kreisverwaltung Dithmarschen - Der Landrat -",
+        "location": "Heide",
+        "deadline": "05.01.2027 11:00",
+        "external_id": "E51966333"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=23273",
+      "title": "Neubau einer zweizügigen Grundschule mit Hort und Einfeldsporthalle, Los050-13_Mobile Trennwände",
+      "state": "active",
+      "reason": "Frist läuft",
+      "before": {
+        "buyer": "Gemeinde Neukirchen im Erzgebirge",
+        "location": "Neukirchen/Erzgebirge",
+        "deadline": "07.01.2027 08:00"
+      },
+      "after": {
+        "buyer": "Gemeinde Neukirchen im Erzgebirge",
+        "location": "Neukirchen/Erzgebirge",
+        "deadline": "07.01.2027 08:00",
+        "external_id": "7116758"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=13815",
+      "title": "Multifkt. Ergänzungsbau Schulcampus - LOS 2 (Modulbau incl. TGA)",
+      "state": "active",
+      "reason": "Frist läuft",
+      "before": {
+        "buyer": "Amt Britz-Chorin-Oderberg",
+        "location": "Britz",
+        "deadline": "07.01.2027 10:00"
+      },
+      "after": {
+        "buyer": "Amt Britz-Chorin-Oderberg",
+        "location": "Britz",
+        "deadline": "07.01.2027 10:00",
+        "external_id": "262806"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=24029",
+      "title": "Grundschulcampus mit Hort (Objekt Schulgebäude, Los 03)",
+      "state": "active",
+      "reason": "Frist läuft",
+      "before": {
+        "buyer": "Stadt Parchim",
+        "location": "Parchim",
+        "deadline": "07.01.2027 10:30"
+      },
+      "after": {
+        "buyer": "Stadt Parchim",
+        "location": "Parchim",
+        "deadline": "07.01.2027 10:30",
+        "external_id": "E84756125"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=23180",
+      "title": "Neubau Wohngebäude auf Sylt - Erweiterter Rohbau",
+      "state": "active",
+      "reason": "Frist läuft",
+      "before": {
+        "buyer": "Alfred-Wegener-Institut Helmholtz-Zentrum für Polar- und Meeresforschung",
+        "location": "Bremerhaven",
+        "deadline": "08.01.2027 10:00"
+      },
+      "after": {
+        "buyer": "Alfred-Wegener-Institut Helmholtz-Zentrum für Polar- und Meeresforschung",
+        "location": "Bremerhaven",
+        "deadline": "08.01.2027 10:00",
+        "external_id": "E65964349"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=24008",
+      "title": "Neubau einer 4-gruppigen Kita als Ersatzgebäude für die Kita St. Pius, Schützenstraße 123, 53474 Bad Neuenahr-Ahrweiler - Los 22 Bodenbelag",
+      "state": "active",
+      "reason": "Frist läuft",
+      "before": {
+        "buyer": "Aufbau- und Entwicklungsgesellschaft Bad Neuenahr-Ahrweiler mbH",
+        "location": "Bad Neuenahr-Ahrweiler",
+        "deadline": "08.01.2027 10:00"
+      },
+      "after": {
+        "buyer": "Aufbau- und Entwicklungsgesellschaft Bad Neuenahr-Ahrweiler mbH",
+        "location": "Bad Neuenahr-Ahrweiler",
+        "deadline": "08.01.2027 10:00",
+        "external_id": "AV293E5A"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=23442",
+      "title": "WAB-TEB; Interimscontaineranlage",
+      "state": "active",
+      "reason": "Frist läuft",
+      "before": {
+        "buyer": "Kreis Euskirchen",
+        "location": "Euskirchen",
+        "deadline": "11.01.2027 12:00"
+      },
+      "after": {
+        "buyer": "Kreis Euskirchen",
+        "location": "Euskirchen",
+        "deadline": "11.01.2027 12:00",
+        "external_id": "54190"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=26829",
+      "title": "Interimslösung für die Sanierung der Sekundarschule III Zeitz - Containerschule, Schützenplatz in 06712 Zeitz; hier: Los 5 - Metallbauarbeiten",
+      "state": "active",
+      "reason": "Frist läuft",
+      "before": {
+        "buyer": "Sachsen-Anhalt: Stadt Zeitz",
+        "location": "06712 Zeitz, Burgenlandkreis, Sachsen-Anhalt",
+        "deadline": "12.01.2027 09:00"
+      },
+      "after": {
+        "buyer": "Sachsen-Anhalt: Stadt Zeitz",
+        "location": "06712 Zeitz, Burgenlandkreis, Sachsen-Anhalt",
+        "deadline": "12.01.2027 09:00",
+        "external_id": "913424"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=25842",
+      "title": "Buddenbrookhaus, Erweiterung, Sanierung und Umbau",
+      "state": "active",
+      "reason": "Frist läuft",
+      "before": {
+        "buyer": "Hansestadt Lübeck, Bereich 5.061.2 - Fachbereichsdienste / Submission",
+        "location": "Lübeck",
+        "deadline": "12.01.2027 10:30"
+      },
+      "after": {
+        "buyer": "Hansestadt Lübeck, Bereich 5.061.2 - Fachbereichsdienste / Submission",
+        "location": "Lübeck",
+        "deadline": "12.01.2027 10:30",
+        "external_id": "E75329467"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=20995",
+      "title": "Neubau IfL - Hohlboden und Systemtrennwände",
+      "state": "active",
+      "reason": "Frist läuft",
+      "before": {
+        "buyer": "Leibniz-Institut für Länderkunde e.V.",
+        "location": "Leipzig",
+        "deadline": "13.01.2027 10:00"
+      },
+      "after": {
+        "buyer": "Leibniz-Institut für Länderkunde e.V.",
+        "location": "Leipzig",
+        "deadline": "13.01.2027 10:00",
+        "external_id": "7106527"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=24166",
+      "title": "Neubau Einfeld-Sporthalle Geithain",
+      "state": "active",
+      "reason": "Frist läuft",
+      "before": {
+        "buyer": "Stadt Geithain",
+        "location": "Geithain",
+        "deadline": "13.01.2027 11:00"
+      },
+      "after": {
+        "buyer": "Stadt Geithain",
+        "location": "Geithain",
+        "deadline": "13.01.2027 11:00",
+        "external_id": "7117215"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=27045",
+      "title": "VE04 Tischlerarbeiten",
+      "state": "active",
+      "reason": "Frist läuft",
+      "before": {
+        "buyer": "Kliniken Erlabrunn GmbH",
+        "location": "Breitenbrunn/Erzgebirge OT Erlabrunn",
+        "deadline": "14.01.2027 10:20"
+      },
+      "after": {
+        "buyer": "Kliniken Erlabrunn GmbH",
+        "location": "Breitenbrunn/Erzgebirge OT Erlabrunn",
+        "deadline": "14.01.2027 10:20",
+        "external_id": "7121769"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=20460",
+      "title": "Errichtung Rettungswache Stendal II (Chausseehaus Hassel) - Lieferung und Montage Rettungswache in Modulbauweise",
+      "state": "active",
+      "reason": "Frist läuft",
+      "before": {
+        "buyer": "ALS Dienstleistungsgesellschaft mbH",
+        "location": "Hassel",
+        "deadline": "19.01.2027 11:00"
+      },
+      "after": {
+        "buyer": "ALS Dienstleistungsgesellschaft mbH",
+        "location": "Hassel",
+        "deadline": "19.01.2027 11:00",
+        "external_id": "7111497"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=24018",
+      "title": "Erneuerung der Phosphat-Fällmittelstation der Kläranlage in Eisenberg",
+      "state": "active",
+      "reason": "Frist läuft",
+      "before": {
+        "buyer": "Verbandsgemeinde Eisenberg",
+        "location": "Eisenberg",
+        "deadline": "21.01.2027 10:00"
+      },
+      "after": {
+        "buyer": "Verbandsgemeinde Eisenberg",
+        "location": "Eisenberg",
+        "deadline": "21.01.2027 10:00",
+        "external_id": "E78184678"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=26698",
+      "title": "Westfriedhof Neubau einer Feierhalle - Modulbauweise_JE",
+      "state": "active",
+      "reason": "Frist läuft",
+      "before": {
+        "buyer": "Stadt Braunschweig Fachbereich Bauordnung und Zentrale Vergabestelle",
+        "location": "Braunschweig, Weststadt",
+        "deadline": "22.01.2027 07:30"
+      },
+      "after": {
+        "buyer": "Stadt Braunschweig Fachbereich Bauordnung und Zentrale Vergabestelle",
+        "location": "Braunschweig, Weststadt",
+        "deadline": "22.01.2027 07:30",
+        "external_id": "3070831b-a367-4506-982d-92e45c639e40"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=4721",
+      "title": "VE 3.01 Modulbau",
+      "state": "active",
+      "reason": "Frist läuft",
+      "before": {
+        "buyer": "Universitätsklinikum Schleswig-Holstein AöR",
+        "location": "Michaelisstraße",
+        "deadline": "12.02.2027 07:00"
+      },
+      "after": {
+        "buyer": "Universitätsklinikum Schleswig-Holstein AöR",
+        "location": "Michaelisstraße",
+        "deadline": "12.02.2027 07:00",
+        "external_id": "54321-Tender-1a0f78b19f3-48ed31b5521e51b1"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=25502",
+      "title": "02 Lieferung und Montage einer Containeranlage",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "Vermögens- und Hochbauverwaltung Baden-Württemberg",
+        "location": "Stuttgart-Vaihingen",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "Vermögens- und Hochbauverwaltung Baden-Württemberg",
+        "location": "Stuttgart-Vaihingen",
+        "deadline": null,
+        "external_id": "449259G"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=7310",
+      "title": "26-0313 Flüchtlingswohnheim Detmerode - Sanierung Sanitärcontainer - Fliesenarbeiten",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "Stadt Wolfsburg",
+        "location": "Wolfsburg",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "Stadt Wolfsburg",
+        "location": "Wolfsburg",
+        "deadline": null,
+        "external_id": "340288"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=11169",
+      "title": "Abbau, Transport und Aufbau von Containergebäuden",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "F&W Fördern & Wohnen AöR",
+        "location": "Hamburg",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "F&W Fördern & Wohnen AöR",
+        "location": "Hamburg",
+        "deadline": null,
+        "external_id": "0fe2ed66-d4ba-4202-b45e-4b53f726fdd1_"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=17682",
+      "title": "Aus-/Einglasen Glasaustausch, Türen, Fenster + Metallbauarbeiten - - Digitale Pathologie, Modulbau",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "Universitätsklinikum Aachen AöR",
+        "location": "Aachen",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "Universitätsklinikum Aachen AöR",
+        "location": "Aachen",
+        "deadline": null,
+        "external_id": "226947"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=10841",
+      "title": "Bürocontainer",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "KTE Kerntechnische Entsorgung Karlsruhe GmbH",
+        "location": "Eggenstein-Leopoldshafen",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "KTE Kerntechnische Entsorgung Karlsruhe GmbH",
+        "location": "Eggenstein-Leopoldshafen",
+        "deadline": null,
+        "external_id": "25f1eccb-c707-4207-94fe-a7611251935b_"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=25262",
+      "title": "Bürocontainer für Bremsenprüfstand",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "Vermögens- und Hochbauverwaltung Baden-Württemberg",
+        "location": "Walldürn",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "Vermögens- und Hochbauverwaltung Baden-Württemberg",
+        "location": "Walldürn",
+        "deadline": null,
+        "external_id": "445706G"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=24959",
+      "title": "Containeranlage BE-Fläche Bundeswehrkrankenhaus Ulm",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "Vermögens- und Hochbauverwaltung Baden-Württemberg",
+        "location": "Ulm",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "Vermögens- und Hochbauverwaltung Baden-Württemberg",
+        "location": "Ulm",
+        "deadline": null,
+        "external_id": "439056G"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=10345",
+      "title": "Dachsanierung Interimsschule Krahenhöhe, Schützenstr. 206 in 42659 Solingen",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "Stadt Solingen",
+        "location": "Schützenstr 206",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "Stadt Solingen",
+        "location": "Schützenstr 206",
+        "deadline": null,
+        "external_id": "9576c5a9-b201-479f-96d4-d13a1bfa69a7_"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=3849",
+      "title": "ESK Modulbau Anb. EL",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "Deutsche Rentenversicherung Rheinland-Pfalz",
+        "location": "Edelsteinklinik Bruchweiler",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "Deutsche Rentenversicherung Rheinland-Pfalz",
+        "location": "Edelsteinklinik Bruchweiler",
+        "deadline": null,
+        "external_id": "54321-Tender-175acecce66-238a405e80aea647"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=9437",
+      "title": "Entwicklungspflege Außenanlagen im Bereich des Modulgebäudes Technische Hochschule Nürnberg (THN)",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "Technische Universität Nürnberg",
+        "location": "Nürnberg",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "Technische Universität Nürnberg",
+        "location": "Nürnberg",
+        "deadline": null,
+        "external_id": "8a4d7c63-2bb0-4417-880e-af7fbaf82c93_"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=10782",
+      "title": "Fritz-Flinte-Ring, Containeranlage",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "Bezirksamt Hamburg-Mitte",
+        "location": "Hamburg",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "Bezirksamt Hamburg-Mitte",
+        "location": "Hamburg",
+        "deadline": null,
+        "external_id": "7d50f8d1-755e-4df9-98f6-2ceea8d0fd23_"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=11490",
+      "title": "Fritz-Flinte-Ring, Versorgungsleitungen Sanitärcontainer",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "Bezirksamt Hamburg-Mitte",
+        "location": "Hamburg-Wandsbek",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "Bezirksamt Hamburg-Mitte",
+        "location": "Hamburg-Wandsbek",
+        "deadline": null,
+        "external_id": "900b7585-1491-4398-805f-756ce4840a95_"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=24817",
+      "title": "Gebhard- u. Berchenschule - Modulgebäude",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "Stadt Konstanz Bauverwaltungsamt",
+        "location": "Konstanz",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "Stadt Konstanz Bauverwaltungsamt",
+        "location": "Konstanz",
+        "deadline": null,
+        "external_id": "450724G"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=25007",
+      "title": "Generalunternehmerleistung Modulbaugebäude, Neubau Büroersatzflächen",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "Vermögens- und Hochbauverwaltung Baden-Württemberg",
+        "location": "Stetten a.k.M.",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "Vermögens- und Hochbauverwaltung Baden-Württemberg",
+        "location": "Stetten a.k.M.",
+        "deadline": null,
+        "external_id": "440578G"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=26775",
+      "title": "Gesamtschule Weierheide, Fichtestraße - Herrichten einer Raumzellenanlage",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "SBO Servicebetriebe Oberhausen - Eigenbetrieb der Stadt Oberhausen",
+        "location": "Oberhausen",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "SBO Servicebetriebe Oberhausen - Eigenbetrieb der Stadt Oberhausen",
+        "location": "Oberhausen",
+        "deadline": null,
+        "external_id": "116811"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=6975",
+      "title": "Gewerk 001 - Ersatzbau Container- / Modulbauanlage",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "Stadt Bad Bramstedt",
+        "location": "Bad Bramstedt",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "Stadt Bad Bramstedt",
+        "location": "Bad Bramstedt",
+        "deadline": null,
+        "external_id": "332981"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=11751",
+      "title": "Grundschule Wunderburg, Neubau einer Interims-Containeranlage",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "Stadt Oldenburg (Oldb)",
+        "location": "Oldenburg (Oldb), Kampstraße 22",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "Stadt Oldenburg (Oldb)",
+        "location": "Oldenburg (Oldb), Kampstraße 22",
+        "deadline": null,
+        "external_id": "a13ebbc6-168d-45c4-a1e5-8555af9d4851_"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=16124",
+      "title": "Gymnasium Asternweg 1 in 41238 Mönchengladbach - Lieferung und Montage von Interimscontainerklassen",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "Stadt Mönchengladbach",
+        "location": "Mönchengladbach",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "Stadt Mönchengladbach",
+        "location": "Mönchengladbach",
+        "deadline": null,
+        "external_id": "95858"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=7830",
+      "title": "Herstellung und Lieferung einer Containeranlage \"HBF\" für die NVS",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "Nahverkehr Schwerin GmbH",
+        "location": "Schwerin",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "Nahverkehr Schwerin GmbH",
+        "location": "Schwerin",
+        "deadline": null,
+        "external_id": "347062"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=15682",
+      "title": "Interimsschule während der Sanierung und Erweiterung der OGGS Overath",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "Stadt Overath-Amt für Personal und Organisation | Vergabestelle",
+        "location": "Overath",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "Stadt Overath-Amt für Personal und Organisation | Vergabestelle",
+        "location": "Overath",
+        "deadline": null,
+        "external_id": "93489"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=23536",
+      "title": "Interimsschule während der Sanierung und Erweiterung der OGGS Overath",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "Stadt Overath-Amt für Personal und Organisation | Vergabestelle",
+        "location": "Overath",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "Stadt Overath-Amt für Personal und Organisation | Vergabestelle",
+        "location": "Overath",
+        "deadline": null,
+        "external_id": "95996"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=29572",
+      "title": "K2 - Neubau Aerosolcontainer am Wäldchen",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "BGE Peine",
+        "location": "Salzgitter",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "BGE Peine",
+        "location": "Salzgitter",
+        "deadline": null,
+        "external_id": "editor-2133"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=4898",
+      "title": "KW Solingen Ohligs - Erneuerung Kettenräumsystem NKB 2.2",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "Bergisch-Rheinischer Wasserverband",
+        "location": "Klärwerk Solingen-Ohligs",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "Bergisch-Rheinischer Wasserverband",
+        "location": "Klärwerk Solingen-Ohligs",
+        "deadline": null,
+        "external_id": "54321-Tender-1a07bd484b1-1bacd6cd5ff8bcf0"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=9743",
+      "title": "Kauf einer Duocontaineranlage (Mindestanforderung; gebraucht)",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "EWN Entsorgungswerk für Nuklearanlagen GmbH",
+        "location": "Rubenow",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "EWN Entsorgungswerk für Nuklearanlagen GmbH",
+        "location": "Rubenow",
+        "deadline": null,
+        "external_id": "e2a3d62a-1103-4853-b8f9-63d7192dfd10_"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=16273",
+      "title": "Mietcontainer - Schulmensa-Erweiterung Schulzentrum Hanstedt",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "Landkreis Harburg - Zentrale Vergabestelle für die Samtgemeinde Hanstedt",
+        "location": "Hanstedt",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "Landkreis Harburg - Zentrale Vergabestelle für die Samtgemeinde Hanstedt",
+        "location": "Hanstedt",
+        "deadline": null,
+        "external_id": "131556"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=18604",
+      "title": "Miete Schulcontaineranlage für das städt. Gymnasium (für 24 Monate)",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "Stadt Delbrück",
+        "location": "Delbrück",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "Stadt Delbrück",
+        "location": "Delbrück",
+        "deadline": null,
+        "external_id": "23807036"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=7272",
+      "title": "Neubau von OP-Sälen in Modulbauweise",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "Landratsamt Ostalbkreis - Zentrale Vergabestelle",
+        "location": "Aalen",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "Landratsamt Ostalbkreis - Zentrale Vergabestelle",
+        "location": "Aalen",
+        "deadline": null,
+        "external_id": "339077"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=7421",
+      "title": "Neubau von OP-Sälen in Modulbauweise - Elektroarbeiten -",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "Landratsamt Ostalbkreis - Zentrale Vergabestelle",
+        "location": "Aalen",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "Landratsamt Ostalbkreis - Zentrale Vergabestelle",
+        "location": "Aalen",
+        "deadline": null,
+        "external_id": "342063"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=10348",
+      "title": "OLantis Huntebad, Sanierung Freibad, Beschaffung Sanitärcontainer",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "Stadt Oldenburg (Oldb)",
+        "location": "Oldenburg (Oldb), Am Schloßgarten 15",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "Stadt Oldenburg (Oldb)",
+        "location": "Oldenburg (Oldb), Am Schloßgarten 15",
+        "deadline": null,
+        "external_id": "42289cac-6f8c-4f15-839b-402ae3cb5ab7_"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=25012",
+      "title": "Sanitärcontaineranlage mit Sanitärausstattung - Halle 41 EU OHQ - Wilhelmsburgkaserne Ulm",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "Vermögens- und Hochbauverwaltung Baden-Württemberg",
+        "location": "Ulm",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "Vermögens- und Hochbauverwaltung Baden-Württemberg",
+        "location": "Ulm",
+        "deadline": null,
+        "external_id": "440682G"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=15355",
+      "title": "Schillerschule Zwg. Comenius, Errichtung einer 2. Raumzellenanlage",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "SBO Servicebetriebe Oberhausen - Eigenbetrieb der Stadt Oberhausen",
+        "location": "Oberhausen",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "SBO Servicebetriebe Oberhausen - Eigenbetrieb der Stadt Oberhausen",
+        "location": "Oberhausen",
+        "deadline": null,
+        "external_id": "115882"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=15480",
+      "title": "Schillerschule Zwg. Comenius, Errichtung einer 2. Raumzellenanlage - Erd- und Gründungsarbeiten",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "SBO Servicebetriebe Oberhausen - Eigenbetrieb der Stadt Oberhausen",
+        "location": "Oberhausen",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "SBO Servicebetriebe Oberhausen - Eigenbetrieb der Stadt Oberhausen",
+        "location": "Oberhausen",
+        "deadline": null,
+        "external_id": "116362"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=26251",
+      "title": "Schillerschule Zwg. Comenius, Errichtung einer 2. Raumzellenanlage - Küchentechnik",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "SBO Servicebetriebe Oberhausen - Eigenbetrieb der Stadt Oberhausen",
+        "location": "Oberhausen",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "SBO Servicebetriebe Oberhausen - Eigenbetrieb der Stadt Oberhausen",
+        "location": "Oberhausen",
+        "deadline": null,
+        "external_id": "116787"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=7275",
+      "title": "Schulcontaineranlage als Interimslösung - 1. Bauabschnitt - GS Hitzhusen",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "Schulverband Bad Bramstedt",
+        "location": "Hitzhusen",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "Schulverband Bad Bramstedt",
+        "location": "Hitzhusen",
+        "deadline": null,
+        "external_id": "339258"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=15126",
+      "title": "Sophie-Scholl-Gymnasium, Errichtung Raumzellenanlage - Gründungsarbeiten",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "SBO Servicebetriebe Oberhausen - Eigenbetrieb der Stadt Oberhausen",
+        "location": "Oberhausen",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "SBO Servicebetriebe Oberhausen - Eigenbetrieb der Stadt Oberhausen",
+        "location": "Oberhausen",
+        "deadline": null,
+        "external_id": "113061"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=17681",
+      "title": "Technische Gebäudeausrüstung Sanitär - Heizung - Kälte - Digitale Pathologie, Modulbau",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "Universitätsklinikum Aachen AöR",
+        "location": "Aachen",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "Universitätsklinikum Aachen AöR",
+        "location": "Aachen",
+        "deadline": null,
+        "external_id": "226946"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=28939",
+      "title": "Umweltfreundliche Unterhaltsreinigung in der Liegenschaft Modulbau des Deutschen Bundestages",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "Deutscher Bundestag, Referat ZR 3",
+        "location": "Berlin",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "Deutscher Bundestag, Referat ZR 3",
+        "location": "Berlin",
+        "deadline": null,
+        "external_id": "editor-1477"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=19386",
+      "title": "Uni Leipzig, Liefern und Aufstellen eines Sanitärcontainers als Interim",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "Staatsbetrieb SIB, NL Leipzig I",
+        "location": "Leipzig",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "Staatsbetrieb SIB, NL Leipzig I",
+        "location": "Leipzig",
+        "deadline": null,
+        "external_id": "6966521"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=19914",
+      "title": "Vergebener Auftrag - BSZ Radeberg Wohnheim - Los 302 Trockenbau",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "Landratsamt Bautzen",
+        "location": "Radeberg",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "Landratsamt Bautzen",
+        "location": "Radeberg",
+        "deadline": null,
+        "external_id": "7059356"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=20060",
+      "title": "Vergebener Auftrag: VBH-Arena -Energetische Sanierung in 02977 Hoyerswerda; Los 17 Prallschutzwände",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "Sportclub Hoyerswerda e.V.",
+        "location": "Hoyerswerda",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "Sportclub Hoyerswerda e.V.",
+        "location": "Hoyerswerda",
+        "deadline": null,
+        "external_id": "7082183"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=15817",
+      "title": "ZP002 TP1 und TP2_Baucontrolling Grundschul-Interimsgebäude und Bildungspark Urfeld",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "Stadt Wesseling - Der Bürgermeister",
+        "location": "Wesseling",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "Stadt Wesseling - Der Bürgermeister",
+        "location": "Wesseling",
+        "deadline": null,
+        "external_id": "94613"
+      },
+      "archived_open_events": []
+    },
+    {
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=13586",
+      "title": "Zukunftscampus Spree-Neiße, Interim OSZ - Los 1 Containeranlage",
+      "state": "unknown_deadline",
+      "reason": "Frist im Export nicht angegeben",
+      "before": {
+        "buyer": "Landkreis Spree-Neiße",
+        "location": "Forst (Lausitz)",
+        "deadline": null
+      },
+      "after": {
+        "buyer": "Landkreis Spree-Neiße",
+        "location": "Forst (Lausitz)",
+        "deadline": null,
+        "external_id": "260421"
+      },
+      "archived_open_events": []
+    }
+  ],
+  "other_expired_records": []
+}
