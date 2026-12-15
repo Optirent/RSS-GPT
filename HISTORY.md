@@ -133,7 +133,10 @@ versehentlich übernommene Feldbeschriftung wie „Erfüllungsort:“) durch ein
 belegten Quellwert ersetzt, wird das unter `records[...].corrections` mit
 Vorher-/Nachherwert protokolliert. Das gilt für Vergabestelle, Ort, Frist,
 Verfahrenskennung, Veröffentlichung, Quellenstatus, Bekanntmachungs-ID und CPV.
-Änderungen nur an der abgeleiteten Beschreibung lösen ebenfalls kein Ereignis aus.
+Änderungen nur an der abgeleiteten Beschreibung oder an Verlinkung und RSS-Kennung
+(`description`, `sources`, `original_source`, `rss_guid`, etwa bei Zusammenführung
+eines service.bund.de-Treffers mit einer amtlichen Bekanntmachung) lösen ebenfalls
+kein Ereignis aus; der Datensatz wird still aktualisiert.
 Jede Änderung eines bereits belegten fachlichen Werts (Titel, Frist, Vergabestelle,
 Los, Version, Berichtigungsverweis …) bleibt ein meldepflichtiges Ereignis.
 
