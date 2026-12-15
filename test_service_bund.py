@@ -432,3 +432,43 @@ class PageTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class ManualArchiveTests(unittest.TestCase):
+    def setUp(self):
+        self.h = h.initial()
+        unknown = feed_row(item(bidDeadline=None, detailUrl=URL.format(uid=1), externalId='U1', title='Container ohne Frist'))
+        active = feed_row(item(bidDeadline='2027-01-20T10:00:00+01:00', detailUrl=URL.format(uid=2), externalId='A1', title='Container mit Frist'))
+        self.unknown, self.active = unknown, active
+        h.capture(self.h, [unknown, active], (NOW - dt.timedelta(hours=2)).isoformat(), 's1')
+        self.archive = {'schema': 1, 'entries': []}
+
+    def apply(self):
+        import radar_manual
+        return radar_manual.archive_unknown(self.h, self.archive, NOW.isoformat(), 'chat:test', 'Nutzer', 'Anweisung im Chat')
+
+    def test_unknown_confirmed_and_archived_active_untouched(self):
+        selected, added = self.apply()
+        self.assertEqual(len(selected), 1)
+        self.assertEqual([e['key'] for e in added], [self.unknown['key']])
+        pending = h.delta(self.h)['pending_events']
+        self.assertEqual([e['key'] for e in pending], [self.active['key']])
+        receipt = self.h['seen_receipts'][-1]
+        self.assertEqual(receipt['event_ids'], selected)
+        h.validate(self.h)
+        with self.assertRaises(ValueError):
+            self.apply()  # no double receipt
+
+    def test_feed_drops_archived_until_deadline_known(self):
+        self.apply()
+        with tempfile.TemporaryDirectory() as d:
+            Path(d, 'data').mkdir()
+            Path(d, radar.MANUAL_ARCHIVE).write_text(json.dumps(self.archive), encoding='utf-8')
+            def row(uid, deadline, title):
+                r = radar.service_json_row(item(bidDeadline=deadline, detailUrl=URL.format(uid=uid), title=title), 'Raumcontainer')
+                return dict(r, rating='Prüfen', reason='Treffer', sources=[r['source']], links=[r['url']], guid=canonical_key({'link': r['url']}))
+            rows = [row(1, None, 'Container ohne Frist'), row(2, '2027-01-20T10:00:00+01:00', 'Container mit Frist')]
+            self.assertEqual(radar.drop_manually_archived(rows, {}, NOW, Path(d)), 1)
+            self.assertEqual([r['title'] for r in rows], ['Container mit Frist'])
+            rows = [row(1, '2027-02-01T10:00:00+01:00', 'Container ohne Frist')]
+            self.assertEqual(radar.drop_manually_archived(rows, {}, NOW, Path(d)), 0)

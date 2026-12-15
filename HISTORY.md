@@ -143,6 +143,18 @@ der Wert auf „unbekannt“ gesetzt und ebenfalls unter `corrections` protokoll
 Jede Änderung eines bereits belegten fachlichen Werts (Titel, Frist, Vergabestelle,
 Los, Version, Berichtigungsverweis …) bleibt ein meldepflichtiges Ereignis.
 
+### Manuelle Archivierung „Frist unbekannt“ (15.12.2026)
+
+Auf ausdrückliche Anweisung wurden am 15.12.2026 alle offenen Ereignisse zu
+Ausschreibungen ohne bekannte Frist als gesehen bestätigt (Gesehen-Quittung
+`chat:2026-12-15-frist-unbekannt` mit den exakten Ereignis-IDs) und die
+betroffenen aktiven Ausschreibungen in `data/radar-manual-archive.json`
+eingetragen (`radar_manual.py`). Der Radar nimmt diese Einträge aus dem aktiven
+Feed, solange keine Frist bekannt ist; sie stehen weiter im Archiv. Liefert eine
+Quelle später eine Frist, erscheinen sie wieder unter „Alle aktiven
+Ausschreibungen“. Neu erfasste Ausschreibungen ohne Frist erscheinen weiterhin
+unter „Frist unbekannt – prüfen“.
+
 ### Hinweise für die ChatGPT-Berichtsautomation
 
 - Meldewarteschlange bleibt `pending_events` in `docs/optirent-ausschreibungen-neu.json`.

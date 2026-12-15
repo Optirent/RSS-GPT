@@ -1330,6 +1330,32 @@ def publish(state, rows, status, root, seen_state, history_rows=None, known_hist
             target=root/name;target.parent.mkdir(parents=True,exist_ok=True)
             os.replace(Path(staging,str(i)),target)
 
+MANUAL_ARCHIVE='data/radar-manual-archive.json'
+
+
+def drop_manually_archived(rows, state, now, root):
+    """Remove notices the user archived manually while their deadline is still unknown.
+
+    A later known deadline (or any other source change that gives one) brings the
+    notice back into the active feed; history then reports it as reappeared.
+    Returns the number of removed rows.
+    """
+    path=Path(root)/MANUAL_ARCHIVE
+    if not path.exists():
+        return 0
+    keys={entry['key'] for entry in json.loads(path.read_text(encoding='utf-8'))['entries']}
+    at=now if now.tzinfo else now.replace(tzinfo=BERLIN)
+    kept=[]
+    for row in rows:
+        parsed=radar_history.parse_feed(rss_bytes([row],now),state)[0]
+        if parsed['key'] in keys and radar_history.sales_state(parsed,at)=='unknown_deadline':
+            continue
+        kept.append(row)
+    removed=len(rows)-len(kept)
+    rows[:]=kept
+    return removed
+
+
 def run(root=Path('.'), bootstrap_cache=None):
     root=Path(root);now=dt.datetime.now(BERLIN);through=now.date()-dt.timedelta(days=1)
     cfg=configparser.ConfigParser();cfg.read(root/'config.ini',encoding='utf-8')
@@ -1430,6 +1456,7 @@ def run(root=Path('.'), bootstrap_cache=None):
             item['key'] = item['rss_guid'] = aliases[item['rss_guid']]
     present_extras = {r['key'] for r in extras}
     extras.extend(r for r in ev_extras if r['key'] not in present_extras)
+    manually_archived=drop_manually_archived(rows,state,now,root)
     today_new=track_new(seen_state,rows,now)
     service_meta=state.get('service_meta') or {}
     service_status='stale' if service_error else ('complete' if service_meta.get('complete') else 'partial')
@@ -1486,6 +1513,7 @@ def run(root=Path('.'), bootstrap_cache=None):
             'new_pruefen':sum(r['guid'] in today_new and r['rating']=='Prüfen' for r in rows),
             'passend':sum(r['rating']=='Passend' for r in rows),
             'pruefen':sum(r['rating']=='Prüfen' for r in rows),
+            'manually_archived_unknown_deadline':manually_archived,
             'cross_source_duplicates_merged':merged+ev_merged,'sources':['service.bund.de','öffentlichevergabe.de','TED',evergabe.SOURCE],
             'imports':imports,
             'limitations':['Not a complete pre-September-2026 active inventory',
