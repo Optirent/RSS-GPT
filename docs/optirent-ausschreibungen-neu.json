@@ -2,8 +2,8 @@
   "schema": 1,
   "day": "2026-12-16",
   "snapshot": {
-    "id": "feed:83b20c642945f83720cfb4e36a10ec765d9bed6c52d7e41c0fb94a61e6bc000e",
-    "observed_at": "2026-12-16T02:10:34.734317+01:00",
+    "id": "feed:934f0a8b000df1b4f6d3c528d79bf6285aabc10f85a5b323c688104ddd01d29c",
+    "observed_at": "2026-12-16T16:58:15.329845+01:00",
     "day": "2026-12-16",
     "entries": 236,
     "ov_status": "complete",
@@ -13,8 +13,8 @@
     "ted_status": "complete",
     "ted_through": "2026-12-15",
     "evergabe_status": "complete",
-    "evergabe_through": "2026-12-16T02:26:30.469441+01:00",
-    "rss_entries": 104
+    "evergabe_through": "2026-12-16T17:13:56.353164+01:00",
+    "rss_entries": 102
   },
   "daily_events": [
     {
@@ -43,9 +43,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-16T13:24:59.068Z",
+      "seen_id": "radar-web:220b3d2d-2d41-458f-b4d8-83ae0dd906d1",
       "current_status": "in_feed",
       "first_seen": "2026-12-16T02:10:34.734317+01:00",
-      "last_seen": "2026-12-16T02:10:34.734317+01:00",
+      "last_seen": "2026-12-16T16:58:15.329845+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=30619",
@@ -86,9 +88,7 @@
         "status": "in_feed",
         "external_id": "54321-Tender-1a1bffadfa6-2c73578c3cdd17a3",
         "cpv": "45214220"
-      },
-      "seen_at": "2026-12-16T13:24:59.068Z",
-      "seen_id": "radar-web:220b3d2d-2d41-458f-b4d8-83ae0dd906d1"
+      }
     },
     {
       "id": "19a5e9ff295c61e7d85e0e933fad192a30eca1b0be71b071b0e3ce636473e0b7",
@@ -116,9 +116,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-16T13:24:59.068Z",
+      "seen_id": "radar-web:220b3d2d-2d41-458f-b4d8-83ae0dd906d1",
       "current_status": "in_feed",
       "first_seen": "2026-12-16T02:10:34.734317+01:00",
-      "last_seen": "2026-12-16T02:10:34.734317+01:00",
+      "last_seen": "2026-12-16T16:58:15.329845+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=30690",
@@ -159,9 +161,7 @@
         "status": "in_feed",
         "external_id": "451889G363338",
         "cpv": "45214220-8"
-      },
-      "seen_at": "2026-12-16T13:24:59.068Z",
-      "seen_id": "radar-web:220b3d2d-2d41-458f-b4d8-83ae0dd906d1"
+      }
     },
     {
       "id": "97603e88f3ded2fc0fbefd1978c18903b67455a28b39933b91616e5ba8777649",
@@ -194,9 +194,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-16T13:24:59.068Z",
+      "seen_id": "radar-web:220b3d2d-2d41-458f-b4d8-83ae0dd906d1",
       "current_status": "in_feed",
       "first_seen": "2026-12-16T02:10:34.734317+01:00",
-      "last_seen": "2026-12-16T02:10:34.734317+01:00",
+      "last_seen": "2026-12-16T16:58:15.329845+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:606fd4f8-f40a-4ae2-87aa-38ef1cc3f1c7:LOT-0000",
@@ -247,9 +249,7 @@
         "corrects": [
           "84fce2ca-bfda-47a4-a92d-44ec0aea50ee"
         ]
-      },
-      "seen_at": "2026-12-16T13:24:59.068Z",
-      "seen_id": "radar-web:220b3d2d-2d41-458f-b4d8-83ae0dd906d1"
+      }
     },
     {
       "id": "d43dcff65ef332811c0469c718aaec7b5d28aa1666a57ed421469d697acf27a2",
@@ -282,9 +282,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-16T13:24:59.068Z",
+      "seen_id": "radar-web:220b3d2d-2d41-458f-b4d8-83ae0dd906d1",
       "current_status": "in_feed",
       "first_seen": "2026-12-16T02:10:34.734317+01:00",
-      "last_seen": "2026-12-16T02:10:34.734317+01:00",
+      "last_seen": "2026-12-16T16:58:15.329845+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:e7d67bdb-272b-4b2e-9813-775fbcf41cc2:LOT-0001",
@@ -331,9 +333,7 @@
         "version": "01",
         "source_status": "competition",
         "corrects": []
-      },
-      "seen_at": "2026-12-16T13:24:59.068Z",
-      "seen_id": "radar-web:220b3d2d-2d41-458f-b4d8-83ae0dd906d1"
+      }
     },
     {
       "id": "e01aab13515c381930c7eae04f563f24dd2e6c2015434bebecbca550c1879ee6",
@@ -361,9 +361,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-16T13:24:59.068Z",
+      "seen_id": "radar-web:220b3d2d-2d41-458f-b4d8-83ae0dd906d1",
       "current_status": "in_feed",
       "first_seen": "2026-12-16T02:10:34.734317+01:00",
-      "last_seen": "2026-12-16T02:10:34.734317+01:00",
+      "last_seen": "2026-12-16T16:58:15.329845+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=30628",
@@ -404,9 +406,7 @@
         "status": "in_feed",
         "external_id": "54321-Tender-1a2640c34b2-2c70b94c0213079b",
         "cpv": "44211100"
-      },
-      "seen_at": "2026-12-16T13:24:59.068Z",
-      "seen_id": "radar-web:220b3d2d-2d41-458f-b4d8-83ae0dd906d1"
+      }
     },
     {
       "id": "f645ab4e8a94f20d297cb1a7860fc634a64d2690e2934b1b9ccd9b7851ac10fd",
@@ -434,9 +434,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-16T13:24:59.068Z",
+      "seen_id": "radar-web:220b3d2d-2d41-458f-b4d8-83ae0dd906d1",
       "current_status": "in_feed",
       "first_seen": "2026-12-16T02:10:34.734317+01:00",
-      "last_seen": "2026-12-16T02:10:34.734317+01:00",
+      "last_seen": "2026-12-16T16:58:15.329845+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=30676",
@@ -477,9 +479,7 @@
         "status": "in_feed",
         "external_id": "451848G363312",
         "cpv": "44211100-3"
-      },
-      "seen_at": "2026-12-16T13:24:59.068Z",
-      "seen_id": "radar-web:220b3d2d-2d41-458f-b4d8-83ae0dd906d1"
+      }
     },
     {
       "id": "266223a60200eb06496f68bb9c140664e33d225318fc3e97216383df4ee6b1ac",
@@ -507,9 +507,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-16T13:24:59.068Z",
+      "seen_id": "radar-web:220b3d2d-2d41-458f-b4d8-83ae0dd906d1",
       "current_status": "in_feed",
       "first_seen": "2026-12-16T02:10:34.734317+01:00",
-      "last_seen": "2026-12-16T02:10:34.734317+01:00",
+      "last_seen": "2026-12-16T16:58:15.329845+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=31023",
@@ -550,9 +552,7 @@
         "status": "in_feed",
         "external_id": "0b9e714e-1fde-4f34-970b-8344051e5d2f",
         "cpv": "45000000, 45112700, 45233161, 45233253"
-      },
-      "seen_at": "2026-12-16T13:24:59.068Z",
-      "seen_id": "radar-web:220b3d2d-2d41-458f-b4d8-83ae0dd906d1"
+      }
     },
     {
       "id": "738571a6dcca6c5f0c2949b4885295192388eaefe02eccd5b53ad014d0f4c9e9",
@@ -577,7 +577,7 @@
       },
       "current_status": "ted_only",
       "first_seen": "2026-11-13T05:52:44Z",
-      "last_seen": "2026-12-16T02:10:34.734317+01:00",
+      "last_seen": "2026-12-16T16:58:15.329845+01:00",
       "sales_state": "expired",
       "current": {
         "key": "ov:4e29d2fe-a184-4617-a80c-61183d3d17ef:LOT-0000",
@@ -641,9 +641,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-16T13:24:59.068Z",
+      "seen_id": "radar-web:220b3d2d-2d41-458f-b4d8-83ae0dd906d1",
       "current_status": "ted_only",
       "first_seen": "2026-11-19T05:55:36Z",
-      "last_seen": "2026-12-16T02:10:34.734317+01:00",
+      "last_seen": "2026-12-16T16:58:15.329845+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:84fce2ca-bfda-47a4-a92d-44ec0aea50ee:LOT-0000",
@@ -690,9 +692,7 @@
         "source_status": "Ersetzt",
         "corrects": [],
         "rss_present": false
-      },
-      "seen_at": "2026-12-16T13:24:59.068Z",
-      "seen_id": "radar-web:220b3d2d-2d41-458f-b4d8-83ae0dd906d1"
+      }
     },
     {
       "id": "6e2fdd674c0f325cb4e7c6385cf5edc5386f120eeca1215cb55013b26df0f428",
@@ -726,9 +726,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-16T13:24:59.068Z",
+      "seen_id": "radar-web:220b3d2d-2d41-458f-b4d8-83ae0dd906d1",
       "current_status": "ted_only",
       "first_seen": "2026-12-16T02:10:34.734317+01:00",
-      "last_seen": "2026-12-16T02:10:34.734317+01:00",
+      "last_seen": "2026-12-16T16:58:15.329845+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:e83b9575-ceac-4388-b8f4-0638dd44ec61:LOT-0001",
@@ -775,9 +777,7 @@
         "source_status": "Aktuell",
         "corrects": [],
         "rss_present": false
-      },
-      "seen_at": "2026-12-16T13:24:59.068Z",
-      "seen_id": "radar-web:220b3d2d-2d41-458f-b4d8-83ae0dd906d1"
+      }
     },
     {
       "id": "7d2852a96567ed5f734956b8ba05bfb2d109b39dc2de2873635a4eeb74d4a2d2",
@@ -898,17 +898,229 @@
         "external_id": "449973G361984",
         "cpv": "45214220-8"
       }
+    },
+    {
+      "id": "58796c59f68b7b8d8573a6b492eeef53959f6928b9b90411277cee6e288a0ba8",
+      "key": "ov:aec6f851-74ec-4985-996e-4291639d82ba:LOT-0000",
+      "kind": "changed",
+      "observed_at": "2026-12-16T16:58:15.329845+01:00",
+      "day": "2026-12-16",
+      "snapshot_id": "feed:934f0a8b000df1b4f6d3c528d79bf6285aabc10f85a5b323c688104ddd01d29c",
+      "changed_fields": [
+        "source_status"
+      ],
+      "report_required": false,
+      "reported_at": null,
+      "receipt_id": null,
+      "archived": {
+        "at": "2026-12-16T16:58:15.329845+01:00",
+        "snapshot_id": "feed:934f0a8b000df1b4f6d3c528d79bf6285aabc10f85a5b323c688104ddd01d29c",
+        "reason": "deadline_expired",
+        "deadline": "2026-12-16T11:00:00+01:00"
+      },
+      "current_status": "ted_only",
+      "first_seen": "2026-11-25T10:29:16.790523+01:00",
+      "last_seen": "2026-12-16T16:58:15.329845+01:00",
+      "sales_state": "expired",
+      "current": {
+        "key": "ov:aec6f851-74ec-4985-996e-4291639d82ba:LOT-0000",
+        "notice_id": "aec6f851-74ec-4985-996e-4291639d82ba",
+        "lot_id": "LOT-0000",
+        "rss_guid": "ov:aec6f851-74ec-4985-996e-4291639d82ba:LOT-0000",
+        "title": "Objektplanung Freianlagen",
+        "rating": "Nicht passend",
+        "buyer": "Landeshauptstadt München, Baureferat",
+        "location": "80634 München DE212",
+        "procedure_id": "f029632b-9a17-4992-9aa3-f89375f684f8",
+        "deadline": "2026-12-16T11:00:00+01:00",
+        "publication": "Tue, 10 Nov 2026 00:00:00 +0000",
+        "original_source": "https://ted.europa.eu/de/notice/-/detail/781674-2026",
+        "sources": [
+          "https://ted.europa.eu/de/notice/-/detail/781674-2026"
+        ],
+        "status": "ted_only",
+        "cpv": "71000000",
+        "version": "01",
+        "source_status": "Abgelaufen",
+        "corrects": [],
+        "rss_present": false
+      },
+      "after": {
+        "key": "ov:aec6f851-74ec-4985-996e-4291639d82ba:LOT-0000",
+        "notice_id": "aec6f851-74ec-4985-996e-4291639d82ba",
+        "lot_id": "LOT-0000",
+        "rss_guid": "ov:aec6f851-74ec-4985-996e-4291639d82ba:LOT-0000",
+        "title": "Objektplanung Freianlagen",
+        "rating": "Nicht passend",
+        "buyer": "Landeshauptstadt München, Baureferat",
+        "location": "80634 München DE212",
+        "procedure_id": "f029632b-9a17-4992-9aa3-f89375f684f8",
+        "deadline": "2026-12-16T11:00:00+01:00",
+        "publication": "Tue, 10 Nov 2026 00:00:00 +0000",
+        "original_source": "https://ted.europa.eu/de/notice/-/detail/781674-2026",
+        "sources": [
+          "https://ted.europa.eu/de/notice/-/detail/781674-2026"
+        ],
+        "status": "ted_only",
+        "cpv": "71000000",
+        "version": "01",
+        "source_status": "Abgelaufen",
+        "corrects": [],
+        "rss_present": false
+      }
+    },
+    {
+      "id": "690a34cffe00e3b69586f64a8f4328b247454cf550dbd615e73715d3ad2e99ce",
+      "key": "ov:23e3a1af-2e2b-4691-817f-1f80a845594d:LOT-0000",
+      "kind": "changed",
+      "observed_at": "2026-12-16T16:58:15.329845+01:00",
+      "day": "2026-12-16",
+      "snapshot_id": "feed:934f0a8b000df1b4f6d3c528d79bf6285aabc10f85a5b323c688104ddd01d29c",
+      "changed_fields": [
+        "source_status",
+        "status"
+      ],
+      "report_required": false,
+      "reported_at": null,
+      "receipt_id": null,
+      "archived": {
+        "at": "2026-12-16T16:58:15.329845+01:00",
+        "snapshot_id": "feed:934f0a8b000df1b4f6d3c528d79bf6285aabc10f85a5b323c688104ddd01d29c",
+        "reason": "deadline_expired",
+        "deadline": "2026-12-16T11:00:00+01:00"
+      },
+      "current_status": "ted_only",
+      "first_seen": "2026-11-25T10:29:16.790523+01:00",
+      "last_seen": "2026-12-16T16:58:15.329845+01:00",
+      "sales_state": "expired",
+      "current": {
+        "key": "ov:23e3a1af-2e2b-4691-817f-1f80a845594d:LOT-0000",
+        "notice_id": "23e3a1af-2e2b-4691-817f-1f80a845594d",
+        "lot_id": "LOT-0000",
+        "rss_guid": "ov:23e3a1af-2e2b-4691-817f-1f80a845594d:LOT-0000",
+        "title": "Thermische Bauphysik, Wärmeschutz und Energiebilanzierung, Bauakustik und Raumakustik",
+        "rating": "Prüfen",
+        "buyer": "Landeshauptstadt München, Baureferat",
+        "location": "81379 München DE212",
+        "procedure_id": "76e25c80-5ad5-4cd9-96b4-f4f550e0e362",
+        "deadline": "2026-12-16T11:00:00+01:00",
+        "publication": "Fri, 13 Nov 2026 00:00:00 +0000",
+        "original_source": "https://ted.europa.eu/de/notice/-/detail/791075-2026",
+        "sources": [
+          "https://ted.europa.eu/de/notice/-/detail/791075-2026"
+        ],
+        "status": "ted_only",
+        "cpv": "71313200, 71314310",
+        "version": "01",
+        "source_status": "Abgelaufen",
+        "corrects": [],
+        "rss_present": false
+      },
+      "after": {
+        "key": "ov:23e3a1af-2e2b-4691-817f-1f80a845594d:LOT-0000",
+        "notice_id": "23e3a1af-2e2b-4691-817f-1f80a845594d",
+        "lot_id": "LOT-0000",
+        "rss_guid": "ov:23e3a1af-2e2b-4691-817f-1f80a845594d:LOT-0000",
+        "title": "Thermische Bauphysik, Wärmeschutz und Energiebilanzierung, Bauakustik und Raumakustik",
+        "rating": "Prüfen",
+        "buyer": "Landeshauptstadt München, Baureferat",
+        "location": "81379 München DE212",
+        "procedure_id": "76e25c80-5ad5-4cd9-96b4-f4f550e0e362",
+        "deadline": "2026-12-16T11:00:00+01:00",
+        "publication": "Fri, 13 Nov 2026 00:00:00 +0000",
+        "original_source": "https://ted.europa.eu/de/notice/-/detail/791075-2026",
+        "sources": [
+          "https://ted.europa.eu/de/notice/-/detail/791075-2026"
+        ],
+        "status": "ted_only",
+        "cpv": "71313200, 71314310",
+        "version": "01",
+        "source_status": "Abgelaufen",
+        "corrects": [],
+        "rss_present": false
+      }
+    },
+    {
+      "id": "33913ad6f3ccd7090b5e554ef37c565ebdd5767169bdafe28c49ffdf51c364b4",
+      "key": "ov:569c4c70-d0cb-4f6f-b82d-01da3b13c92e:LOT-0001",
+      "kind": "changed",
+      "observed_at": "2026-12-16T16:58:15.329845+01:00",
+      "day": "2026-12-16",
+      "snapshot_id": "feed:934f0a8b000df1b4f6d3c528d79bf6285aabc10f85a5b323c688104ddd01d29c",
+      "changed_fields": [
+        "source_status",
+        "status"
+      ],
+      "report_required": false,
+      "reported_at": null,
+      "receipt_id": null,
+      "archived": {
+        "at": "2026-12-16T16:58:15.329845+01:00",
+        "snapshot_id": "feed:934f0a8b000df1b4f6d3c528d79bf6285aabc10f85a5b323c688104ddd01d29c",
+        "reason": "deadline_expired",
+        "deadline": "2026-12-16T12:00:00+01:00"
+      },
+      "current_status": "ted_only",
+      "first_seen": "2026-11-25T10:29:16.790523+01:00",
+      "last_seen": "2026-12-16T16:58:15.329845+01:00",
+      "sales_state": "expired",
+      "current": {
+        "key": "ov:569c4c70-d0cb-4f6f-b82d-01da3b13c92e:LOT-0001",
+        "notice_id": "569c4c70-d0cb-4f6f-b82d-01da3b13c92e",
+        "lot_id": "LOT-0001",
+        "rss_guid": "ov:569c4c70-d0cb-4f6f-b82d-01da3b13c92e:LOT-0001",
+        "title": "Rückbau Modulbau",
+        "rating": "Prüfen",
+        "buyer": "Klinikum Lippe GmbH",
+        "location": "32657 Lemgo DEA45",
+        "procedure_id": "2c5232b1-c415-491b-b842-3bb52d0c12e5",
+        "deadline": "2026-12-16T12:00:00+01:00",
+        "publication": "Wed, 18 Nov 2026 00:00:00 +0000",
+        "original_source": "https://ted.europa.eu/de/notice/-/detail/801884-2026",
+        "sources": [
+          "https://ted.europa.eu/de/notice/-/detail/801884-2026"
+        ],
+        "status": "ted_only",
+        "cpv": "45111000",
+        "version": "01",
+        "source_status": "Abgelaufen",
+        "corrects": [],
+        "rss_present": false
+      },
+      "after": {
+        "key": "ov:569c4c70-d0cb-4f6f-b82d-01da3b13c92e:LOT-0001",
+        "notice_id": "569c4c70-d0cb-4f6f-b82d-01da3b13c92e",
+        "lot_id": "LOT-0001",
+        "rss_guid": "ov:569c4c70-d0cb-4f6f-b82d-01da3b13c92e:LOT-0001",
+        "title": "Rückbau Modulbau",
+        "rating": "Prüfen",
+        "buyer": "Klinikum Lippe GmbH",
+        "location": "32657 Lemgo DEA45",
+        "procedure_id": "2c5232b1-c415-491b-b842-3bb52d0c12e5",
+        "deadline": "2026-12-16T12:00:00+01:00",
+        "publication": "Wed, 18 Nov 2026 00:00:00 +0000",
+        "original_source": "https://ted.europa.eu/de/notice/-/detail/801884-2026",
+        "sources": [
+          "https://ted.europa.eu/de/notice/-/detail/801884-2026"
+        ],
+        "status": "ted_only",
+        "cpv": "45111000",
+        "version": "01",
+        "source_status": "Abgelaufen",
+        "corrects": [],
+        "rss_present": false
+      }
     }
   ],
   "pending_events": [],
   "counts": {
-    "daily_events": 12,
+    "daily_events": 15,
     "pending_events": 0,
     "captured_entities": 419,
-    "pending_active": 9,
+    "pending_active": 0,
     "pending_unknown_deadline": 0,
-    "archived_events": 79,
-    "expired_records": 219,
+    "archived_events": 82,
+    "expired_records": 222,
     "seen_events": 452,
     "new_rss_entries": 6,
     "new_entities": 7,

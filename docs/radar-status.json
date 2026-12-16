@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T02:10:34.734317+01:00",
-  "updated_at_display": "16.12.2026 02:10 CET",
+  "updated_at": "2026-12-16T16:58:15.329845+01:00",
+  "updated_at_display": "16.12.2026 16:58 CET",
   "through": "2026-12-15",
   "ov_target_through": "2026-12-15",
   "ov_status": "complete",
@@ -9,9 +9,9 @@
   "service_error": null,
   "service_feed_count": 25,
   "service_source": "JSON-Export /export/tender.json (25 Suchbegriffe)",
-  "service_last_attempt": "2026-12-16T02:10:34.734317+01:00",
-  "service_last_success": "2026-12-16T02:10:34.734317+01:00",
-  "service_last_complete": "2026-12-16T02:10:34.734317+01:00",
+  "service_last_attempt": "2026-12-16T16:58:15.329845+01:00",
+  "service_last_success": "2026-12-16T16:58:15.329845+01:00",
+  "service_last_complete": "2026-12-16T16:58:15.329845+01:00",
   "service_queries": 25,
   "service_queries_ok": 25,
   "service_notices_found": 107,
@@ -29,9 +29,9 @@
   "ted_imported": 18,
   "evergabe_status": "complete",
   "evergabe_error": null,
-  "evergabe_through": "2026-12-16T02:26:30.469441+01:00",
+  "evergabe_through": "2026-12-16T17:13:56.353164+01:00",
   "evergabe_notices": 19,
-  "evergabe_attempted_at": "2026-12-16T02:26:30.469441+01:00",
+  "evergabe_attempted_at": "2026-12-16T17:13:56.353164+01:00",
   "evergabe_pending_details": {},
   "evergabe_query_counts": {
     "Containeranlage": 1,
@@ -63,9 +63,9 @@
     "CPV 44211100": 3
   },
   "evergabe_duplicates_merged": 9,
-  "evergabe_last_attempt": "2026-12-16T02:26:30.469441+01:00",
-  "evergabe_last_success": "2026-12-16T02:26:30.469441+01:00",
-  "evergabe_last_complete": "2026-12-16T02:26:30.469441+01:00",
+  "evergabe_last_attempt": "2026-12-16T17:13:56.353164+01:00",
+  "evergabe_last_success": "2026-12-16T17:13:56.353164+01:00",
+  "evergabe_last_complete": "2026-12-16T17:13:56.353164+01:00",
   "evergabe_queries_ok": 27,
   "evergabe_details_read": 19,
   "evergabe_details_failed": 0,
@@ -74,12 +74,12 @@
   "evergabe_active": 22,
   "evergabe_errors": [],
   "bootstrap_since": "2026-09-01",
-  "items": 104,
+  "items": 102,
   "new_items": 7,
   "new_passend": 0,
   "new_pruefen": 7,
   "passend": 8,
-  "pruefen": 96,
+  "pruefen": 94,
   "manually_archived_unknown_deadline": 55,
   "cross_source_duplicates_merged": 11,
   "sources": [
@@ -89,15 +89,6 @@
     "evergabe-online.de"
   ],
   "imports": [
-    {
-      "period": "2026-12-12",
-      "source_period": "2026-12-12",
-      "notices": 159,
-      "sha256": [
-        "59be13a703a26c5903cec785b5db7e8ba886ac6a2ee7472152c4fde545c23ebf",
-        "988c1870b346afa69d965939067e8cb9e5e7b6f43fd126b11039daf36b9e4819"
-      ]
-    },
     {
       "period": "2026-12-13",
       "source_period": "2026-12-13",
