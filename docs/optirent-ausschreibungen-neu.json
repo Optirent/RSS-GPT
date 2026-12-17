@@ -2,10 +2,10 @@
   "schema": 1,
   "day": "2026-12-17",
   "snapshot": {
-    "id": "feed:a100affa57e05592b0ad04b016c4d8c3a5d5582c99f73140fefc6e71c3c3214a",
-    "observed_at": "2026-12-17T08:42:49.147341+01:00",
+    "id": "feed:0b5dc20b639a7e1161a924256dfcdcf11f271c48ae541de326ce3202e73f56a7",
+    "observed_at": "2026-12-17T16:54:34.264806+01:00",
     "day": "2026-12-17",
-    "entries": 254,
+    "entries": 250,
     "ov_status": "complete",
     "through": "2026-12-16",
     "service_status": "complete",
@@ -13,8 +13,8 @@
     "ted_status": "complete",
     "ted_through": "2026-12-16",
     "evergabe_status": "complete",
-    "evergabe_through": "2026-12-17T08:59:48.888151+01:00",
-    "rss_entries": 117
+    "evergabe_through": "2026-12-17T17:11:21.927799+01:00",
+    "rss_entries": 109
   },
   "daily_events": [
     {
@@ -48,9 +48,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-17T08:18:08.112Z",
+      "seen_id": "radar-web:b04ffee3-8167-4b16-aea0-b857bbe62125",
       "current_status": "in_feed",
       "first_seen": "2026-12-17T08:42:49.147341+01:00",
-      "last_seen": "2026-12-17T08:42:49.147341+01:00",
+      "last_seen": "2026-12-17T16:54:34.264806+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:3634b5e7-e151-461f-ac26-4aad66cf58bd:LOT-0001",
@@ -97,9 +99,7 @@
         "version": "01",
         "source_status": "competition",
         "corrects": []
-      },
-      "seen_at": "2026-12-17T08:18:08.112Z",
-      "seen_id": "radar-web:b04ffee3-8167-4b16-aea0-b857bbe62125"
+      }
     },
     {
       "id": "8fe0f9a46a7dfefe9a54604016022ca3057fa2c7dd01c931312726614a16edfa",
@@ -126,9 +126,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-17T08:18:08.112Z",
+      "seen_id": "radar-web:b04ffee3-8167-4b16-aea0-b857bbe62125",
       "current_status": "in_feed",
       "first_seen": "2026-12-17T08:42:49.147341+01:00",
-      "last_seen": "2026-12-17T08:42:49.147341+01:00",
+      "last_seen": "2026-12-17T16:54:34.264806+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=31590",
@@ -167,9 +169,7 @@
         ],
         "status": "in_feed",
         "external_id": "7126421"
-      },
-      "seen_at": "2026-12-17T08:18:08.112Z",
-      "seen_id": "radar-web:b04ffee3-8167-4b16-aea0-b857bbe62125"
+      }
     },
     {
       "id": "9d42a6e1d0c297a2ccc4f58e5aacbb7cfbde75a054a7f4fc365fa5c994ce0406",
@@ -202,9 +202,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-17T08:18:08.112Z",
+      "seen_id": "radar-web:b04ffee3-8167-4b16-aea0-b857bbe62125",
       "current_status": "in_feed",
       "first_seen": "2026-12-17T08:42:49.147341+01:00",
-      "last_seen": "2026-12-17T08:42:49.147341+01:00",
+      "last_seen": "2026-12-17T16:54:34.264806+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:4de9bb5f-6168-4c5e-8693-29252f2ae153:LOT-0001",
@@ -251,9 +253,7 @@
         "version": "01",
         "source_status": "competition",
         "corrects": []
-      },
-      "seen_at": "2026-12-17T08:18:08.112Z",
-      "seen_id": "radar-web:b04ffee3-8167-4b16-aea0-b857bbe62125"
+      }
     },
     {
       "id": "566e7d198b088b900c8e7dd2cad98e1eeb667b9a5d1ff9a5ef17db315d4d5fa2",
@@ -280,9 +280,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-17T08:18:08.112Z",
+      "seen_id": "radar-web:b04ffee3-8167-4b16-aea0-b857bbe62125",
       "current_status": "in_feed",
       "first_seen": "2026-12-17T08:42:49.147341+01:00",
-      "last_seen": "2026-12-17T08:42:49.147341+01:00",
+      "last_seen": "2026-12-17T16:54:34.264806+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=31597",
@@ -321,9 +323,7 @@
         ],
         "status": "in_feed",
         "external_id": "7126611"
-      },
-      "seen_at": "2026-12-17T08:18:08.112Z",
-      "seen_id": "radar-web:b04ffee3-8167-4b16-aea0-b857bbe62125"
+      }
     },
     {
       "id": "aa5c6b3a05dbd0ffb9f7ef90cd4f0129b96354a7f5ce19950d2cafdc00deb603",
@@ -351,9 +351,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-17T08:18:08.112Z",
+      "seen_id": "radar-web:b04ffee3-8167-4b16-aea0-b857bbe62125",
       "current_status": "in_feed",
       "first_seen": "2026-12-17T08:42:49.147341+01:00",
-      "last_seen": "2026-12-17T08:42:49.147341+01:00",
+      "last_seen": "2026-12-17T16:54:34.264806+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=31456",
@@ -394,9 +396,7 @@
         "status": "in_feed",
         "external_id": "138963",
         "cpv": "44211100-3, 45000000-7, 45111291-4"
-      },
-      "seen_at": "2026-12-17T08:18:08.112Z",
-      "seen_id": "radar-web:b04ffee3-8167-4b16-aea0-b857bbe62125"
+      }
     },
     {
       "id": "7920801ea68935cad80139830b874d718072e63aa5e9592a6f7c7b4379570be7",
@@ -423,9 +423,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-17T08:18:08.112Z",
+      "seen_id": "radar-web:b04ffee3-8167-4b16-aea0-b857bbe62125",
       "current_status": "in_feed",
       "first_seen": "2026-12-17T08:42:49.147341+01:00",
-      "last_seen": "2026-12-17T08:42:49.147341+01:00",
+      "last_seen": "2026-12-17T16:54:34.264806+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=31414",
@@ -464,9 +466,7 @@
         ],
         "status": "in_feed",
         "external_id": "E89418771"
-      },
-      "seen_at": "2026-12-17T08:18:08.112Z",
-      "seen_id": "radar-web:b04ffee3-8167-4b16-aea0-b857bbe62125"
+      }
     },
     {
       "id": "8d16674888db48c08f260bc3c2585c959338b03392710c6627e0413da7295ce2",
@@ -493,9 +493,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-17T08:18:08.112Z",
+      "seen_id": "radar-web:b04ffee3-8167-4b16-aea0-b857bbe62125",
       "current_status": "in_feed",
       "first_seen": "2026-12-17T08:42:49.147341+01:00",
-      "last_seen": "2026-12-17T08:42:49.147341+01:00",
+      "last_seen": "2026-12-17T16:54:34.264806+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=31605",
@@ -534,9 +536,7 @@
         ],
         "status": "in_feed",
         "external_id": "7124834"
-      },
-      "seen_at": "2026-12-17T08:18:08.112Z",
-      "seen_id": "radar-web:b04ffee3-8167-4b16-aea0-b857bbe62125"
+      }
     },
     {
       "id": "167f0b27ac42195e82ddc81fd1efe63af285fcfcd5ba4abdb78ffb13945d2e28",
@@ -564,9 +564,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-17T08:18:08.112Z",
+      "seen_id": "radar-web:b04ffee3-8167-4b16-aea0-b857bbe62125",
       "current_status": "in_feed",
       "first_seen": "2026-12-17T08:42:49.147341+01:00",
-      "last_seen": "2026-12-17T08:42:49.147341+01:00",
+      "last_seen": "2026-12-17T16:54:34.264806+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=31800",
@@ -607,9 +609,7 @@
         "status": "in_feed",
         "external_id": "e45c7d8b-896b-45d9-a5e0-c3c89c0557d1",
         "cpv": "44211100"
-      },
-      "seen_at": "2026-12-17T08:18:08.112Z",
-      "seen_id": "radar-web:b04ffee3-8167-4b16-aea0-b857bbe62125"
+      }
     },
     {
       "id": "4b783b705b75e017d63d5876901206db9cc1184bfcc479b28165fad2555125ae",
@@ -642,9 +642,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-17T08:18:08.112Z",
+      "seen_id": "radar-web:b04ffee3-8167-4b16-aea0-b857bbe62125",
       "current_status": "in_feed",
       "first_seen": "2026-12-17T08:42:49.147341+01:00",
-      "last_seen": "2026-12-17T08:42:49.147341+01:00",
+      "last_seen": "2026-12-17T16:54:34.264806+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:9e5dcd1e-8b1a-4ee4-a7cc-24f44c712b7f:LOT-0000",
@@ -691,9 +693,7 @@
         "version": "01",
         "source_status": "competition",
         "corrects": []
-      },
-      "seen_at": "2026-12-17T08:18:08.112Z",
-      "seen_id": "radar-web:b04ffee3-8167-4b16-aea0-b857bbe62125"
+      }
     },
     {
       "id": "f5830dec53537c26716f97ec4bbadb811bb7253c1be8293fa8f093c56b2b33fe",
@@ -726,9 +726,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-17T08:18:08.112Z",
+      "seen_id": "radar-web:b04ffee3-8167-4b16-aea0-b857bbe62125",
       "current_status": "in_feed",
       "first_seen": "2026-12-17T08:42:49.147341+01:00",
-      "last_seen": "2026-12-17T08:42:49.147341+01:00",
+      "last_seen": "2026-12-17T16:54:34.264806+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:1805a3dc-331a-412d-aa9b-46cd089fab71:LOT-0000",
@@ -773,9 +775,7 @@
         "version": "01",
         "source_status": "competition",
         "corrects": []
-      },
-      "seen_at": "2026-12-17T08:18:08.112Z",
-      "seen_id": "radar-web:b04ffee3-8167-4b16-aea0-b857bbe62125"
+      }
     },
     {
       "id": "39b609418889aa8460680331799ebdf71c294df440628e75ba4947f4e499f18c",
@@ -808,9 +808,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-17T08:18:08.112Z",
+      "seen_id": "radar-web:b04ffee3-8167-4b16-aea0-b857bbe62125",
       "current_status": "in_feed",
       "first_seen": "2026-12-17T08:42:49.147341+01:00",
-      "last_seen": "2026-12-17T08:42:49.147341+01:00",
+      "last_seen": "2026-12-17T16:54:34.264806+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:6459fe32-ba6f-4f8e-beac-c71198d55a33:LOT-0001",
@@ -855,9 +857,7 @@
         "version": "01",
         "source_status": "competition",
         "corrects": []
-      },
-      "seen_at": "2026-12-17T08:18:08.112Z",
-      "seen_id": "radar-web:b04ffee3-8167-4b16-aea0-b857bbe62125"
+      }
     },
     {
       "id": "445ef65c913ed458085a7362e92f82996f881cfe6a073b0a033b33363c34ce0a",
@@ -890,9 +890,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-17T08:18:08.112Z",
+      "seen_id": "radar-web:b04ffee3-8167-4b16-aea0-b857bbe62125",
       "current_status": "in_feed",
       "first_seen": "2026-12-17T08:42:49.147341+01:00",
-      "last_seen": "2026-12-17T08:42:49.147341+01:00",
+      "last_seen": "2026-12-17T16:54:34.264806+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:45869274-4234-4c52-9f7c-5cd1d9229bc3:LOT-0000",
@@ -941,9 +943,7 @@
         "corrects": [
           "5b64032f-0802-4c68-9d85-995276cbd586"
         ]
-      },
-      "seen_at": "2026-12-17T08:18:08.112Z",
-      "seen_id": "radar-web:b04ffee3-8167-4b16-aea0-b857bbe62125"
+      }
     },
     {
       "id": "91e44a8d1bdd38ed3658597a26214ec67cd96d3f781fb7f771896128e0d1fbae",
@@ -976,9 +976,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-17T08:18:08.112Z",
+      "seen_id": "radar-web:b04ffee3-8167-4b16-aea0-b857bbe62125",
       "current_status": "in_feed",
       "first_seen": "2026-12-17T08:42:49.147341+01:00",
-      "last_seen": "2026-12-17T08:42:49.147341+01:00",
+      "last_seen": "2026-12-17T16:54:34.264806+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:fd8ea475-ef86-4ec9-9ea0-b7e545173108:LOT-0001",
@@ -1023,9 +1025,7 @@
         "version": "01",
         "source_status": "competition",
         "corrects": []
-      },
-      "seen_at": "2026-12-17T08:18:08.112Z",
-      "seen_id": "radar-web:b04ffee3-8167-4b16-aea0-b857bbe62125"
+      }
     },
     {
       "id": "306c71fdc4f991274df516ff2a391277d1b974426d4b4d75c409987a413c28dd",
@@ -1058,9 +1058,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-17T08:18:08.112Z",
+      "seen_id": "radar-web:b04ffee3-8167-4b16-aea0-b857bbe62125",
       "current_status": "in_feed",
       "first_seen": "2026-12-17T08:42:49.147341+01:00",
-      "last_seen": "2026-12-17T08:42:49.147341+01:00",
+      "last_seen": "2026-12-17T16:54:34.264806+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:83d63961-1753-4119-a890-fdf79876bf8e:LOT-0001",
@@ -1105,9 +1107,7 @@
         "version": "01",
         "source_status": "competition",
         "corrects": []
-      },
-      "seen_at": "2026-12-17T08:18:08.112Z",
-      "seen_id": "radar-web:b04ffee3-8167-4b16-aea0-b857bbe62125"
+      }
     },
     {
       "id": "c14ef08c9828c2f64b8a0ce7cf5b4b5d9beeb8c4b846a5d0d7d99b66eae44faf",
@@ -1140,9 +1140,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-17T08:18:08.112Z",
+      "seen_id": "radar-web:b04ffee3-8167-4b16-aea0-b857bbe62125",
       "current_status": "in_feed",
       "first_seen": "2026-12-17T08:42:49.147341+01:00",
-      "last_seen": "2026-12-17T08:42:49.147341+01:00",
+      "last_seen": "2026-12-17T16:54:34.264806+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:5978c31f-0a0e-4ba2-8ec8-1eafdb20be3c:LOT-0001",
@@ -1187,9 +1189,7 @@
         "version": "01",
         "source_status": "competition",
         "corrects": []
-      },
-      "seen_at": "2026-12-17T08:18:08.112Z",
-      "seen_id": "radar-web:b04ffee3-8167-4b16-aea0-b857bbe62125"
+      }
     },
     {
       "id": "1afbbdf34e1ad2e1f2e8d8e5931fa0cd0aa972c90e7c94f4985377fce615871c",
@@ -1222,9 +1222,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-17T08:18:08.112Z",
+      "seen_id": "radar-web:b04ffee3-8167-4b16-aea0-b857bbe62125",
       "current_status": "in_feed",
       "first_seen": "2026-12-17T08:42:49.147341+01:00",
-      "last_seen": "2026-12-17T08:42:49.147341+01:00",
+      "last_seen": "2026-12-17T16:54:34.264806+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:bb25a117-d37f-47c7-af75-a99b3fa973d9:LOT-0001",
@@ -1269,9 +1271,7 @@
         "version": "01",
         "source_status": "competition",
         "corrects": []
-      },
-      "seen_at": "2026-12-17T08:18:08.112Z",
-      "seen_id": "radar-web:b04ffee3-8167-4b16-aea0-b857bbe62125"
+      }
     },
     {
       "id": "dcad0dcef1621658eda3d5f2888f7a8a14a64aaedf4ac29c355cd08687473c81",
@@ -1304,9 +1304,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-17T08:18:08.112Z",
+      "seen_id": "radar-web:b04ffee3-8167-4b16-aea0-b857bbe62125",
       "current_status": "in_feed",
       "first_seen": "2026-12-17T08:42:49.147341+01:00",
-      "last_seen": "2026-12-17T08:42:49.147341+01:00",
+      "last_seen": "2026-12-17T16:54:34.264806+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:bb25a117-d37f-47c7-af75-a99b3fa973d9:LOT-0002",
@@ -1351,9 +1353,7 @@
         "version": "01",
         "source_status": "competition",
         "corrects": []
-      },
-      "seen_at": "2026-12-17T08:18:08.112Z",
-      "seen_id": "radar-web:b04ffee3-8167-4b16-aea0-b857bbe62125"
+      }
     },
     {
       "id": "fbd654b2ef84b4c60e8412b6f82e1618d92b18cdac0012da83d8e97fc6711556",
@@ -1378,7 +1378,7 @@
       },
       "current_status": "ted_only",
       "first_seen": "2026-11-19T05:55:36Z",
-      "last_seen": "2026-12-17T08:42:49.147341+01:00",
+      "last_seen": "2026-12-17T16:54:34.264806+01:00",
       "sales_state": "expired",
       "current": {
         "key": "ov:23fdd53f-db10-4252-be29-afef59885aad:LOT-0001",
@@ -1450,7 +1450,7 @@
       },
       "current_status": "ted_only",
       "first_seen": "2026-12-02T11:54:28.353576+01:00",
-      "last_seen": "2026-12-17T08:42:49.147341+01:00",
+      "last_seen": "2026-12-17T16:54:34.264806+01:00",
       "sales_state": "expired",
       "current": {
         "key": "ov:db5e7c90-b3ec-4379-8cd9-11fa284775e1:LOT-0001",
@@ -1535,9 +1535,11 @@
       "report_required": true,
       "reported_at": null,
       "receipt_id": null,
+      "seen_at": "2026-12-17T08:18:08.112Z",
+      "seen_id": "radar-web:b04ffee3-8167-4b16-aea0-b857bbe62125",
       "current_status": "ted_only",
       "first_seen": "2026-12-17T08:42:49.147341+01:00",
-      "last_seen": "2026-12-17T08:42:49.147341+01:00",
+      "last_seen": "2026-12-17T16:54:34.264806+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:993ee858-1669-4477-ad22-93de4c26d63b:LOT-0000",
@@ -1584,20 +1586,534 @@
         "source_status": "Aktuell",
         "corrects": [],
         "rss_present": false
+      }
+    },
+    {
+      "id": "a6aace77e4e818a06c8b9cf133e7e5fb314f04621c90a3212474c02f603074ce",
+      "key": "ov:5b64032f-0802-4c68-9d85-995276cbd586:LOT-0000",
+      "kind": "changed",
+      "observed_at": "2026-12-17T16:54:34.264806+01:00",
+      "day": "2026-12-17",
+      "snapshot_id": "feed:0b5dc20b639a7e1161a924256dfcdcf11f271c48ae541de326ce3202e73f56a7",
+      "changed_fields": [
+        "publication",
+        "source_status",
+        "status"
+      ],
+      "report_required": false,
+      "reported_at": null,
+      "receipt_id": null,
+      "archived": {
+        "at": "2026-12-17T16:54:34.264806+01:00",
+        "snapshot_id": "feed:0b5dc20b639a7e1161a924256dfcdcf11f271c48ae541de326ce3202e73f56a7",
+        "reason": "deadline_expired",
+        "deadline": "2026-12-17T10:00:00+01:00"
       },
-      "seen_at": "2026-12-17T08:18:08.112Z",
-      "seen_id": "radar-web:b04ffee3-8167-4b16-aea0-b857bbe62125"
+      "current_status": "ted_only",
+      "first_seen": "2026-11-13T05:52:44Z",
+      "last_seen": "2026-12-17T16:54:34.264806+01:00",
+      "sales_state": "expired",
+      "current": {
+        "key": "ov:5b64032f-0802-4c68-9d85-995276cbd586:LOT-0000",
+        "notice_id": "5b64032f-0802-4c68-9d85-995276cbd586",
+        "lot_id": "LOT-0000",
+        "rss_guid": "ov:5b64032f-0802-4c68-9d85-995276cbd586:LOT-0000",
+        "title": "Baustelleneinrichtung 70-00251-2260-302",
+        "rating": "Prüfen",
+        "buyer": "Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V. - Einkauf B12 - Vergabestelle Bau",
+        "location": "76131 Karlsruhe DE122",
+        "procedure_id": "9ba29862-58d9-4e0e-8006-4ff4431734af",
+        "deadline": "2026-12-17T10:00:00+01:00",
+        "publication": "Thu, 12 Nov 2026 00:00:00 +0000",
+        "original_source": "https://ted.europa.eu/de/notice/-/detail/786350-2026",
+        "sources": [
+          "https://ted.europa.eu/de/notice/-/detail/786350-2026"
+        ],
+        "status": "ted_only",
+        "cpv": "45113000",
+        "version": "01",
+        "source_status": "Ersetzt",
+        "corrects": [],
+        "rss_present": false
+      },
+      "after": {
+        "key": "ov:5b64032f-0802-4c68-9d85-995276cbd586:LOT-0000",
+        "notice_id": "5b64032f-0802-4c68-9d85-995276cbd586",
+        "lot_id": "LOT-0000",
+        "rss_guid": "ov:5b64032f-0802-4c68-9d85-995276cbd586:LOT-0000",
+        "title": "Baustelleneinrichtung 70-00251-2260-302",
+        "rating": "Prüfen",
+        "buyer": "Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V. - Einkauf B12 - Vergabestelle Bau",
+        "location": "76131 Karlsruhe DE122",
+        "procedure_id": "9ba29862-58d9-4e0e-8006-4ff4431734af",
+        "deadline": "2026-12-17T10:00:00+01:00",
+        "publication": "Thu, 12 Nov 2026 00:00:00 +0000",
+        "original_source": "https://ted.europa.eu/de/notice/-/detail/786350-2026",
+        "sources": [
+          "https://ted.europa.eu/de/notice/-/detail/786350-2026"
+        ],
+        "status": "ted_only",
+        "cpv": "45113000",
+        "version": "01",
+        "source_status": "Ersetzt",
+        "corrects": [],
+        "rss_present": false
+      }
+    },
+    {
+      "id": "80e91a1d36ebc86867236a89e3910a3b01afdad7cd99589414686cee8302f2fe",
+      "key": "ov:205e2a4c-cbf5-4104-aa6b-e3e471018e5e:LOT-0001",
+      "kind": "changed",
+      "observed_at": "2026-12-17T16:54:34.264806+01:00",
+      "day": "2026-12-17",
+      "snapshot_id": "feed:0b5dc20b639a7e1161a924256dfcdcf11f271c48ae541de326ce3202e73f56a7",
+      "changed_fields": [
+        "publication",
+        "source_status",
+        "status"
+      ],
+      "report_required": false,
+      "reported_at": null,
+      "receipt_id": null,
+      "archived": {
+        "at": "2026-12-17T16:54:34.264806+01:00",
+        "snapshot_id": "feed:0b5dc20b639a7e1161a924256dfcdcf11f271c48ae541de326ce3202e73f56a7",
+        "reason": "deadline_expired",
+        "deadline": "2026-12-17T12:00:00+01:00"
+      },
+      "current_status": "ted_only",
+      "first_seen": "2026-11-20T05:56:27Z",
+      "last_seen": "2026-12-17T16:54:34.264806+01:00",
+      "sales_state": "expired",
+      "current": {
+        "key": "ov:205e2a4c-cbf5-4104-aa6b-e3e471018e5e:LOT-0001",
+        "notice_id": "205e2a4c-cbf5-4104-aa6b-e3e471018e5e",
+        "lot_id": "LOT-0001",
+        "rss_guid": "ov:205e2a4c-cbf5-4104-aa6b-e3e471018e5e:LOT-0001",
+        "title": "Fachplanung - Technischen Ausrüstung - Teilumbau des Gebäudes NDEF - Ruhr-Universität Bochum",
+        "rating": "Prüfen",
+        "buyer": "Ruhr-Universität Bochum",
+        "location": "44801 Bochum DEA51",
+        "procedure_id": "2fbb1cd9-6860-4034-8dfd-35af16acb0e9",
+        "deadline": "2026-12-17T12:00:00+01:00",
+        "publication": "Thu, 19 Nov 2026 00:00:00 +0000",
+        "original_source": "https://ted.europa.eu/de/notice/-/detail/806917-2026",
+        "sources": [
+          "https://ted.europa.eu/de/notice/-/detail/806917-2026"
+        ],
+        "status": "ted_only",
+        "cpv": "71321000",
+        "version": "01",
+        "source_status": "Abgelaufen",
+        "corrects": [],
+        "rss_present": false
+      },
+      "after": {
+        "key": "ov:205e2a4c-cbf5-4104-aa6b-e3e471018e5e:LOT-0001",
+        "notice_id": "205e2a4c-cbf5-4104-aa6b-e3e471018e5e",
+        "lot_id": "LOT-0001",
+        "rss_guid": "ov:205e2a4c-cbf5-4104-aa6b-e3e471018e5e:LOT-0001",
+        "title": "Fachplanung - Technischen Ausrüstung - Teilumbau des Gebäudes NDEF - Ruhr-Universität Bochum",
+        "rating": "Prüfen",
+        "buyer": "Ruhr-Universität Bochum",
+        "location": "44801 Bochum DEA51",
+        "procedure_id": "2fbb1cd9-6860-4034-8dfd-35af16acb0e9",
+        "deadline": "2026-12-17T12:00:00+01:00",
+        "publication": "Thu, 19 Nov 2026 00:00:00 +0000",
+        "original_source": "https://ted.europa.eu/de/notice/-/detail/806917-2026",
+        "sources": [
+          "https://ted.europa.eu/de/notice/-/detail/806917-2026"
+        ],
+        "status": "ted_only",
+        "cpv": "71321000",
+        "version": "01",
+        "source_status": "Abgelaufen",
+        "corrects": [],
+        "rss_present": false
+      }
+    },
+    {
+      "id": "ba6d99cb87ba83342eeabb94709d891b36ff05ee044b96940c60682ec14bd650",
+      "key": "ov:5eaca486-bc52-4953-89a2-03ed20986f6a:LOT-0000",
+      "kind": "changed",
+      "observed_at": "2026-12-17T16:54:34.264806+01:00",
+      "day": "2026-12-17",
+      "snapshot_id": "feed:0b5dc20b639a7e1161a924256dfcdcf11f271c48ae541de326ce3202e73f56a7",
+      "changed_fields": [
+        "publication",
+        "source_status",
+        "status"
+      ],
+      "report_required": false,
+      "reported_at": null,
+      "receipt_id": null,
+      "archived": {
+        "at": "2026-12-17T16:54:34.264806+01:00",
+        "snapshot_id": "feed:0b5dc20b639a7e1161a924256dfcdcf11f271c48ae541de326ce3202e73f56a7",
+        "reason": "deadline_expired",
+        "deadline": "2026-12-17T11:00:00+01:00"
+      },
+      "current_status": "ted_only",
+      "first_seen": "2026-11-29T18:57:45.932122+01:00",
+      "last_seen": "2026-12-17T16:54:34.264806+01:00",
+      "sales_state": "expired",
+      "current": {
+        "key": "ov:5eaca486-bc52-4953-89a2-03ed20986f6a:LOT-0000",
+        "notice_id": "5eaca486-bc52-4953-89a2-03ed20986f6a",
+        "lot_id": "LOT-0000",
+        "rss_guid": "ov:5eaca486-bc52-4953-89a2-03ed20986f6a:LOT-0000",
+        "title": "Planungsleistungen, Technische Ausrüstung HLS ALG 1, 2, 3 und 8",
+        "rating": "Prüfen",
+        "buyer": "Landeshauptstadt München, Baureferat",
+        "location": "80999 München DE212",
+        "procedure_id": "a89da72d-5257-4c74-b5c1-89beba9def77",
+        "deadline": "2026-12-17T11:00:00+01:00",
+        "publication": "Thu, 26 Nov 2026 00:00:00 +0000",
+        "original_source": "https://ted.europa.eu/de/notice/-/detail/821210-2026",
+        "sources": [
+          "https://ted.europa.eu/de/notice/-/detail/821210-2026"
+        ],
+        "status": "ted_only",
+        "cpv": "71000000",
+        "version": "01",
+        "source_status": "Abgelaufen",
+        "corrects": [
+          "658b245b-31eb-4e65-877a-14dffc2dad0c"
+        ],
+        "rss_present": false
+      },
+      "after": {
+        "key": "ov:5eaca486-bc52-4953-89a2-03ed20986f6a:LOT-0000",
+        "notice_id": "5eaca486-bc52-4953-89a2-03ed20986f6a",
+        "lot_id": "LOT-0000",
+        "rss_guid": "ov:5eaca486-bc52-4953-89a2-03ed20986f6a:LOT-0000",
+        "title": "Planungsleistungen, Technische Ausrüstung HLS ALG 1, 2, 3 und 8",
+        "rating": "Prüfen",
+        "buyer": "Landeshauptstadt München, Baureferat",
+        "location": "80999 München DE212",
+        "procedure_id": "a89da72d-5257-4c74-b5c1-89beba9def77",
+        "deadline": "2026-12-17T11:00:00+01:00",
+        "publication": "Thu, 26 Nov 2026 00:00:00 +0000",
+        "original_source": "https://ted.europa.eu/de/notice/-/detail/821210-2026",
+        "sources": [
+          "https://ted.europa.eu/de/notice/-/detail/821210-2026"
+        ],
+        "status": "ted_only",
+        "cpv": "71000000",
+        "version": "01",
+        "source_status": "Abgelaufen",
+        "corrects": [
+          "658b245b-31eb-4e65-877a-14dffc2dad0c"
+        ],
+        "rss_present": false
+      }
+    },
+    {
+      "id": "519f4927b7600c2f10c5ad050f7f74390bc60566f2eac2a17ff575ef4c81901b",
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=22344",
+      "kind": "left_feed",
+      "observed_at": "2026-12-17T16:54:34.264806+01:00",
+      "day": "2026-12-17",
+      "snapshot_id": "feed:0b5dc20b639a7e1161a924256dfcdcf11f271c48ae541de326ce3202e73f56a7",
+      "changed_fields": [
+        "status"
+      ],
+      "report_required": false,
+      "reported_at": null,
+      "receipt_id": null,
+      "current_status": "not_in_feed",
+      "first_seen": "2026-12-14T11:21:25.975790+01:00",
+      "last_seen": "2026-12-17T16:54:34.264806+01:00",
+      "sales_state": "expired",
+      "current": {
+        "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=22344",
+        "notice_id": null,
+        "lot_id": null,
+        "rss_guid": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=22344",
+        "title": "Kläranlagen (KA) Hemer, (KA) Arnsberg-Neheim",
+        "rating": "Prüfen",
+        "buyer": "Ruhrverband Planung und Bau",
+        "location": "Hagen",
+        "procedure_id": null,
+        "deadline": "17.12.2026 11:00",
+        "publication": "Tue, 20 Oct 2026 00:00:00 +0200",
+        "original_source": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5Baction%5D=tenderShow&tx_tenders_tenders%5Bcontroller%5D=Tender&tx_tenders_tenders%5BtenderUid%5D=22344&cHash=0696667c55b2e49dee37a6a161d25cdd",
+        "sources": [
+          "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5Baction%5D=tenderShow&tx_tenders_tenders%5Bcontroller%5D=Tender&tx_tenders_tenders%5BtenderUid%5D=22344&cHash=0696667c55b2e49dee37a6a161d25cdd"
+        ],
+        "status": "not_in_feed",
+        "external_id": "E84586354",
+        "rss_present": false,
+        "source_status": "Abgelaufen"
+      },
+      "after": {
+        "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=22344",
+        "notice_id": null,
+        "lot_id": null,
+        "rss_guid": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=22344",
+        "title": "Kläranlagen (KA) Hemer, (KA) Arnsberg-Neheim",
+        "rating": "Prüfen",
+        "buyer": "Ruhrverband Planung und Bau",
+        "location": "Hagen",
+        "procedure_id": null,
+        "deadline": "17.12.2026 11:00",
+        "publication": "Tue, 20 Oct 2026 00:00:00 +0200",
+        "original_source": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5Baction%5D=tenderShow&tx_tenders_tenders%5Bcontroller%5D=Tender&tx_tenders_tenders%5BtenderUid%5D=22344&cHash=0696667c55b2e49dee37a6a161d25cdd",
+        "sources": [
+          "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5Baction%5D=tenderShow&tx_tenders_tenders%5Bcontroller%5D=Tender&tx_tenders_tenders%5BtenderUid%5D=22344&cHash=0696667c55b2e49dee37a6a161d25cdd"
+        ],
+        "status": "not_in_feed",
+        "external_id": "E84586354",
+        "rss_present": false,
+        "source_status": "Abgelaufen"
+      }
+    },
+    {
+      "id": "7554ef1fb4ac8340e17562a4e337db514e45fbbcbd1149ddacac578c65ffb9b4",
+      "key": "ov:26074342:LOT-0000",
+      "kind": "left_feed",
+      "observed_at": "2026-12-17T16:54:34.264806+01:00",
+      "day": "2026-12-17",
+      "snapshot_id": "feed:0b5dc20b639a7e1161a924256dfcdcf11f271c48ae541de326ce3202e73f56a7",
+      "changed_fields": [
+        "status"
+      ],
+      "report_required": false,
+      "reported_at": null,
+      "receipt_id": null,
+      "current_status": "not_in_feed",
+      "first_seen": "2026-11-25T05:56:05Z",
+      "last_seen": "2026-12-17T08:42:49.147341+01:00",
+      "sales_state": "expired",
+      "current": {
+        "key": "ov:26074342:LOT-0000",
+        "notice_id": "26074342",
+        "lot_id": "LOT-0000",
+        "rss_guid": "ov:26074342:LOT-0000",
+        "title": "Container und Mobiltoiletten",
+        "rating": "Prüfen",
+        "buyer": "40. Deutscher Evangelischer Kirchentag Düsseldorf 2027 e.V.",
+        "location": "40213 Düsseldorf DEA",
+        "procedure_id": null,
+        "deadline": "2026-12-17T12:00:00+01:00",
+        "publication": "Tue, 24 Nov 2026 07:00:20 +0000",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26074342&lotId=LOT-0000",
+        "sources": [
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26074342&lotId=LOT-0000"
+        ],
+        "status": "not_in_feed",
+        "cpv": "24955000-3, 44211100-3, 44613200-2, 44613400-4",
+        "version": "1",
+        "source_status": "competition",
+        "corrects": []
+      },
+      "after": {
+        "key": "ov:26074342:LOT-0000",
+        "notice_id": "26074342",
+        "lot_id": "LOT-0000",
+        "rss_guid": "ov:26074342:LOT-0000",
+        "title": "Container und Mobiltoiletten",
+        "rating": "Prüfen",
+        "buyer": "40. Deutscher Evangelischer Kirchentag Düsseldorf 2027 e.V.",
+        "location": "40213 Düsseldorf DEA",
+        "procedure_id": null,
+        "deadline": "2026-12-17T12:00:00+01:00",
+        "publication": "Tue, 24 Nov 2026 07:00:20 +0000",
+        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26074342&lotId=LOT-0000",
+        "sources": [
+          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26074342&lotId=LOT-0000"
+        ],
+        "status": "not_in_feed",
+        "cpv": "24955000-3, 44211100-3, 44613200-2, 44613400-4",
+        "version": "1",
+        "source_status": "competition",
+        "corrects": []
+      }
+    },
+    {
+      "id": "e737969d42f14c4ef6e3ba81e5faed6d50005abc6212284040b213e4a3fef615",
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=15456",
+      "kind": "left_feed",
+      "observed_at": "2026-12-17T16:54:34.264806+01:00",
+      "day": "2026-12-17",
+      "snapshot_id": "feed:0b5dc20b639a7e1161a924256dfcdcf11f271c48ae541de326ce3202e73f56a7",
+      "changed_fields": [
+        "status"
+      ],
+      "report_required": false,
+      "reported_at": null,
+      "receipt_id": null,
+      "current_status": "not_in_feed",
+      "first_seen": "2026-12-14T11:21:25.975790+01:00",
+      "last_seen": "2026-12-17T08:42:49.147341+01:00",
+      "sales_state": "expired",
+      "current": {
+        "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=15456",
+        "notice_id": null,
+        "lot_id": null,
+        "rss_guid": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=15456",
+        "title": "2026-0692 GU-Leistung, Modulbau Ersatzneubau Jugendzentrum Tempoli , Ehrenstraße 107, 47198 Duisburg",
+        "rating": "Prüfen",
+        "buyer": "Wirtschaftsbetriebe Duisburg - AöR",
+        "location": "Duisburg",
+        "procedure_id": null,
+        "deadline": "17.12.2026 10:00",
+        "publication": "Tue, 17 Nov 2026 14:44:48 +0100",
+        "original_source": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5Baction%5D=tenderShow&tx_tenders_tenders%5Bcontroller%5D=Tender&tx_tenders_tenders%5BtenderUid%5D=15456&cHash=1fc587c74ac86de4b5ff50d26cd6912a",
+        "sources": [
+          "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5Baction%5D=tenderShow&tx_tenders_tenders%5Bcontroller%5D=Tender&tx_tenders_tenders%5BtenderUid%5D=15456&cHash=1fc587c74ac86de4b5ff50d26cd6912a"
+        ],
+        "status": "not_in_feed",
+        "external_id": "116254",
+        "cpv": "45210000-2, 45214000-0, 45214100-1, 71240000-2"
+      },
+      "after": {
+        "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=15456",
+        "notice_id": null,
+        "lot_id": null,
+        "rss_guid": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=15456",
+        "title": "2026-0692 GU-Leistung, Modulbau Ersatzneubau Jugendzentrum Tempoli , Ehrenstraße 107, 47198 Duisburg",
+        "rating": "Prüfen",
+        "buyer": "Wirtschaftsbetriebe Duisburg - AöR",
+        "location": "Duisburg",
+        "procedure_id": null,
+        "deadline": "17.12.2026 10:00",
+        "publication": "Tue, 17 Nov 2026 14:44:48 +0100",
+        "original_source": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5Baction%5D=tenderShow&tx_tenders_tenders%5Bcontroller%5D=Tender&tx_tenders_tenders%5BtenderUid%5D=15456&cHash=1fc587c74ac86de4b5ff50d26cd6912a",
+        "sources": [
+          "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5Baction%5D=tenderShow&tx_tenders_tenders%5Bcontroller%5D=Tender&tx_tenders_tenders%5BtenderUid%5D=15456&cHash=1fc587c74ac86de4b5ff50d26cd6912a"
+        ],
+        "status": "not_in_feed",
+        "external_id": "116254",
+        "cpv": "45210000-2, 45214000-0, 45214100-1, 71240000-2"
+      }
+    },
+    {
+      "id": "178edd83c43425ed49da0c99c09a5ba99e79535f01a637fc3063bd6f980c0221",
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=20247",
+      "kind": "left_feed",
+      "observed_at": "2026-12-17T16:54:34.264806+01:00",
+      "day": "2026-12-17",
+      "snapshot_id": "feed:0b5dc20b639a7e1161a924256dfcdcf11f271c48ae541de326ce3202e73f56a7",
+      "changed_fields": [
+        "status"
+      ],
+      "report_required": false,
+      "reported_at": null,
+      "receipt_id": null,
+      "current_status": "not_in_feed",
+      "first_seen": "2026-12-14T11:21:25.975790+01:00",
+      "last_seen": "2026-12-17T08:42:49.147341+01:00",
+      "sales_state": "expired",
+      "current": {
+        "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=20247",
+        "notice_id": null,
+        "lot_id": null,
+        "rss_guid": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=20247",
+        "title": "Neubau des Forschungsgebäudes Laborverbundneubau IFW | ct.qmat, Los 3422 - Systemwände Büro",
+        "rating": "Prüfen",
+        "buyer": "Leibniz-Institut für Festkörper- und Werkstoffforschung Dresden e. V.",
+        "location": "Dresden",
+        "procedure_id": null,
+        "deadline": "17.12.2026 10:00",
+        "publication": "Wed, 18 Nov 2026 08:18:03 +0100",
+        "original_source": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5Baction%5D=tenderShow&tx_tenders_tenders%5Bcontroller%5D=Tender&tx_tenders_tenders%5BtenderUid%5D=20247&cHash=442136850ffacb0b6e7000a32d7c0732",
+        "sources": [
+          "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5Baction%5D=tenderShow&tx_tenders_tenders%5Bcontroller%5D=Tender&tx_tenders_tenders%5BtenderUid%5D=20247&cHash=442136850ffacb0b6e7000a32d7c0732"
+        ],
+        "status": "not_in_feed",
+        "external_id": "7099403",
+        "cpv": "39151000, 44112310, 45214610, 45343000, 45420000, 45421141, 45421152"
+      },
+      "after": {
+        "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=20247",
+        "notice_id": null,
+        "lot_id": null,
+        "rss_guid": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=20247",
+        "title": "Neubau des Forschungsgebäudes Laborverbundneubau IFW | ct.qmat, Los 3422 - Systemwände Büro",
+        "rating": "Prüfen",
+        "buyer": "Leibniz-Institut für Festkörper- und Werkstoffforschung Dresden e. V.",
+        "location": "Dresden",
+        "procedure_id": null,
+        "deadline": "17.12.2026 10:00",
+        "publication": "Wed, 18 Nov 2026 08:18:03 +0100",
+        "original_source": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5Baction%5D=tenderShow&tx_tenders_tenders%5Bcontroller%5D=Tender&tx_tenders_tenders%5BtenderUid%5D=20247&cHash=442136850ffacb0b6e7000a32d7c0732",
+        "sources": [
+          "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5Baction%5D=tenderShow&tx_tenders_tenders%5Bcontroller%5D=Tender&tx_tenders_tenders%5BtenderUid%5D=20247&cHash=442136850ffacb0b6e7000a32d7c0732"
+        ],
+        "status": "not_in_feed",
+        "external_id": "7099403",
+        "cpv": "39151000, 44112310, 45214610, 45343000, 45420000, 45421141, 45421152"
+      }
+    },
+    {
+      "id": "a48e07e3ec1907b0523c50f405bb6c848f9cc1090ca6e1e74476d800f6acb8f0",
+      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=9016",
+      "kind": "left_feed",
+      "observed_at": "2026-12-17T16:54:34.264806+01:00",
+      "day": "2026-12-17",
+      "snapshot_id": "feed:0b5dc20b639a7e1161a924256dfcdcf11f271c48ae541de326ce3202e73f56a7",
+      "changed_fields": [
+        "status"
+      ],
+      "report_required": false,
+      "reported_at": null,
+      "receipt_id": null,
+      "current_status": "not_in_feed",
+      "first_seen": "2026-12-14T11:21:25.975790+01:00",
+      "last_seen": "2026-12-17T08:42:49.147341+01:00",
+      "sales_state": "expired",
+      "current": {
+        "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=9016",
+        "notice_id": null,
+        "lot_id": null,
+        "rss_guid": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=9016",
+        "title": "Neubau von OP-Sälen in Modulbauweise - Schlosser- und Metallbauarbeiten",
+        "rating": "Prüfen",
+        "buyer": "Landratsamt Ostalbkreis - Zentrale Vergabestelle",
+        "location": "Aalen",
+        "procedure_id": null,
+        "deadline": "17.12.2026 10:00",
+        "publication": "Thu, 03 Dec 2026 09:45:14 +0100",
+        "original_source": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5Baction%5D=tenderShow&tx_tenders_tenders%5Bcontroller%5D=Tender&tx_tenders_tenders%5BtenderUid%5D=9016&cHash=3eb8a645ef6c6504b60f70c3bdc3c30b",
+        "sources": [
+          "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5Baction%5D=tenderShow&tx_tenders_tenders%5Bcontroller%5D=Tender&tx_tenders_tenders%5BtenderUid%5D=9016&cHash=3eb8a645ef6c6504b60f70c3bdc3c30b"
+        ],
+        "status": "not_in_feed",
+        "external_id": "354121",
+        "cpv": "45000000-7, 45262670-8"
+      },
+      "after": {
+        "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=9016",
+        "notice_id": null,
+        "lot_id": null,
+        "rss_guid": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=9016",
+        "title": "Neubau von OP-Sälen in Modulbauweise - Schlosser- und Metallbauarbeiten",
+        "rating": "Prüfen",
+        "buyer": "Landratsamt Ostalbkreis - Zentrale Vergabestelle",
+        "location": "Aalen",
+        "procedure_id": null,
+        "deadline": "17.12.2026 10:00",
+        "publication": "Thu, 03 Dec 2026 09:45:14 +0100",
+        "original_source": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5Baction%5D=tenderShow&tx_tenders_tenders%5Bcontroller%5D=Tender&tx_tenders_tenders%5BtenderUid%5D=9016&cHash=3eb8a645ef6c6504b60f70c3bdc3c30b",
+        "sources": [
+          "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5Baction%5D=tenderShow&tx_tenders_tenders%5Bcontroller%5D=Tender&tx_tenders_tenders%5BtenderUid%5D=9016&cHash=3eb8a645ef6c6504b60f70c3bdc3c30b"
+        ],
+        "status": "not_in_feed",
+        "external_id": "354121",
+        "cpv": "45000000-7, 45262670-8"
+      }
     }
   ],
   "pending_events": [],
   "counts": {
-    "daily_events": 20,
+    "daily_events": 28,
     "pending_events": 0,
     "captured_entities": 437,
-    "pending_active": 18,
+    "pending_active": 0,
     "pending_unknown_deadline": 0,
-    "archived_events": 84,
-    "expired_records": 224,
+    "archived_events": 87,
+    "expired_records": 236,
     "seen_events": 470,
     "new_rss_entries": 16,
     "new_entities": 17,
