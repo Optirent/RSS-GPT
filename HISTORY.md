@@ -168,6 +168,20 @@ unter „Frist unbekannt – prüfen“.
   einer Gesehen-Bestätigung über die Webseite gilt die Länge von
   `pending_events`.
 - Zustellquittungen weiterhin nur für exakte IDs aus `pending_events`.
+- Vor dem Bericht `radar-status.json` prüfen: `report_data_current: true` heißt,
+  öffentlichevergabe.de und TED sind vollständig bis `report_expected_through`
+  (Vortag). Bei `false` im Bericht auf den älteren Datenstand hinweisen.
+
+## Zeitsteuerung und laufender Tag (17.12.2026)
+
+GitHub hat den täglichen Lauf (geplant 06:17 Uhr) im Dezember 2026 um bis zu
+20 Stunden verspätet oder gar nicht gestartet. Der Workflow hat deshalb fünf
+Startzeiten (UTC 01:23, 03:43, 04:53, 09:23, 14:23); Läufe sind wiederholbar.
+öffentlichevergabe.de und TED gelten weiterhin als vollständig bis zum Vortag.
+TED wird zusätzlich für den laufenden Tag gelesen (`ted_preliminary_day`,
+`ted_preliminary_notices`); dieser Tag zählt nicht als vollständig und wird an
+den Folgetagen erneut vollständig abgeglichen. öffentlichevergabe.de lässt den
+laufenden Tag nicht zu („pubDay … must lie in the past“).
 
 ## service.bund.de: Ursache und Korrektur (15.12.2026)
 

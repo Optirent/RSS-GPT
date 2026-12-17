@@ -61,6 +61,34 @@ class TEDTests(unittest.TestCase):
         self.assertIn('20261118',days[0]);self.assertIn('20261124',days[-1])
         self.assertEqual(state['ted']['last_day'],'2026-11-24')
 
+    def test_running_day_is_imported_but_not_complete(self):
+        state={'ted':{'last_day':'2026-11-23','state':radar.initial_state()}}
+        days=[]
+        def post(req):
+            days.append(req['query']);return {'notices':[],'totalNoticeCount':0,'timedOut':False}
+        today=DAY+dt.timedelta(days=1)
+        ted.refresh(state,DAY,TERMS,radar.ingest,radar.initial_state,post,lambda _:b'',preliminary=today)
+        self.assertIn(today.strftime('%Y%m%d'),days[-1])
+        self.assertEqual(state['ted']['last_day'],DAY.isoformat())
+        self.assertEqual(state['ted']['preliminary'],{'day':today.isoformat(),'notices':0,'error':None})
+        # The next day replays the running day as a complete day.
+        days.clear()
+        ted.refresh(state,today,TERMS,radar.ingest,radar.initial_state,post,lambda _:b'')
+        self.assertTrue(any(today.strftime('%Y%m%d') in q for q in days))
+        self.assertNotIn('preliminary',state['ted'])
+
+    def test_running_day_failure_keeps_complete_import(self):
+        state={'ted':{'last_day':'2026-11-23','state':radar.initial_state()}}
+        today=DAY+dt.timedelta(days=1)
+        def post(req):
+            if today.strftime('%Y%m%d') in req['query']:
+                return {'notices':[],'totalNoticeCount':0,'timedOut':True}
+            return {'notices':[],'totalNoticeCount':0,'timedOut':False}
+        ted.refresh(state,DAY,TERMS,radar.ingest,radar.initial_state,post,lambda _:b'',preliminary=today)
+        self.assertEqual(state['ted']['last_day'],DAY.isoformat())
+        self.assertIsNone(state['ted']['preliminary']['notices'])
+        self.assertIn('IncompleteTED',state['ted']['preliminary']['error'])
+
     def test_ted_notice_xml_import_and_identity(self):
         s={}
         post=lambda _: {'notices':[result('123-2026')],'totalNoticeCount':1,'timedOut':False}

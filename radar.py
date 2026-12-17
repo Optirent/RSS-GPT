@@ -1257,6 +1257,9 @@ def page_html(status):
             coverage = ('Vollständig bis ' if complete else 'Abruf unvollständig · letzter vollständiger Stand ') + through
         else:
             coverage = 'Abruf vollständig' if complete else 'Abruf unvollständig · letzter verfügbarer Bestand'
+        if prefix == 'ted' and status.get('ted_preliminary_day') and status.get('ted_preliminary_notices') is not None:
+            day = status['ted_preliminary_day']
+            coverage += f' · vorläufig auch {day[8:10]}.{day[5:7]}.'
         if prefix == 'service' and status.get('service_status') == 'partial':
             coverage = (f'{status.get("service_queries_ok", "?")} von {status.get("service_queries", 25)} Suchen gelesen'
                         ' · fehlgeschlagene Suchen behalten den letzten bekannten Bestand')
@@ -1406,7 +1409,8 @@ def run(root=Path('.'), bootstrap_cache=None):
         service_history.append(parsed)
     ted_error=None; ted_count=0
     try:
-        ted_count=ted.refresh(state,through,ted.terms_from_urls(urls),ingest,initial_state)
+        ted_count=ted.refresh(state,through,ted.terms_from_urls(urls),ingest,initial_state,
+                              preliminary=now.date())
     except (ted.IncompleteTED, URLError, TimeoutError, ET.ParseError, KeyError, ValueError) as exc:
         ted_error=f'{type(exc).__name__}: {exc}'
         print(f'WARNUNG: TED unvollständig: {ted_error}; letzter Stand bleibt erhalten.',flush=True)
@@ -1491,6 +1495,15 @@ def run(root=Path('.'), bootstrap_cache=None):
             'service_errors':[service_error] if service_error else (service_meta.get('errors') or []),
             'ted_status':'stale' if ted_error else 'complete',
             'ted_error':ted_error,'ted_through':(state.get('ted') or {}).get('last_day'),
+            # The running day is read in addition and marked preliminary; it never
+            # counts as complete coverage (öffentlichevergabe.de only exports past days).
+            'ted_preliminary_day':((state.get('ted') or {}).get('preliminary') or {}).get('day'),
+            'ted_preliminary_notices':((state.get('ted') or {}).get('preliminary') or {}).get('notices'),
+            'ted_preliminary_error':((state.get('ted') or {}).get('preliminary') or {}).get('error'),
+            'ov_preliminary':'nicht verfügbar: öffentlichevergabe.de exportiert nur abgeschlossene Tage',
+            'report_data_current':(not ov_error and not ted_error and state.get('last_day')==through.isoformat()
+                                   and (state.get('ted') or {}).get('last_day')==through.isoformat()),
+            'report_expected_through':through.isoformat(),
             'ted_imported':ted_count,
             'evergabe_status':'stale' if ev_error else ('partial' if ev_state.get('pending_details') else 'complete'),
             'evergabe_error':ev_error or ('Einzelne Bekanntmachungen konnten nicht gelesen werden; erneute Prüfung ausstehend' if ev_state.get('pending_details') else None),

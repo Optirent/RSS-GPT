@@ -8,7 +8,7 @@ import tarfile
 import time
 from urllib.parse import parse_qs, urlsplit
 from urllib.request import Request, urlopen
-from urllib.error import HTTPError
+from urllib.error import HTTPError, URLError
 import xml.etree.ElementTree as ET
 
 API = 'https://api.ted.europa.eu/v3/notices/search'
@@ -122,7 +122,13 @@ def package_xml(notice, cache):
 
 
 def refresh(state, through, terms, ingest, initial_state, post=post_json, fetch=fetch_xml,
-            start=dt.date(2026,11,6)):
+            start=dt.date(2026,11,6), preliminary=None):
+    """Import complete days up to through; optionally also the running day.
+
+    The running day (preliminary) is read in addition, but never advances the
+    watermark last_day: it is re-read as a complete day by the following runs
+    (three-day replay). A failure of the running day keeps the complete import.
+    """
     candidate=copy.deepcopy(state.get('ted') or {'last_day':None,'state':initial_state()})
     last=candidate['last_day']
     if last and through < dt.date.fromisoformat(last):
@@ -130,34 +136,52 @@ def refresh(state, through, terms, ingest, initial_state, post=post_json, fetch=
     first=max(start,dt.date.fromisoformat(last)-dt.timedelta(days=2)) if last else start
     count=0
     for offset in range((through-first).days+1):
-        day=first+dt.timedelta(days=offset)
-        notices=search_day(day,terms,post)
-        package_cache={}; use_package=False
-        for notice in notices:
-            nid=notice.get('notice-identifier'); pub=notice.get('publication-date','')
-            xml_url=notice.get('links',{}).get('xml',{}).get('MUL')
-            if not nid or not xml_url or pub[:10] != day.isoformat():
-                raise IncompleteTED('TED metadata or publication date missing')
-            if use_package:
-                data=package_xml(notice,package_cache)
-            else:
-                try:
-                    data=fetch(xml_url); ET.fromstring(data)
-                except IncompleteTED:
-                    data=package_xml(notice,package_cache)
-                    use_package=True
-            root=ET.fromstring(data)
-            rawid=root.findtext('{urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}ID')
-            if not rawid or rawid.casefold()!=nid.casefold():
-                raise IncompleteTED('TED XML identifier does not match search result')
-            # Only advance after every search result and its XML are validated.
-            ingest(candidate['state'],data,day.isoformat()+'T00:00:00+00:00',root,matched_by_source=True)
-            n=candidate['state']['notices'].get(nid)
-            xml_version=root.findtext('{urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}VersionID') or ''
-            if n and n['version']==xml_version and n['publication']==day.isoformat()+'T00:00:00+00:00':
-                for row in n['entries']:
-                    row['ted_url']='https://ted.europa.eu/de/notice/-/detail/'+notice['publication-number']
-            count+=1
+        count+=import_day(candidate,first+dt.timedelta(days=offset),terms,ingest,post,fetch)
     candidate['last_day']=through.isoformat()
+    candidate.pop('preliminary',None)
+    if preliminary and preliminary>through:
+        trial=copy.deepcopy(candidate)
+        try:
+            found=import_day(trial,preliminary,terms,ingest,post,fetch)
+        except (IncompleteTED, URLError, TimeoutError, ET.ParseError, KeyError, ValueError) as exc:
+            candidate['preliminary']=dict(day=preliminary.isoformat(),notices=None,
+                                          error=f'{type(exc).__name__}: {exc}')
+        else:
+            candidate=trial
+            candidate['preliminary']=dict(day=preliminary.isoformat(),notices=found,error=None)
+            count+=found
     state['ted']=candidate
+    return count
+
+
+def import_day(candidate, day, terms, ingest, post, fetch):
+    """Validate and ingest every TED search result of one publication day."""
+    count=0
+    notices=search_day(day,terms,post)
+    package_cache={}; use_package=False
+    for notice in notices:
+        nid=notice.get('notice-identifier'); pub=notice.get('publication-date','')
+        xml_url=notice.get('links',{}).get('xml',{}).get('MUL')
+        if not nid or not xml_url or pub[:10] != day.isoformat():
+            raise IncompleteTED('TED metadata or publication date missing')
+        if use_package:
+            data=package_xml(notice,package_cache)
+        else:
+            try:
+                data=fetch(xml_url); ET.fromstring(data)
+            except IncompleteTED:
+                data=package_xml(notice,package_cache)
+                use_package=True
+        root=ET.fromstring(data)
+        rawid=root.findtext('{urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}ID')
+        if not rawid or rawid.casefold()!=nid.casefold():
+            raise IncompleteTED('TED XML identifier does not match search result')
+        # Only advance after every search result and its XML are validated.
+        ingest(candidate['state'],data,day.isoformat()+'T00:00:00+00:00',root,matched_by_source=True)
+        n=candidate['state']['notices'].get(nid)
+        xml_version=root.findtext('{urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2}VersionID') or ''
+        if n and n['version']==xml_version and n['publication']==day.isoformat()+'T00:00:00+00:00':
+            for row in n['entries']:
+                row['ted_url']='https://ted.europa.eu/de/notice/-/detail/'+notice['publication-number']
+        count+=1
     return count
