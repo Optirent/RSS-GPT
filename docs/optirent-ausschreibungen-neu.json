@@ -2,8 +2,8 @@
   "schema": 1,
   "day": "2026-12-18",
   "snapshot": {
-    "id": "feed:b79f5549b979a7ef0da0d38a7e54955bd5e8dba75d62c7eef4eb5ed83cef3cb5",
-    "observed_at": "2026-12-18T11:50:42.492037+01:00",
+    "id": "feed:0ba3960dac4be30b149ab362aed2dd2b99fffd6747585f3acad2f44899450da9",
+    "observed_at": "2026-12-18T16:51:55.175166+01:00",
     "day": "2026-12-18",
     "entries": 257,
     "ov_status": "complete",
@@ -13,8 +13,8 @@
     "ted_status": "complete",
     "ted_through": "2026-12-17",
     "evergabe_status": "complete",
-    "evergabe_through": "2026-12-18T12:07:44.312539+01:00",
-    "rss_entries": 114
+    "evergabe_through": "2026-12-18T17:08:45.850326+01:00",
+    "rss_entries": 111
   },
   "daily_events": [
     {
@@ -46,7 +46,7 @@
       "seen_id": "radar-web:aaf405ee-b1af-4a60-97de-ff1a88238324",
       "current_status": "in_feed",
       "first_seen": "2026-12-18T07:48:45.746622+01:00",
-      "last_seen": "2026-12-18T11:50:42.492037+01:00",
+      "last_seen": "2026-12-18T16:51:55.175166+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36400",
@@ -104,7 +104,7 @@
       "seen_id": "radar-web:aaf405ee-b1af-4a60-97de-ff1a88238324",
       "current_status": "in_feed",
       "first_seen": "2026-12-17T08:42:49.147341+01:00",
-      "last_seen": "2026-12-18T11:50:42.492037+01:00",
+      "last_seen": "2026-12-18T16:51:55.175166+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:83d63961-1753-4119-a890-fdf79876bf8e:LOT-0001",
@@ -170,7 +170,7 @@
       "seen_id": "radar-web:aaf405ee-b1af-4a60-97de-ff1a88238324",
       "current_status": "in_feed",
       "first_seen": "2026-12-17T08:42:49.147341+01:00",
-      "last_seen": "2026-12-18T11:50:42.492037+01:00",
+      "last_seen": "2026-12-18T16:51:55.175166+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:6459fe32-ba6f-4f8e-beac-c71198d55a33:LOT-0001",
@@ -236,7 +236,7 @@
       "seen_id": "radar-web:aaf405ee-b1af-4a60-97de-ff1a88238324",
       "current_status": "in_feed",
       "first_seen": "2026-12-17T08:42:49.147341+01:00",
-      "last_seen": "2026-12-18T11:50:42.492037+01:00",
+      "last_seen": "2026-12-18T16:51:55.175166+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:fd8ea475-ef86-4ec9-9ea0-b7e545173108:LOT-0001",
@@ -302,7 +302,7 @@
       "seen_id": "radar-web:aaf405ee-b1af-4a60-97de-ff1a88238324",
       "current_status": "in_feed",
       "first_seen": "2026-12-17T08:42:49.147341+01:00",
-      "last_seen": "2026-12-18T11:50:42.492037+01:00",
+      "last_seen": "2026-12-18T16:51:55.175166+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:5978c31f-0a0e-4ba2-8ec8-1eafdb20be3c:LOT-0001",
@@ -380,7 +380,7 @@
       "seen_id": "radar-web:aaf405ee-b1af-4a60-97de-ff1a88238324",
       "current_status": "in_feed",
       "first_seen": "2026-12-18T07:48:45.746622+01:00",
-      "last_seen": "2026-12-18T11:50:42.492037+01:00",
+      "last_seen": "2026-12-18T16:51:55.175166+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36177",
@@ -438,7 +438,7 @@
       "seen_id": "radar-web:aaf405ee-b1af-4a60-97de-ff1a88238324",
       "current_status": "in_feed",
       "first_seen": "2026-12-17T08:42:49.147341+01:00",
-      "last_seen": "2026-12-18T11:50:42.492037+01:00",
+      "last_seen": "2026-12-18T16:51:55.175166+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:45869274-4234-4c52-9f7c-5cd1d9229bc3:LOT-0000",
@@ -521,7 +521,7 @@
       "seen_id": "radar-web:aaf405ee-b1af-4a60-97de-ff1a88238324",
       "current_status": "in_feed",
       "first_seen": "2026-12-18T07:48:45.746622+01:00",
-      "last_seen": "2026-12-18T11:50:42.492037+01:00",
+      "last_seen": "2026-12-18T16:51:55.175166+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36090",
@@ -594,7 +594,7 @@
       "seen_id": "radar-web:aaf405ee-b1af-4a60-97de-ff1a88238324",
       "current_status": "in_feed",
       "first_seen": "2026-12-18T07:48:45.746622+01:00",
-      "last_seen": "2026-12-18T11:50:42.492037+01:00",
+      "last_seen": "2026-12-18T16:51:55.175166+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36603",
@@ -667,7 +667,7 @@
       "seen_id": "radar-web:aaf405ee-b1af-4a60-97de-ff1a88238324",
       "current_status": "in_feed",
       "first_seen": "2026-12-18T07:48:45.746622+01:00",
-      "last_seen": "2026-12-18T11:50:42.492037+01:00",
+      "last_seen": "2026-12-18T16:51:55.175166+01:00",
       "sales_state": "active",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36580",
@@ -738,7 +738,7 @@
       "seen_id": "radar-web:aaf405ee-b1af-4a60-97de-ff1a88238324",
       "current_status": "in_feed",
       "first_seen": "2026-12-18T07:48:45.746622+01:00",
-      "last_seen": "2026-12-18T11:50:42.492037+01:00",
+      "last_seen": "2026-12-18T16:51:55.175166+01:00",
       "sales_state": "unknown_deadline",
       "current": {
         "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36429",
@@ -814,7 +814,7 @@
       "seen_id": "radar-web:aaf405ee-b1af-4a60-97de-ff1a88238324",
       "current_status": "in_feed",
       "first_seen": "2026-12-18T07:48:45.746622+01:00",
-      "last_seen": "2026-12-18T11:50:42.492037+01:00",
+      "last_seen": "2026-12-18T16:51:55.175166+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:8e5833ea-5216-4655-a941-18d90d689761:LOT-0000",
@@ -896,7 +896,7 @@
       "seen_id": "radar-web:aaf405ee-b1af-4a60-97de-ff1a88238324",
       "current_status": "in_feed",
       "first_seen": "2026-12-18T07:48:45.746622+01:00",
-      "last_seen": "2026-12-18T11:50:42.492037+01:00",
+      "last_seen": "2026-12-18T16:51:55.175166+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:330c3376-1845-4993-a1e9-c4f435efe78f:LOT-0000",
@@ -978,7 +978,7 @@
       "seen_id": "radar-web:aaf405ee-b1af-4a60-97de-ff1a88238324",
       "current_status": "in_feed",
       "first_seen": "2026-12-18T07:48:45.746622+01:00",
-      "last_seen": "2026-12-18T11:50:42.492037+01:00",
+      "last_seen": "2026-12-18T16:51:55.175166+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:8c2ac8ca-51e2-4fe7-b920-217edc418ec9:LOT-0000",
@@ -1060,7 +1060,7 @@
       "seen_id": "radar-web:aaf405ee-b1af-4a60-97de-ff1a88238324",
       "current_status": "in_feed",
       "first_seen": "2026-12-18T07:48:45.746622+01:00",
-      "last_seen": "2026-12-18T11:50:42.492037+01:00",
+      "last_seen": "2026-12-18T16:51:55.175166+01:00",
       "sales_state": "active",
       "current": {
         "key": "ov:9f1228ba-7ca2-4182-adb2-9d1e65ea0002:LOT-0000",
@@ -1189,7 +1189,7 @@
       },
       "current_status": "ted_only",
       "first_seen": "2026-11-21T05:50:05Z",
-      "last_seen": "2026-12-18T11:50:42.492037+01:00",
+      "last_seen": "2026-12-18T16:51:55.175166+01:00",
       "sales_state": "expired",
       "current": {
         "key": "ov:a199666c-bc31-4331-9380-56932af42463:LOT-0001",
@@ -1385,7 +1385,7 @@
       },
       "current_status": "ted_only",
       "first_seen": "2026-11-19T05:55:36Z",
-      "last_seen": "2026-12-18T11:50:42.492037+01:00",
+      "last_seen": "2026-12-18T16:51:55.175166+01:00",
       "sales_state": "expired",
       "current": {
         "key": "ov:6b74f560-b67f-44e7-9317-699a4b1c06de:LOT-0001",
@@ -1433,17 +1433,459 @@
         "corrects": [],
         "rss_present": false
       }
+    },
+    {
+      "id": "89edc84839b6d17326e875b64d7c5662fae277097bfb38a096a653d391726ae7",
+      "key": "ov:0702e57e-931f-43b0-88e2-b54f687fafb0:LOT-0001",
+      "kind": "changed",
+      "observed_at": "2026-12-18T16:51:55.175166+01:00",
+      "day": "2026-12-18",
+      "snapshot_id": "feed:0ba3960dac4be30b149ab362aed2dd2b99fffd6747585f3acad2f44899450da9",
+      "changed_fields": [
+        "publication",
+        "source_status",
+        "status"
+      ],
+      "report_required": false,
+      "reported_at": null,
+      "receipt_id": null,
+      "archived": {
+        "at": "2026-12-18T16:51:55.175166+01:00",
+        "snapshot_id": "feed:0ba3960dac4be30b149ab362aed2dd2b99fffd6747585f3acad2f44899450da9",
+        "reason": "deadline_expired",
+        "deadline": "2026-12-18T12:00:00+01:00"
+      },
+      "current_status": "ted_only",
+      "first_seen": "2026-11-12T05:53:42Z",
+      "last_seen": "2026-12-18T16:51:55.175166+01:00",
+      "sales_state": "expired",
+      "current": {
+        "key": "ov:0702e57e-931f-43b0-88e2-b54f687fafb0:LOT-0001",
+        "notice_id": "0702e57e-931f-43b0-88e2-b54f687fafb0",
+        "lot_id": "LOT-0001",
+        "rss_guid": "ov:0702e57e-931f-43b0-88e2-b54f687fafb0:LOT-0001",
+        "title": "Lieferung und Inbetriebnahme eines neuen VoIP-Telekommunikationssystems für das Land- und Amtsgericht sowie die Staatsanwaltschaft Köln",
+        "rating": "Prüfen",
+        "buyer": "Präsident des Oberlandesgerichts Köln",
+        "location": "50939 Köln DEA23; 50939 Köln DEA23",
+        "procedure_id": "f44598b4-899d-417c-b02d-3e830e3f2e4f",
+        "deadline": "2026-12-18T12:00:00+01:00",
+        "publication": "Wed, 11 Nov 2026 00:00:00 +0000",
+        "original_source": "https://ted.europa.eu/de/notice/-/detail/784361-2026",
+        "sources": [
+          "https://ted.europa.eu/de/notice/-/detail/784361-2026"
+        ],
+        "status": "ted_only",
+        "cpv": "32000000, 32524000, 32551000, 32570000, 51300000",
+        "version": "01",
+        "source_status": "Abgelaufen",
+        "corrects": [],
+        "rss_present": false
+      },
+      "after": {
+        "key": "ov:0702e57e-931f-43b0-88e2-b54f687fafb0:LOT-0001",
+        "notice_id": "0702e57e-931f-43b0-88e2-b54f687fafb0",
+        "lot_id": "LOT-0001",
+        "rss_guid": "ov:0702e57e-931f-43b0-88e2-b54f687fafb0:LOT-0001",
+        "title": "Lieferung und Inbetriebnahme eines neuen VoIP-Telekommunikationssystems für das Land- und Amtsgericht sowie die Staatsanwaltschaft Köln",
+        "rating": "Prüfen",
+        "buyer": "Präsident des Oberlandesgerichts Köln",
+        "location": "50939 Köln DEA23; 50939 Köln DEA23",
+        "procedure_id": "f44598b4-899d-417c-b02d-3e830e3f2e4f",
+        "deadline": "2026-12-18T12:00:00+01:00",
+        "publication": "Wed, 11 Nov 2026 00:00:00 +0000",
+        "original_source": "https://ted.europa.eu/de/notice/-/detail/784361-2026",
+        "sources": [
+          "https://ted.europa.eu/de/notice/-/detail/784361-2026"
+        ],
+        "status": "ted_only",
+        "cpv": "32000000, 32524000, 32551000, 32570000, 51300000",
+        "version": "01",
+        "source_status": "Abgelaufen",
+        "corrects": [],
+        "rss_present": false
+      }
+    },
+    {
+      "id": "f51035eb741ef553278e5cbbcedcc74351bdcc5a4873c9f02ad0c8e90c3636a3",
+      "key": "ov:8b9e4109-00bc-462f-8d37-f5b8e745e3b7:LOT-0001",
+      "kind": "changed",
+      "observed_at": "2026-12-18T16:51:55.175166+01:00",
+      "day": "2026-12-18",
+      "snapshot_id": "feed:0ba3960dac4be30b149ab362aed2dd2b99fffd6747585f3acad2f44899450da9",
+      "changed_fields": [
+        "publication",
+        "source_status",
+        "status"
+      ],
+      "report_required": false,
+      "reported_at": null,
+      "receipt_id": null,
+      "archived": {
+        "at": "2026-12-18T16:51:55.175166+01:00",
+        "snapshot_id": "feed:0ba3960dac4be30b149ab362aed2dd2b99fffd6747585f3acad2f44899450da9",
+        "reason": "deadline_expired",
+        "deadline": "2026-12-18T12:00:00+01:00"
+      },
+      "current_status": "ted_only",
+      "first_seen": "2026-11-20T05:56:27Z",
+      "last_seen": "2026-12-18T16:51:55.175166+01:00",
+      "sales_state": "expired",
+      "current": {
+        "key": "ov:8b9e4109-00bc-462f-8d37-f5b8e745e3b7:LOT-0001",
+        "notice_id": "8b9e4109-00bc-462f-8d37-f5b8e745e3b7",
+        "lot_id": "LOT-0001",
+        "rss_guid": "ov:8b9e4109-00bc-462f-8d37-f5b8e745e3b7:LOT-0001",
+        "title": "TUM Klinikum - Erweiterung OP-Bereich am Deutschen Herzzentrum (DHM) – Leistungen der Generalplanung, Lph. 1-9 gemäß HOAI",
+        "rating": "Prüfen",
+        "buyer": "Klinikum der Technischen Universität München (TUM Klinikum)",
+        "location": "80636 München DE212",
+        "procedure_id": "8b7b3715-5339-440a-89f0-3022d8337529",
+        "deadline": "2026-12-18T12:00:00+01:00",
+        "publication": "Thu, 19 Nov 2026 00:00:00 +0000",
+        "original_source": "https://ted.europa.eu/de/notice/-/detail/805956-2026",
+        "sources": [
+          "https://ted.europa.eu/de/notice/-/detail/805956-2026"
+        ],
+        "status": "ted_only",
+        "cpv": "71000000, 71221000, 71314310, 71315000, 71317100, 71321000, 71327000",
+        "version": "01",
+        "source_status": "Abgelaufen",
+        "corrects": [],
+        "rss_present": false
+      },
+      "after": {
+        "key": "ov:8b9e4109-00bc-462f-8d37-f5b8e745e3b7:LOT-0001",
+        "notice_id": "8b9e4109-00bc-462f-8d37-f5b8e745e3b7",
+        "lot_id": "LOT-0001",
+        "rss_guid": "ov:8b9e4109-00bc-462f-8d37-f5b8e745e3b7:LOT-0001",
+        "title": "TUM Klinikum - Erweiterung OP-Bereich am Deutschen Herzzentrum (DHM) – Leistungen der Generalplanung, Lph. 1-9 gemäß HOAI",
+        "rating": "Prüfen",
+        "buyer": "Klinikum der Technischen Universität München (TUM Klinikum)",
+        "location": "80636 München DE212",
+        "procedure_id": "8b7b3715-5339-440a-89f0-3022d8337529",
+        "deadline": "2026-12-18T12:00:00+01:00",
+        "publication": "Thu, 19 Nov 2026 00:00:00 +0000",
+        "original_source": "https://ted.europa.eu/de/notice/-/detail/805956-2026",
+        "sources": [
+          "https://ted.europa.eu/de/notice/-/detail/805956-2026"
+        ],
+        "status": "ted_only",
+        "cpv": "71000000, 71221000, 71314310, 71315000, 71317100, 71321000, 71327000",
+        "version": "01",
+        "source_status": "Abgelaufen",
+        "corrects": [],
+        "rss_present": false
+      }
+    },
+    {
+      "id": "d9724b29c6cc6f0f9d62dfe64c9004569c99f0bde4998be98939da5571bd71dc",
+      "key": "ov:1a1ca7e6-bccc-4afb-bc48-a53f9f87a091:LOT-0001",
+      "kind": "changed",
+      "observed_at": "2026-12-18T16:51:55.175166+01:00",
+      "day": "2026-12-18",
+      "snapshot_id": "feed:0ba3960dac4be30b149ab362aed2dd2b99fffd6747585f3acad2f44899450da9",
+      "changed_fields": [
+        "source_status"
+      ],
+      "report_required": false,
+      "reported_at": null,
+      "receipt_id": null,
+      "archived": {
+        "at": "2026-12-18T16:51:55.175166+01:00",
+        "snapshot_id": "feed:0ba3960dac4be30b149ab362aed2dd2b99fffd6747585f3acad2f44899450da9",
+        "reason": "deadline_expired",
+        "deadline": "2026-12-18T12:00:00+01:00"
+      },
+      "current_status": "ted_only",
+      "first_seen": "2026-12-12T21:44:01.371599+01:00",
+      "last_seen": "2026-12-18T16:51:55.175166+01:00",
+      "sales_state": "expired",
+      "current": {
+        "key": "ov:1a1ca7e6-bccc-4afb-bc48-a53f9f87a091:LOT-0001",
+        "notice_id": "1a1ca7e6-bccc-4afb-bc48-a53f9f87a091",
+        "lot_id": "LOT-0001",
+        "rss_guid": "ov:1a1ca7e6-bccc-4afb-bc48-a53f9f87a091:LOT-0001",
+        "title": "Los 1 (V201): Objektplanung Gebäude/Innenräume für Betriebsgebäude",
+        "rating": "Nicht passend",
+        "buyer": "Stadt Bad Münstereifel",
+        "location": "53902 Bad Münstereifel-Wald DEA28",
+        "procedure_id": "241a9dda-34ac-4d71-8df2-50a3d2b8ea24",
+        "deadline": "2026-12-18T12:00:00+01:00",
+        "publication": "Fri, 11 Dec 2026 00:00:00 +0000",
+        "original_source": "https://ted.europa.eu/de/notice/-/detail/864092-2026",
+        "sources": [
+          "https://ted.europa.eu/de/notice/-/detail/864092-2026"
+        ],
+        "status": "ted_only",
+        "cpv": "71000000, 71200000, 71221000, 71240000, 71251000, 71320000, 71330000",
+        "version": "01",
+        "source_status": "Abgelaufen",
+        "corrects": [
+          "7a2c535c-acf4-4c63-85fa-184260b4897f"
+        ],
+        "rss_present": false
+      },
+      "after": {
+        "key": "ov:1a1ca7e6-bccc-4afb-bc48-a53f9f87a091:LOT-0001",
+        "notice_id": "1a1ca7e6-bccc-4afb-bc48-a53f9f87a091",
+        "lot_id": "LOT-0001",
+        "rss_guid": "ov:1a1ca7e6-bccc-4afb-bc48-a53f9f87a091:LOT-0001",
+        "title": "Los 1 (V201): Objektplanung Gebäude/Innenräume für Betriebsgebäude",
+        "rating": "Nicht passend",
+        "buyer": "Stadt Bad Münstereifel",
+        "location": "53902 Bad Münstereifel-Wald DEA28",
+        "procedure_id": "241a9dda-34ac-4d71-8df2-50a3d2b8ea24",
+        "deadline": "2026-12-18T12:00:00+01:00",
+        "publication": "Fri, 11 Dec 2026 00:00:00 +0000",
+        "original_source": "https://ted.europa.eu/de/notice/-/detail/864092-2026",
+        "sources": [
+          "https://ted.europa.eu/de/notice/-/detail/864092-2026"
+        ],
+        "status": "ted_only",
+        "cpv": "71000000, 71200000, 71221000, 71240000, 71251000, 71320000, 71330000",
+        "version": "01",
+        "source_status": "Abgelaufen",
+        "corrects": [
+          "7a2c535c-acf4-4c63-85fa-184260b4897f"
+        ],
+        "rss_present": false
+      }
+    },
+    {
+      "id": "d6b783ac6e5cee3b6d379892e3a68ee41b5af6b5b11fdd90ff956d169ed63c13",
+      "key": "ov:1a1ca7e6-bccc-4afb-bc48-a53f9f87a091:LOT-0002",
+      "kind": "changed",
+      "observed_at": "2026-12-18T16:51:55.175166+01:00",
+      "day": "2026-12-18",
+      "snapshot_id": "feed:0ba3960dac4be30b149ab362aed2dd2b99fffd6747585f3acad2f44899450da9",
+      "changed_fields": [
+        "publication",
+        "source_status",
+        "status"
+      ],
+      "report_required": false,
+      "reported_at": null,
+      "receipt_id": null,
+      "archived": {
+        "at": "2026-12-18T16:51:55.175166+01:00",
+        "snapshot_id": "feed:0ba3960dac4be30b149ab362aed2dd2b99fffd6747585f3acad2f44899450da9",
+        "reason": "deadline_expired",
+        "deadline": "2026-12-18T12:00:00+01:00"
+      },
+      "current_status": "ted_only",
+      "first_seen": "2026-12-12T21:44:01.371599+01:00",
+      "last_seen": "2026-12-18T16:51:55.175166+01:00",
+      "sales_state": "expired",
+      "current": {
+        "key": "ov:1a1ca7e6-bccc-4afb-bc48-a53f9f87a091:LOT-0002",
+        "notice_id": "1a1ca7e6-bccc-4afb-bc48-a53f9f87a091",
+        "lot_id": "LOT-0002",
+        "rss_guid": "ov:1a1ca7e6-bccc-4afb-bc48-a53f9f87a091:LOT-0002",
+        "title": "Los 2 (V301): Fachplanung Technische Ausrüstung E/MSR und Anlagentechnik",
+        "rating": "Prüfen",
+        "buyer": "Stadt Bad Münstereifel",
+        "location": "53902 Bad Münstereifel-Wald DEA28",
+        "procedure_id": "241a9dda-34ac-4d71-8df2-50a3d2b8ea24",
+        "deadline": "2026-12-18T12:00:00+01:00",
+        "publication": "Fri, 11 Dec 2026 00:00:00 +0000",
+        "original_source": "https://ted.europa.eu/de/notice/-/detail/864092-2026",
+        "sources": [
+          "https://ted.europa.eu/de/notice/-/detail/864092-2026"
+        ],
+        "status": "ted_only",
+        "cpv": "71000000, 71200000, 71221000, 71240000, 71251000, 71300000, 71320000, 71330000",
+        "version": "01",
+        "source_status": "Abgelaufen",
+        "corrects": [
+          "7a2c535c-acf4-4c63-85fa-184260b4897f"
+        ],
+        "rss_present": false
+      },
+      "after": {
+        "key": "ov:1a1ca7e6-bccc-4afb-bc48-a53f9f87a091:LOT-0002",
+        "notice_id": "1a1ca7e6-bccc-4afb-bc48-a53f9f87a091",
+        "lot_id": "LOT-0002",
+        "rss_guid": "ov:1a1ca7e6-bccc-4afb-bc48-a53f9f87a091:LOT-0002",
+        "title": "Los 2 (V301): Fachplanung Technische Ausrüstung E/MSR und Anlagentechnik",
+        "rating": "Prüfen",
+        "buyer": "Stadt Bad Münstereifel",
+        "location": "53902 Bad Münstereifel-Wald DEA28",
+        "procedure_id": "241a9dda-34ac-4d71-8df2-50a3d2b8ea24",
+        "deadline": "2026-12-18T12:00:00+01:00",
+        "publication": "Fri, 11 Dec 2026 00:00:00 +0000",
+        "original_source": "https://ted.europa.eu/de/notice/-/detail/864092-2026",
+        "sources": [
+          "https://ted.europa.eu/de/notice/-/detail/864092-2026"
+        ],
+        "status": "ted_only",
+        "cpv": "71000000, 71200000, 71221000, 71240000, 71251000, 71300000, 71320000, 71330000",
+        "version": "01",
+        "source_status": "Abgelaufen",
+        "corrects": [
+          "7a2c535c-acf4-4c63-85fa-184260b4897f"
+        ],
+        "rss_present": false
+      }
+    },
+    {
+      "id": "7d8a34a846ee615616a5f565ae1ecbd797bb73e973d2eb884beb97741d882002",
+      "key": "ov:1a1ca7e6-bccc-4afb-bc48-a53f9f87a091:LOT-0003",
+      "kind": "changed",
+      "observed_at": "2026-12-18T16:51:55.175166+01:00",
+      "day": "2026-12-18",
+      "snapshot_id": "feed:0ba3960dac4be30b149ab362aed2dd2b99fffd6747585f3acad2f44899450da9",
+      "changed_fields": [
+        "source_status"
+      ],
+      "report_required": false,
+      "reported_at": null,
+      "receipt_id": null,
+      "archived": {
+        "at": "2026-12-18T16:51:55.175166+01:00",
+        "snapshot_id": "feed:0ba3960dac4be30b149ab362aed2dd2b99fffd6747585f3acad2f44899450da9",
+        "reason": "deadline_expired",
+        "deadline": "2026-12-18T12:00:00+01:00"
+      },
+      "current_status": "ted_only",
+      "first_seen": "2026-12-12T21:44:01.371599+01:00",
+      "last_seen": "2026-12-18T16:51:55.175166+01:00",
+      "sales_state": "expired",
+      "current": {
+        "key": "ov:1a1ca7e6-bccc-4afb-bc48-a53f9f87a091:LOT-0003",
+        "notice_id": "1a1ca7e6-bccc-4afb-bc48-a53f9f87a091",
+        "lot_id": "LOT-0003",
+        "rss_guid": "ov:1a1ca7e6-bccc-4afb-bc48-a53f9f87a091:LOT-0003",
+        "title": "Los 3 (V302): Objektplanung Ingenieurbauwerke/Anlage",
+        "rating": "Nicht passend",
+        "buyer": "Stadt Bad Münstereifel",
+        "location": "53902 Bad Münstereifel-Wald DEA28",
+        "procedure_id": "241a9dda-34ac-4d71-8df2-50a3d2b8ea24",
+        "deadline": "2026-12-18T12:00:00+01:00",
+        "publication": "Fri, 11 Dec 2026 00:00:00 +0000",
+        "original_source": "https://ted.europa.eu/de/notice/-/detail/864092-2026",
+        "sources": [
+          "https://ted.europa.eu/de/notice/-/detail/864092-2026"
+        ],
+        "status": "ted_only",
+        "cpv": "71000000, 71200000, 71221000, 71240000, 71250000, 71251000, 71300000, 71320000, 71330000",
+        "version": "01",
+        "source_status": "Abgelaufen",
+        "corrects": [
+          "7a2c535c-acf4-4c63-85fa-184260b4897f"
+        ],
+        "rss_present": false
+      },
+      "after": {
+        "key": "ov:1a1ca7e6-bccc-4afb-bc48-a53f9f87a091:LOT-0003",
+        "notice_id": "1a1ca7e6-bccc-4afb-bc48-a53f9f87a091",
+        "lot_id": "LOT-0003",
+        "rss_guid": "ov:1a1ca7e6-bccc-4afb-bc48-a53f9f87a091:LOT-0003",
+        "title": "Los 3 (V302): Objektplanung Ingenieurbauwerke/Anlage",
+        "rating": "Nicht passend",
+        "buyer": "Stadt Bad Münstereifel",
+        "location": "53902 Bad Münstereifel-Wald DEA28",
+        "procedure_id": "241a9dda-34ac-4d71-8df2-50a3d2b8ea24",
+        "deadline": "2026-12-18T12:00:00+01:00",
+        "publication": "Fri, 11 Dec 2026 00:00:00 +0000",
+        "original_source": "https://ted.europa.eu/de/notice/-/detail/864092-2026",
+        "sources": [
+          "https://ted.europa.eu/de/notice/-/detail/864092-2026"
+        ],
+        "status": "ted_only",
+        "cpv": "71000000, 71200000, 71221000, 71240000, 71250000, 71251000, 71300000, 71320000, 71330000",
+        "version": "01",
+        "source_status": "Abgelaufen",
+        "corrects": [
+          "7a2c535c-acf4-4c63-85fa-184260b4897f"
+        ],
+        "rss_present": false
+      }
+    },
+    {
+      "id": "d0d09d0503728c2bfdc6cd50a4777cb6cb1066ce2c5881f15cb786797036f028",
+      "key": "ov:1a1ca7e6-bccc-4afb-bc48-a53f9f87a091:LOT-0004",
+      "kind": "changed",
+      "observed_at": "2026-12-18T16:51:55.175166+01:00",
+      "day": "2026-12-18",
+      "snapshot_id": "feed:0ba3960dac4be30b149ab362aed2dd2b99fffd6747585f3acad2f44899450da9",
+      "changed_fields": [
+        "source_status"
+      ],
+      "report_required": false,
+      "reported_at": null,
+      "receipt_id": null,
+      "archived": {
+        "at": "2026-12-18T16:51:55.175166+01:00",
+        "snapshot_id": "feed:0ba3960dac4be30b149ab362aed2dd2b99fffd6747585f3acad2f44899450da9",
+        "reason": "deadline_expired",
+        "deadline": "2026-12-18T12:00:00+01:00"
+      },
+      "current_status": "ted_only",
+      "first_seen": "2026-12-12T21:44:01.371599+01:00",
+      "last_seen": "2026-12-18T16:51:55.175166+01:00",
+      "sales_state": "expired",
+      "current": {
+        "key": "ov:1a1ca7e6-bccc-4afb-bc48-a53f9f87a091:LOT-0004",
+        "notice_id": "1a1ca7e6-bccc-4afb-bc48-a53f9f87a091",
+        "lot_id": "LOT-0004",
+        "rss_guid": "ov:1a1ca7e6-bccc-4afb-bc48-a53f9f87a091:LOT-0004",
+        "title": "Los 4 (V304): Tragwerksplanung für Anlage und Betriebsgebäude",
+        "rating": "Nicht passend",
+        "buyer": "Stadt Bad Münstereifel",
+        "location": "53902 Bad Münstereifel-Wald DEA28",
+        "procedure_id": "241a9dda-34ac-4d71-8df2-50a3d2b8ea24",
+        "deadline": "2026-12-18T12:00:00+01:00",
+        "publication": "Fri, 11 Dec 2026 00:00:00 +0000",
+        "original_source": "https://ted.europa.eu/de/notice/-/detail/864092-2026",
+        "sources": [
+          "https://ted.europa.eu/de/notice/-/detail/864092-2026"
+        ],
+        "status": "ted_only",
+        "cpv": "71000000, 71200000, 71221000, 71240000, 71250000, 71251000, 71320000, 71330000",
+        "version": "01",
+        "source_status": "Abgelaufen",
+        "corrects": [
+          "7a2c535c-acf4-4c63-85fa-184260b4897f"
+        ],
+        "rss_present": false
+      },
+      "after": {
+        "key": "ov:1a1ca7e6-bccc-4afb-bc48-a53f9f87a091:LOT-0004",
+        "notice_id": "1a1ca7e6-bccc-4afb-bc48-a53f9f87a091",
+        "lot_id": "LOT-0004",
+        "rss_guid": "ov:1a1ca7e6-bccc-4afb-bc48-a53f9f87a091:LOT-0004",
+        "title": "Los 4 (V304): Tragwerksplanung für Anlage und Betriebsgebäude",
+        "rating": "Nicht passend",
+        "buyer": "Stadt Bad Münstereifel",
+        "location": "53902 Bad Münstereifel-Wald DEA28",
+        "procedure_id": "241a9dda-34ac-4d71-8df2-50a3d2b8ea24",
+        "deadline": "2026-12-18T12:00:00+01:00",
+        "publication": "Fri, 11 Dec 2026 00:00:00 +0000",
+        "original_source": "https://ted.europa.eu/de/notice/-/detail/864092-2026",
+        "sources": [
+          "https://ted.europa.eu/de/notice/-/detail/864092-2026"
+        ],
+        "status": "ted_only",
+        "cpv": "71000000, 71200000, 71221000, 71240000, 71250000, 71251000, 71320000, 71330000",
+        "version": "01",
+        "source_status": "Abgelaufen",
+        "corrects": [
+          "7a2c535c-acf4-4c63-85fa-184260b4897f"
+        ],
+        "rss_present": false
+      }
     }
   ],
   "pending_events": [],
   "counts": {
-    "daily_events": 20,
+    "daily_events": 26,
     "pending_events": 0,
     "captured_entities": 447,
     "pending_active": 0,
     "pending_unknown_deadline": 0,
-    "archived_events": 89,
-    "expired_records": 243,
+    "archived_events": 95,
+    "expired_records": 253,
     "seen_events": 485,
     "new_rss_entries": 10,
     "new_entities": 10,
