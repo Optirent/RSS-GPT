@@ -83,7 +83,9 @@
         ],
         "status": "in_feed",
         "external_id": "7128129"
-      }
+      },
+      "seen_at": "2026-12-18T08:46:44.386Z",
+      "seen_id": "radar-web:aaf405ee-b1af-4a60-97de-ff1a88238324"
     },
     {
       "id": "af067cfbd9f27c4a2d0802170ffd626714932ee18cccc168497dc83a86a9545d",
@@ -147,7 +149,9 @@
         "version": "01",
         "source_status": "competition",
         "corrects": []
-      }
+      },
+      "seen_at": "2026-12-18T08:46:44.386Z",
+      "seen_id": "radar-web:aaf405ee-b1af-4a60-97de-ff1a88238324"
     },
     {
       "id": "9a6f25fec169c112a2c2fef71eb176891a1efb090dfe9caf62864cc7a46e862a",
@@ -211,7 +215,9 @@
         "version": "01",
         "source_status": "competition",
         "corrects": []
-      }
+      },
+      "seen_at": "2026-12-18T08:46:44.386Z",
+      "seen_id": "radar-web:aaf405ee-b1af-4a60-97de-ff1a88238324"
     },
     {
       "id": "daadbe74c1a4b7d11688917bb2c5b38cb35627bd37ef52bc03492c495e92d663",
@@ -275,7 +281,9 @@
         "version": "01",
         "source_status": "competition",
         "corrects": []
-      }
+      },
+      "seen_at": "2026-12-18T08:46:44.386Z",
+      "seen_id": "radar-web:aaf405ee-b1af-4a60-97de-ff1a88238324"
     },
     {
       "id": "537a8bd99019bb950b8c3e56ae0fdaf7186fc0b77a4e9621f70df9bf296e0da6",
@@ -339,7 +347,9 @@
         "version": "01",
         "source_status": "competition",
         "corrects": []
-      }
+      },
+      "seen_at": "2026-12-18T08:46:44.386Z",
+      "seen_id": "radar-web:aaf405ee-b1af-4a60-97de-ff1a88238324"
     },
     {
       "id": "cb6da05f0c8861f121f01fecca287dd7c58bb371287dc836f3c2a64bce8d46cc",
@@ -407,7 +417,9 @@
         ],
         "status": "in_feed",
         "external_id": "E67798258"
-      }
+      },
+      "seen_at": "2026-12-18T08:46:44.386Z",
+      "seen_id": "radar-web:aaf405ee-b1af-4a60-97de-ff1a88238324"
     },
     {
       "id": "848a42c4e8aabb5c7339225dc2a20d4a52eb58947ccc28c9ec0358617ad64848",
@@ -475,7 +487,9 @@
         "corrects": [
           "5b64032f-0802-4c68-9d85-995276cbd586"
         ]
-      }
+      },
+      "seen_at": "2026-12-18T08:46:44.386Z",
+      "seen_id": "radar-web:aaf405ee-b1af-4a60-97de-ff1a88238324"
     },
     {
       "id": "9b0a16e43f088e39922794e178b6298fdf6c4cb9ce0a7ba3d63fb9bf65068b2b",
@@ -546,7 +560,9 @@
         "status": "in_feed",
         "external_id": "54321-Tender-1a27e1f8a67-306e667664c52189",
         "cpv": "44211100"
-      }
+      },
+      "seen_at": "2026-12-18T08:46:44.386Z",
+      "seen_id": "radar-web:aaf405ee-b1af-4a60-97de-ff1a88238324"
     },
     {
       "id": "3af2089735c2eb486a6ffc00a0239ff7c34f3ec1ca0029e2b229cb1cd12427b5",
@@ -617,7 +633,9 @@
         "status": "in_feed",
         "external_id": "54305",
         "cpv": "44211100-3"
-      }
+      },
+      "seen_at": "2026-12-18T08:46:44.386Z",
+      "seen_id": "radar-web:aaf405ee-b1af-4a60-97de-ff1a88238324"
     },
     {
       "id": "bb062f9c87715fc525c1179e0105f5ce98d8d624db012d076ac122f3a4215da6",
@@ -688,7 +706,9 @@
         "status": "in_feed",
         "external_id": "19559",
         "cpv": "44211100-3"
-      }
+      },
+      "seen_at": "2026-12-18T08:46:44.386Z",
+      "seen_id": "radar-web:aaf405ee-b1af-4a60-97de-ff1a88238324"
     },
     {
       "id": "8be110eaf67fe47b0df46d64ac9f4b33aeb346479e14956dc6375ea086e87766",
@@ -755,7 +775,9 @@
         ],
         "status": "in_feed",
         "external_id": "54321-PublishingProcess-1a282e3e73f-eb29c0b8debcd0b"
-      }
+      },
+      "seen_at": "2026-12-18T08:46:44.386Z",
+      "seen_id": "radar-web:aaf405ee-b1af-4a60-97de-ff1a88238324"
     },
     {
       "id": "9ae9af6c7a505ff34e9b19bc5195408dd07e422c94ebc60aa5661ce9bdc99d57",
@@ -835,7 +857,9 @@
         "version": "01",
         "source_status": "competition",
         "corrects": []
-      }
+      },
+      "seen_at": "2026-12-18T08:46:44.386Z",
+      "seen_id": "radar-web:aaf405ee-b1af-4a60-97de-ff1a88238324"
     },
     {
       "id": "a72907a21382701561a3882d4ea4948b6b205c820a9a839f8190ee91ef452d94",
@@ -915,7 +939,9 @@
         "version": "01",
         "source_status": "competition",
         "corrects": []
-      }
+      },
+      "seen_at": "2026-12-18T08:46:44.386Z",
+      "seen_id": "radar-web:aaf405ee-b1af-4a60-97de-ff1a88238324"
     },
     {
       "id": "4bdc16d7d86c9b9d8e2f54658ead326399e67d974f41dd5f1c185bab6da1fc2d",
@@ -995,7 +1021,9 @@
         "version": "01",
         "source_status": "competition",
         "corrects": []
-      }
+      },
+      "seen_at": "2026-12-18T08:46:44.386Z",
+      "seen_id": "radar-web:aaf405ee-b1af-4a60-97de-ff1a88238324"
     },
     {
       "id": "08a51373bb0b73a4a8a6c09baf3bac77fe5f52cbfd132b405c618c868f745316",
@@ -1075,7 +1103,9 @@
         "version": "01",
         "source_status": "competition",
         "corrects": []
-      }
+      },
+      "seen_at": "2026-12-18T08:46:44.386Z",
+      "seen_id": "radar-web:aaf405ee-b1af-4a60-97de-ff1a88238324"
     },
     {
       "id": "76ef612129535a48eb352dcab8479159f070afef84b454e414c65a3408bf12a1",
@@ -1136,1077 +1166,16 @@
       }
     }
   ],
-  "pending_events": [
-    {
-      "id": "96ccab517f2fac7d04ec2462037985c2db40d060d07e912f049b3033cc5d30c0",
-      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36400",
-      "kind": "new",
-      "observed_at": "2026-12-18T07:48:45.746622+01:00",
-      "day": "2026-12-18",
-      "snapshot_id": "feed:d25e79c8f626a1b5470e2668d78febbd68874a9d99868788f934c949338f3c82",
-      "changed_fields": [
-        "buyer",
-        "deadline",
-        "description",
-        "external_id",
-        "key",
-        "location",
-        "original_source",
-        "publication",
-        "rating",
-        "rss_guid",
-        "sources",
-        "status",
-        "title"
-      ],
-      "report_required": true,
-      "reported_at": null,
-      "receipt_id": null,
-      "current_status": "in_feed",
-      "first_seen": "2026-12-18T07:48:45.746622+01:00",
-      "last_seen": "2026-12-18T07:48:45.746622+01:00",
-      "sales_state": "active",
-      "current": {
-        "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36400",
-        "notice_id": null,
-        "lot_id": null,
-        "rss_guid": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36400",
-        "title": "JHN - FL 03 Fenster und Türen",
-        "rating": "Prüfen",
-        "buyer": "STESAD GmbH",
-        "location": "Dresden",
-        "procedure_id": null,
-        "deadline": "06.01.2027 15:00",
-        "publication": "Thu, 17 Dec 2026 13:50:04 +0100",
-        "original_source": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5Baction%5D=tenderShow&tx_tenders_tenders%5Bcontroller%5D=Tender&tx_tenders_tenders%5BtenderUid%5D=36400&cHash=aa8decc6659e493b82b50b1f7a134f14",
-        "sources": [
-          "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5Baction%5D=tenderShow&tx_tenders_tenders%5Bcontroller%5D=Tender&tx_tenders_tenders%5BtenderUid%5D=36400&cHash=aa8decc6659e493b82b50b1f7a134f14"
-        ],
-        "status": "in_feed",
-        "external_id": "7128129"
-      },
-      "after": {
-        "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36400",
-        "notice_id": null,
-        "lot_id": null,
-        "rss_guid": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36400",
-        "title": "JHN - FL 03 Fenster und Türen",
-        "rating": "Prüfen",
-        "buyer": "STESAD GmbH",
-        "location": "Dresden",
-        "procedure_id": null,
-        "deadline": "06.01.2027 15:00",
-        "publication": "Thu, 17 Dec 2026 13:50:04 +0100",
-        "original_source": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5Baction%5D=tenderShow&tx_tenders_tenders%5Bcontroller%5D=Tender&tx_tenders_tenders%5BtenderUid%5D=36400&cHash=aa8decc6659e493b82b50b1f7a134f14",
-        "sources": [
-          "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5Baction%5D=tenderShow&tx_tenders_tenders%5Bcontroller%5D=Tender&tx_tenders_tenders%5BtenderUid%5D=36400&cHash=aa8decc6659e493b82b50b1f7a134f14"
-        ],
-        "status": "in_feed",
-        "external_id": "7128129"
-      }
-    },
-    {
-      "id": "af067cfbd9f27c4a2d0802170ffd626714932ee18cccc168497dc83a86a9545d",
-      "key": "ov:83d63961-1753-4119-a890-fdf79876bf8e:LOT-0001",
-      "kind": "changed",
-      "observed_at": "2026-12-18T07:48:45.746622+01:00",
-      "day": "2026-12-18",
-      "snapshot_id": "feed:d25e79c8f626a1b5470e2668d78febbd68874a9d99868788f934c949338f3c82",
-      "changed_fields": [
-        "publication"
-      ],
-      "report_required": true,
-      "reported_at": null,
-      "receipt_id": null,
-      "current_status": "in_feed",
-      "first_seen": "2026-12-17T08:42:49.147341+01:00",
-      "last_seen": "2026-12-18T07:48:45.746622+01:00",
-      "sales_state": "active",
-      "current": {
-        "key": "ov:83d63961-1753-4119-a890-fdf79876bf8e:LOT-0001",
-        "notice_id": "83d63961-1753-4119-a890-fdf79876bf8e",
-        "lot_id": "LOT-0001",
-        "rss_guid": "ov:83d63961-1753-4119-a890-fdf79876bf8e:LOT-0001",
-        "title": "Wiederaufbau Wasserwerk Walporzheimer Straße: Bauzeitlicher Containerplatz - Containeranlage",
-        "rating": "Prüfen",
-        "buyer": "Stadt Bad Neuenahr-Ahrweiler - Eigenbetrieb Wasserwerk",
-        "location": "Bad Neuenahr-Ahrweiler DEB12",
-        "procedure_id": "50acc9cc-3607-452d-8fb9-fd957faf72bc",
-        "deadline": "2027-01-18T10:00:00+01:00",
-        "publication": "Thu, 17 Dec 2026 03:12:22 +0000",
-        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=83d63961-1753-4119-a890-fdf79876bf8e&lotId=LOT-0001",
-        "sources": [
-          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=83d63961-1753-4119-a890-fdf79876bf8e&lotId=LOT-0001",
-          "https://ted.europa.eu/de/notice/-/detail/875287-2026"
-        ],
-        "status": "in_feed",
-        "cpv": "44211000, 44211100, 45000000",
-        "version": "01",
-        "source_status": "competition",
-        "corrects": []
-      },
-      "after": {
-        "key": "ov:83d63961-1753-4119-a890-fdf79876bf8e:LOT-0001",
-        "notice_id": "83d63961-1753-4119-a890-fdf79876bf8e",
-        "lot_id": "LOT-0001",
-        "rss_guid": "ov:83d63961-1753-4119-a890-fdf79876bf8e:LOT-0001",
-        "title": "Wiederaufbau Wasserwerk Walporzheimer Straße: Bauzeitlicher Containerplatz - Containeranlage",
-        "rating": "Prüfen",
-        "buyer": "Stadt Bad Neuenahr-Ahrweiler - Eigenbetrieb Wasserwerk",
-        "location": "Bad Neuenahr-Ahrweiler DEB12",
-        "procedure_id": "50acc9cc-3607-452d-8fb9-fd957faf72bc",
-        "deadline": "2027-01-18T10:00:00+01:00",
-        "publication": "Thu, 17 Dec 2026 03:12:22 +0000",
-        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=83d63961-1753-4119-a890-fdf79876bf8e&lotId=LOT-0001",
-        "sources": [
-          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=83d63961-1753-4119-a890-fdf79876bf8e&lotId=LOT-0001",
-          "https://ted.europa.eu/de/notice/-/detail/875287-2026"
-        ],
-        "status": "in_feed",
-        "cpv": "44211000, 44211100, 45000000",
-        "version": "01",
-        "source_status": "competition",
-        "corrects": []
-      }
-    },
-    {
-      "id": "9a6f25fec169c112a2c2fef71eb176891a1efb090dfe9caf62864cc7a46e862a",
-      "key": "ov:6459fe32-ba6f-4f8e-beac-c71198d55a33:LOT-0001",
-      "kind": "changed",
-      "observed_at": "2026-12-18T07:48:45.746622+01:00",
-      "day": "2026-12-18",
-      "snapshot_id": "feed:d25e79c8f626a1b5470e2668d78febbd68874a9d99868788f934c949338f3c82",
-      "changed_fields": [
-        "publication"
-      ],
-      "report_required": true,
-      "reported_at": null,
-      "receipt_id": null,
-      "current_status": "in_feed",
-      "first_seen": "2026-12-17T08:42:49.147341+01:00",
-      "last_seen": "2026-12-18T07:48:45.746622+01:00",
-      "sales_state": "active",
-      "current": {
-        "key": "ov:6459fe32-ba6f-4f8e-beac-c71198d55a33:LOT-0001",
-        "notice_id": "6459fe32-ba6f-4f8e-beac-c71198d55a33",
-        "lot_id": "LOT-0001",
-        "rss_guid": "ov:6459fe32-ba6f-4f8e-beac-c71198d55a33:LOT-0001",
-        "title": "Wiederaufbau Wasserwerk Walporzheimer Straße: Bauzeitlicher Containerplatz - Elektrotechnik",
-        "rating": "Prüfen",
-        "buyer": "Stadt Bad Neuenahr-Ahrweiler - Eigenbetrieb Wasserwerk",
-        "location": "Bad Neuenahr-Ahrweiler DEB12",
-        "procedure_id": "af1cd3d2-78f5-4a3e-967c-01dfc5195e03",
-        "deadline": "2027-01-18T10:00:00+01:00",
-        "publication": "Thu, 17 Dec 2026 03:12:22 +0000",
-        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=6459fe32-ba6f-4f8e-beac-c71198d55a33&lotId=LOT-0001",
-        "sources": [
-          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=6459fe32-ba6f-4f8e-beac-c71198d55a33&lotId=LOT-0001",
-          "https://ted.europa.eu/de/notice/-/detail/874930-2026"
-        ],
-        "status": "in_feed",
-        "cpv": "45231000, 45310000, 45311000, 45311200, 45317000",
-        "version": "01",
-        "source_status": "competition",
-        "corrects": []
-      },
-      "after": {
-        "key": "ov:6459fe32-ba6f-4f8e-beac-c71198d55a33:LOT-0001",
-        "notice_id": "6459fe32-ba6f-4f8e-beac-c71198d55a33",
-        "lot_id": "LOT-0001",
-        "rss_guid": "ov:6459fe32-ba6f-4f8e-beac-c71198d55a33:LOT-0001",
-        "title": "Wiederaufbau Wasserwerk Walporzheimer Straße: Bauzeitlicher Containerplatz - Elektrotechnik",
-        "rating": "Prüfen",
-        "buyer": "Stadt Bad Neuenahr-Ahrweiler - Eigenbetrieb Wasserwerk",
-        "location": "Bad Neuenahr-Ahrweiler DEB12",
-        "procedure_id": "af1cd3d2-78f5-4a3e-967c-01dfc5195e03",
-        "deadline": "2027-01-18T10:00:00+01:00",
-        "publication": "Thu, 17 Dec 2026 03:12:22 +0000",
-        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=6459fe32-ba6f-4f8e-beac-c71198d55a33&lotId=LOT-0001",
-        "sources": [
-          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=6459fe32-ba6f-4f8e-beac-c71198d55a33&lotId=LOT-0001",
-          "https://ted.europa.eu/de/notice/-/detail/874930-2026"
-        ],
-        "status": "in_feed",
-        "cpv": "45231000, 45310000, 45311000, 45311200, 45317000",
-        "version": "01",
-        "source_status": "competition",
-        "corrects": []
-      }
-    },
-    {
-      "id": "daadbe74c1a4b7d11688917bb2c5b38cb35627bd37ef52bc03492c495e92d663",
-      "key": "ov:fd8ea475-ef86-4ec9-9ea0-b7e545173108:LOT-0001",
-      "kind": "changed",
-      "observed_at": "2026-12-18T07:48:45.746622+01:00",
-      "day": "2026-12-18",
-      "snapshot_id": "feed:d25e79c8f626a1b5470e2668d78febbd68874a9d99868788f934c949338f3c82",
-      "changed_fields": [
-        "publication"
-      ],
-      "report_required": true,
-      "reported_at": null,
-      "receipt_id": null,
-      "current_status": "in_feed",
-      "first_seen": "2026-12-17T08:42:49.147341+01:00",
-      "last_seen": "2026-12-18T07:48:45.746622+01:00",
-      "sales_state": "active",
-      "current": {
-        "key": "ov:fd8ea475-ef86-4ec9-9ea0-b7e545173108:LOT-0001",
-        "notice_id": "fd8ea475-ef86-4ec9-9ea0-b7e545173108",
-        "lot_id": "LOT-0001",
-        "rss_guid": "ov:fd8ea475-ef86-4ec9-9ea0-b7e545173108:LOT-0001",
-        "title": "Baustelleneinrichtung",
-        "rating": "Prüfen",
-        "buyer": "ESMT GmbH",
-        "location": "10178 Berlin DE300",
-        "procedure_id": "700677cc-87d1-4ad9-99b2-f7eb374a50ce",
-        "deadline": "2027-01-18T12:00:00+01:00",
-        "publication": "Thu, 17 Dec 2026 03:10:32 +0000",
-        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=fd8ea475-ef86-4ec9-9ea0-b7e545173108&lotId=LOT-0001",
-        "sources": [
-          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=fd8ea475-ef86-4ec9-9ea0-b7e545173108&lotId=LOT-0001",
-          "https://ted.europa.eu/de/notice/-/detail/875102-2026"
-        ],
-        "status": "in_feed",
-        "cpv": "45113000",
-        "version": "01",
-        "source_status": "competition",
-        "corrects": []
-      },
-      "after": {
-        "key": "ov:fd8ea475-ef86-4ec9-9ea0-b7e545173108:LOT-0001",
-        "notice_id": "fd8ea475-ef86-4ec9-9ea0-b7e545173108",
-        "lot_id": "LOT-0001",
-        "rss_guid": "ov:fd8ea475-ef86-4ec9-9ea0-b7e545173108:LOT-0001",
-        "title": "Baustelleneinrichtung",
-        "rating": "Prüfen",
-        "buyer": "ESMT GmbH",
-        "location": "10178 Berlin DE300",
-        "procedure_id": "700677cc-87d1-4ad9-99b2-f7eb374a50ce",
-        "deadline": "2027-01-18T12:00:00+01:00",
-        "publication": "Thu, 17 Dec 2026 03:10:32 +0000",
-        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=fd8ea475-ef86-4ec9-9ea0-b7e545173108&lotId=LOT-0001",
-        "sources": [
-          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=fd8ea475-ef86-4ec9-9ea0-b7e545173108&lotId=LOT-0001",
-          "https://ted.europa.eu/de/notice/-/detail/875102-2026"
-        ],
-        "status": "in_feed",
-        "cpv": "45113000",
-        "version": "01",
-        "source_status": "competition",
-        "corrects": []
-      }
-    },
-    {
-      "id": "537a8bd99019bb950b8c3e56ae0fdaf7186fc0b77a4e9621f70df9bf296e0da6",
-      "key": "ov:5978c31f-0a0e-4ba2-8ec8-1eafdb20be3c:LOT-0001",
-      "kind": "changed",
-      "observed_at": "2026-12-18T07:48:45.746622+01:00",
-      "day": "2026-12-18",
-      "snapshot_id": "feed:d25e79c8f626a1b5470e2668d78febbd68874a9d99868788f934c949338f3c82",
-      "changed_fields": [
-        "publication"
-      ],
-      "report_required": true,
-      "reported_at": null,
-      "receipt_id": null,
-      "current_status": "in_feed",
-      "first_seen": "2026-12-17T08:42:49.147341+01:00",
-      "last_seen": "2026-12-18T07:48:45.746622+01:00",
-      "sales_state": "active",
-      "current": {
-        "key": "ov:5978c31f-0a0e-4ba2-8ec8-1eafdb20be3c:LOT-0001",
-        "notice_id": "5978c31f-0a0e-4ba2-8ec8-1eafdb20be3c",
-        "lot_id": "LOT-0001",
-        "rss_guid": "ov:5978c31f-0a0e-4ba2-8ec8-1eafdb20be3c:LOT-0001",
-        "title": "Schierenberg 50 - Baustelleneinrichtung",
-        "rating": "Prüfen",
-        "buyer": "SBH | Schulbau Hamburg",
-        "location": "22145 Hamburg DEF0F",
-        "procedure_id": "be102ab8-181c-4bc7-8e49-ee0fc8a4a9ce",
-        "deadline": "2027-01-20T12:00:00+01:00",
-        "publication": "Thu, 17 Dec 2026 03:10:20 +0000",
-        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=5978c31f-0a0e-4ba2-8ec8-1eafdb20be3c&lotId=LOT-0001",
-        "sources": [
-          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=5978c31f-0a0e-4ba2-8ec8-1eafdb20be3c&lotId=LOT-0001",
-          "https://ted.europa.eu/de/notice/-/detail/876538-2026"
-        ],
-        "status": "in_feed",
-        "cpv": "44211100",
-        "version": "01",
-        "source_status": "competition",
-        "corrects": []
-      },
-      "after": {
-        "key": "ov:5978c31f-0a0e-4ba2-8ec8-1eafdb20be3c:LOT-0001",
-        "notice_id": "5978c31f-0a0e-4ba2-8ec8-1eafdb20be3c",
-        "lot_id": "LOT-0001",
-        "rss_guid": "ov:5978c31f-0a0e-4ba2-8ec8-1eafdb20be3c:LOT-0001",
-        "title": "Schierenberg 50 - Baustelleneinrichtung",
-        "rating": "Prüfen",
-        "buyer": "SBH | Schulbau Hamburg",
-        "location": "22145 Hamburg DEF0F",
-        "procedure_id": "be102ab8-181c-4bc7-8e49-ee0fc8a4a9ce",
-        "deadline": "2027-01-20T12:00:00+01:00",
-        "publication": "Thu, 17 Dec 2026 03:10:20 +0000",
-        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=5978c31f-0a0e-4ba2-8ec8-1eafdb20be3c&lotId=LOT-0001",
-        "sources": [
-          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=5978c31f-0a0e-4ba2-8ec8-1eafdb20be3c&lotId=LOT-0001",
-          "https://ted.europa.eu/de/notice/-/detail/876538-2026"
-        ],
-        "status": "in_feed",
-        "cpv": "44211100",
-        "version": "01",
-        "source_status": "competition",
-        "corrects": []
-      }
-    },
-    {
-      "id": "cb6da05f0c8861f121f01fecca287dd7c58bb371287dc836f3c2a64bce8d46cc",
-      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36177",
-      "kind": "new",
-      "observed_at": "2026-12-18T07:48:45.746622+01:00",
-      "day": "2026-12-18",
-      "snapshot_id": "feed:d25e79c8f626a1b5470e2668d78febbd68874a9d99868788f934c949338f3c82",
-      "changed_fields": [
-        "buyer",
-        "deadline",
-        "description",
-        "external_id",
-        "key",
-        "location",
-        "original_source",
-        "publication",
-        "rating",
-        "rss_guid",
-        "sources",
-        "status",
-        "title"
-      ],
-      "report_required": true,
-      "reported_at": null,
-      "receipt_id": null,
-      "current_status": "in_feed",
-      "first_seen": "2026-12-18T07:48:45.746622+01:00",
-      "last_seen": "2026-12-18T07:48:45.746622+01:00",
-      "sales_state": "active",
-      "current": {
-        "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36177",
-        "notice_id": null,
-        "lot_id": null,
-        "rss_guid": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36177",
-        "title": "Neubau einer Mensa für die Grundschule in Leutesdorf",
-        "rating": "Prüfen",
-        "buyer": "Verbandsgemeindeverwaltung Bad Hönningen",
-        "location": "Bad Hönningen",
-        "procedure_id": null,
-        "deadline": "21.01.2027 11:00",
-        "publication": "Fri, 18 Dec 2026 00:00:00 +0100",
-        "original_source": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5Baction%5D=tenderShow&tx_tenders_tenders%5Bcontroller%5D=Tender&tx_tenders_tenders%5BtenderUid%5D=36177&cHash=6045ab39485dd713f42ef8265d62fee9",
-        "sources": [
-          "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5Baction%5D=tenderShow&tx_tenders_tenders%5Bcontroller%5D=Tender&tx_tenders_tenders%5BtenderUid%5D=36177&cHash=6045ab39485dd713f42ef8265d62fee9"
-        ],
-        "status": "in_feed",
-        "external_id": "E67798258"
-      },
-      "after": {
-        "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36177",
-        "notice_id": null,
-        "lot_id": null,
-        "rss_guid": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36177",
-        "title": "Neubau einer Mensa für die Grundschule in Leutesdorf",
-        "rating": "Prüfen",
-        "buyer": "Verbandsgemeindeverwaltung Bad Hönningen",
-        "location": "Bad Hönningen",
-        "procedure_id": null,
-        "deadline": "21.01.2027 11:00",
-        "publication": "Fri, 18 Dec 2026 00:00:00 +0100",
-        "original_source": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5Baction%5D=tenderShow&tx_tenders_tenders%5Bcontroller%5D=Tender&tx_tenders_tenders%5BtenderUid%5D=36177&cHash=6045ab39485dd713f42ef8265d62fee9",
-        "sources": [
-          "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5Baction%5D=tenderShow&tx_tenders_tenders%5Bcontroller%5D=Tender&tx_tenders_tenders%5BtenderUid%5D=36177&cHash=6045ab39485dd713f42ef8265d62fee9"
-        ],
-        "status": "in_feed",
-        "external_id": "E67798258"
-      }
-    },
-    {
-      "id": "848a42c4e8aabb5c7339225dc2a20d4a52eb58947ccc28c9ec0358617ad64848",
-      "key": "ov:45869274-4234-4c52-9f7c-5cd1d9229bc3:LOT-0000",
-      "kind": "changed",
-      "observed_at": "2026-12-18T07:48:45.746622+01:00",
-      "day": "2026-12-18",
-      "snapshot_id": "feed:d25e79c8f626a1b5470e2668d78febbd68874a9d99868788f934c949338f3c82",
-      "changed_fields": [
-        "publication"
-      ],
-      "report_required": true,
-      "reported_at": null,
-      "receipt_id": null,
-      "current_status": "in_feed",
-      "first_seen": "2026-12-17T08:42:49.147341+01:00",
-      "last_seen": "2026-12-18T07:48:45.746622+01:00",
-      "sales_state": "active",
-      "current": {
-        "key": "ov:45869274-4234-4c52-9f7c-5cd1d9229bc3:LOT-0000",
-        "notice_id": "45869274-4234-4c52-9f7c-5cd1d9229bc3",
-        "lot_id": "LOT-0000",
-        "rss_guid": "ov:45869274-4234-4c52-9f7c-5cd1d9229bc3:LOT-0000",
-        "title": "Baustelleneinrichtung 70-00251-2260-302",
-        "rating": "Prüfen",
-        "buyer": "Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V. - Einkauf B12 - Vergabestelle Bau",
-        "location": "76131 Karlsruhe DE122",
-        "procedure_id": "9ba29862-58d9-4e0e-8006-4ff4431734af",
-        "deadline": "2027-01-22T10:00:00+01:00",
-        "publication": "Thu, 17 Dec 2026 03:08:12 +0000",
-        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=45869274-4234-4c52-9f7c-5cd1d9229bc3&lotId=LOT-0000",
-        "sources": [
-          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=45869274-4234-4c52-9f7c-5cd1d9229bc3&lotId=LOT-0000",
-          "https://ted.europa.eu/de/notice/-/detail/875081-2026"
-        ],
-        "status": "in_feed",
-        "cpv": "45113000",
-        "version": "01",
-        "source_status": "competition",
-        "corrects": [
-          "5b64032f-0802-4c68-9d85-995276cbd586"
-        ]
-      },
-      "after": {
-        "key": "ov:45869274-4234-4c52-9f7c-5cd1d9229bc3:LOT-0000",
-        "notice_id": "45869274-4234-4c52-9f7c-5cd1d9229bc3",
-        "lot_id": "LOT-0000",
-        "rss_guid": "ov:45869274-4234-4c52-9f7c-5cd1d9229bc3:LOT-0000",
-        "title": "Baustelleneinrichtung 70-00251-2260-302",
-        "rating": "Prüfen",
-        "buyer": "Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V. - Einkauf B12 - Vergabestelle Bau",
-        "location": "76131 Karlsruhe DE122",
-        "procedure_id": "9ba29862-58d9-4e0e-8006-4ff4431734af",
-        "deadline": "2027-01-22T10:00:00+01:00",
-        "publication": "Thu, 17 Dec 2026 03:08:12 +0000",
-        "original_source": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=45869274-4234-4c52-9f7c-5cd1d9229bc3&lotId=LOT-0000",
-        "sources": [
-          "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=45869274-4234-4c52-9f7c-5cd1d9229bc3&lotId=LOT-0000",
-          "https://ted.europa.eu/de/notice/-/detail/875081-2026"
-        ],
-        "status": "in_feed",
-        "cpv": "45113000",
-        "version": "01",
-        "source_status": "competition",
-        "corrects": [
-          "5b64032f-0802-4c68-9d85-995276cbd586"
-        ]
-      }
-    },
-    {
-      "id": "9b0a16e43f088e39922794e178b6298fdf6c4cb9ce0a7ba3d63fb9bf65068b2b",
-      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36090",
-      "kind": "new",
-      "observed_at": "2026-12-18T07:48:45.746622+01:00",
-      "day": "2026-12-18",
-      "snapshot_id": "feed:d25e79c8f626a1b5470e2668d78febbd68874a9d99868788f934c949338f3c82",
-      "changed_fields": [
-        "buyer",
-        "cpv",
-        "deadline",
-        "description",
-        "external_id",
-        "key",
-        "location",
-        "original_source",
-        "publication",
-        "rating",
-        "rss_guid",
-        "sources",
-        "status",
-        "title"
-      ],
-      "report_required": true,
-      "reported_at": null,
-      "receipt_id": null,
-      "current_status": "in_feed",
-      "first_seen": "2026-12-18T07:48:45.746622+01:00",
-      "last_seen": "2026-12-18T07:48:45.746622+01:00",
-      "sales_state": "active",
-      "current": {
-        "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36090",
-        "notice_id": null,
-        "lot_id": null,
-        "rss_guid": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36090",
-        "title": "Errichtung einer Containeranlage",
-        "rating": "Prüfen",
-        "buyer": "Gemeinde Mühlhausen",
-        "location": "Bruchsalerstraße 40, 69242 Mühlhausen",
-        "procedure_id": null,
-        "deadline": "25.01.2027 11:00",
-        "publication": "Thu, 17 Dec 2026 12:00:03 +0100",
-        "original_source": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5Baction%5D=tenderShow&tx_tenders_tenders%5Bcontroller%5D=Tender&tx_tenders_tenders%5BtenderUid%5D=36090&cHash=08dac78722f5671d0c7d6c57d0d678fc",
-        "sources": [
-          "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5Baction%5D=tenderShow&tx_tenders_tenders%5Bcontroller%5D=Tender&tx_tenders_tenders%5BtenderUid%5D=36090&cHash=08dac78722f5671d0c7d6c57d0d678fc"
-        ],
-        "status": "in_feed",
-        "external_id": "54321-Tender-1a27e1f8a67-306e667664c52189",
-        "cpv": "44211100"
-      },
-      "after": {
-        "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36090",
-        "notice_id": null,
-        "lot_id": null,
-        "rss_guid": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36090",
-        "title": "Errichtung einer Containeranlage",
-        "rating": "Prüfen",
-        "buyer": "Gemeinde Mühlhausen",
-        "location": "Bruchsalerstraße 40, 69242 Mühlhausen",
-        "procedure_id": null,
-        "deadline": "25.01.2027 11:00",
-        "publication": "Thu, 17 Dec 2026 12:00:03 +0100",
-        "original_source": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5Baction%5D=tenderShow&tx_tenders_tenders%5Bcontroller%5D=Tender&tx_tenders_tenders%5BtenderUid%5D=36090&cHash=08dac78722f5671d0c7d6c57d0d678fc",
-        "sources": [
-          "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5Baction%5D=tenderShow&tx_tenders_tenders%5Bcontroller%5D=Tender&tx_tenders_tenders%5BtenderUid%5D=36090&cHash=08dac78722f5671d0c7d6c57d0d678fc"
-        ],
-        "status": "in_feed",
-        "external_id": "54321-Tender-1a27e1f8a67-306e667664c52189",
-        "cpv": "44211100"
-      }
-    },
-    {
-      "id": "3af2089735c2eb486a6ffc00a0239ff7c34f3ec1ca0029e2b229cb1cd12427b5",
-      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36603",
-      "kind": "new",
-      "observed_at": "2026-12-18T07:48:45.746622+01:00",
-      "day": "2026-12-18",
-      "snapshot_id": "feed:d25e79c8f626a1b5470e2668d78febbd68874a9d99868788f934c949338f3c82",
-      "changed_fields": [
-        "buyer",
-        "cpv",
-        "deadline",
-        "description",
-        "external_id",
-        "key",
-        "location",
-        "original_source",
-        "publication",
-        "rating",
-        "rss_guid",
-        "sources",
-        "status",
-        "title"
-      ],
-      "report_required": true,
-      "reported_at": null,
-      "receipt_id": null,
-      "current_status": "in_feed",
-      "first_seen": "2026-12-18T07:48:45.746622+01:00",
-      "last_seen": "2026-12-18T07:48:45.746622+01:00",
-      "sales_state": "active",
-      "current": {
-        "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36603",
-        "notice_id": null,
-        "lot_id": null,
-        "rss_guid": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36603",
-        "title": "Berufskolleg Stolberg Errichtung von Interimscontainern - Containerbau",
-        "rating": "Prüfen",
-        "buyer": "StädteRegion Aachen",
-        "location": "Stolberg",
-        "procedure_id": null,
-        "deadline": "26.01.2027 10:00",
-        "publication": "Thu, 17 Dec 2026 16:05:56 +0100",
-        "original_source": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5Baction%5D=tenderShow&tx_tenders_tenders%5Bcontroller%5D=Tender&tx_tenders_tenders%5BtenderUid%5D=36603&cHash=3bc95d0f1f20d65243ba9cde5056c97d",
-        "sources": [
-          "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5Baction%5D=tenderShow&tx_tenders_tenders%5Bcontroller%5D=Tender&tx_tenders_tenders%5BtenderUid%5D=36603&cHash=3bc95d0f1f20d65243ba9cde5056c97d"
-        ],
-        "status": "in_feed",
-        "external_id": "54305",
-        "cpv": "44211100-3"
-      },
-      "after": {
-        "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36603",
-        "notice_id": null,
-        "lot_id": null,
-        "rss_guid": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36603",
-        "title": "Berufskolleg Stolberg Errichtung von Interimscontainern - Containerbau",
-        "rating": "Prüfen",
-        "buyer": "StädteRegion Aachen",
-        "location": "Stolberg",
-        "procedure_id": null,
-        "deadline": "26.01.2027 10:00",
-        "publication": "Thu, 17 Dec 2026 16:05:56 +0100",
-        "original_source": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5Baction%5D=tenderShow&tx_tenders_tenders%5Bcontroller%5D=Tender&tx_tenders_tenders%5BtenderUid%5D=36603&cHash=3bc95d0f1f20d65243ba9cde5056c97d",
-        "sources": [
-          "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5Baction%5D=tenderShow&tx_tenders_tenders%5Bcontroller%5D=Tender&tx_tenders_tenders%5BtenderUid%5D=36603&cHash=3bc95d0f1f20d65243ba9cde5056c97d"
-        ],
-        "status": "in_feed",
-        "external_id": "54305",
-        "cpv": "44211100-3"
-      }
-    },
-    {
-      "id": "bb062f9c87715fc525c1179e0105f5ce98d8d624db012d076ac122f3a4215da6",
-      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36580",
-      "kind": "new",
-      "observed_at": "2026-12-18T07:48:45.746622+01:00",
-      "day": "2026-12-18",
-      "snapshot_id": "feed:d25e79c8f626a1b5470e2668d78febbd68874a9d99868788f934c949338f3c82",
-      "changed_fields": [
-        "buyer",
-        "cpv",
-        "deadline",
-        "description",
-        "external_id",
-        "key",
-        "location",
-        "original_source",
-        "publication",
-        "rating",
-        "rss_guid",
-        "sources",
-        "status",
-        "title"
-      ],
-      "report_required": true,
-      "reported_at": null,
-      "receipt_id": null,
-      "current_status": "in_feed",
-      "first_seen": "2026-12-18T07:48:45.746622+01:00",
-      "last_seen": "2026-12-18T07:48:45.746622+01:00",
-      "sales_state": "active",
-      "current": {
-        "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36580",
-        "notice_id": null,
-        "lot_id": null,
-        "rss_guid": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36580",
-        "title": "Teilplanung, Lieferung und Montage einer Bürocontaineranlage",
-        "rating": "Prüfen",
-        "buyer": "Kreisverwaltung des Westerwaldkreises",
-        "location": "Montabaur",
-        "procedure_id": null,
-        "deadline": "27.01.2027 09:00",
-        "publication": "Thu, 17 Dec 2026 14:38:12 +0100",
-        "original_source": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5Baction%5D=tenderShow&tx_tenders_tenders%5Bcontroller%5D=Tender&tx_tenders_tenders%5BtenderUid%5D=36580&cHash=0b8a4c5b66dc3ef3207a5029a019fe4f",
-        "sources": [
-          "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5Baction%5D=tenderShow&tx_tenders_tenders%5Bcontroller%5D=Tender&tx_tenders_tenders%5BtenderUid%5D=36580&cHash=0b8a4c5b66dc3ef3207a5029a019fe4f"
-        ],
-        "status": "in_feed",
-        "external_id": "19559",
-        "cpv": "44211100-3"
-      },
-      "after": {
-        "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36580",
-        "notice_id": null,
-        "lot_id": null,
-        "rss_guid": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36580",
-        "title": "Teilplanung, Lieferung und Montage einer Bürocontaineranlage",
-        "rating": "Prüfen",
-        "buyer": "Kreisverwaltung des Westerwaldkreises",
-        "location": "Montabaur",
-        "procedure_id": null,
-        "deadline": "27.01.2027 09:00",
-        "publication": "Thu, 17 Dec 2026 14:38:12 +0100",
-        "original_source": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5Baction%5D=tenderShow&tx_tenders_tenders%5Bcontroller%5D=Tender&tx_tenders_tenders%5BtenderUid%5D=36580&cHash=0b8a4c5b66dc3ef3207a5029a019fe4f",
-        "sources": [
-          "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5Baction%5D=tenderShow&tx_tenders_tenders%5Bcontroller%5D=Tender&tx_tenders_tenders%5BtenderUid%5D=36580&cHash=0b8a4c5b66dc3ef3207a5029a019fe4f"
-        ],
-        "status": "in_feed",
-        "external_id": "19559",
-        "cpv": "44211100-3"
-      }
-    },
-    {
-      "id": "8be110eaf67fe47b0df46d64ac9f4b33aeb346479e14956dc6375ea086e87766",
-      "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36429",
-      "kind": "new",
-      "observed_at": "2026-12-18T07:48:45.746622+01:00",
-      "day": "2026-12-18",
-      "snapshot_id": "feed:d25e79c8f626a1b5470e2668d78febbd68874a9d99868788f934c949338f3c82",
-      "changed_fields": [
-        "buyer",
-        "description",
-        "external_id",
-        "key",
-        "location",
-        "original_source",
-        "publication",
-        "rating",
-        "rss_guid",
-        "sources",
-        "status",
-        "title"
-      ],
-      "report_required": true,
-      "reported_at": null,
-      "receipt_id": null,
-      "current_status": "in_feed",
-      "first_seen": "2026-12-18T07:48:45.746622+01:00",
-      "last_seen": "2026-12-18T07:48:45.746622+01:00",
-      "sales_state": "unknown_deadline",
-      "current": {
-        "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36429",
-        "notice_id": null,
-        "lot_id": null,
-        "rss_guid": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36429",
-        "title": "D - Delitzsch, Lieferung Sanitärcontainer und Medientiefbau für Anschlüsse",
-        "rating": "Prüfen",
-        "buyer": "Staatsbetrieb Sächsisches Immobilien- und Baumanagement, Zentrale, Zentralstelle Vergabe- und Vertragsmanagement",
-        "location": "Delitzsch",
-        "procedure_id": null,
-        "deadline": null,
-        "publication": "Thu, 17 Dec 2026 08:27:57 +0100",
-        "original_source": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5Baction%5D=tenderShow&tx_tenders_tenders%5Bcontroller%5D=Tender&tx_tenders_tenders%5BtenderUid%5D=36429&cHash=e3328e84459b39760b6818a85c756544",
-        "sources": [
-          "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5Baction%5D=tenderShow&tx_tenders_tenders%5Bcontroller%5D=Tender&tx_tenders_tenders%5BtenderUid%5D=36429&cHash=e3328e84459b39760b6818a85c756544"
-        ],
-        "status": "in_feed",
-        "external_id": "54321-PublishingProcess-1a282e3e73f-eb29c0b8debcd0b"
-      },
-      "after": {
-        "key": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36429",
-        "notice_id": null,
-        "lot_id": null,
-        "rss_guid": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36429",
-        "title": "D - Delitzsch, Lieferung Sanitärcontainer und Medientiefbau für Anschlüsse",
-        "rating": "Prüfen",
-        "buyer": "Staatsbetrieb Sächsisches Immobilien- und Baumanagement, Zentrale, Zentralstelle Vergabe- und Vertragsmanagement",
-        "location": "Delitzsch",
-        "procedure_id": null,
-        "deadline": null,
-        "publication": "Thu, 17 Dec 2026 08:27:57 +0100",
-        "original_source": "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5Baction%5D=tenderShow&tx_tenders_tenders%5Bcontroller%5D=Tender&tx_tenders_tenders%5BtenderUid%5D=36429&cHash=e3328e84459b39760b6818a85c756544",
-        "sources": [
-          "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5Baction%5D=tenderShow&tx_tenders_tenders%5Bcontroller%5D=Tender&tx_tenders_tenders%5BtenderUid%5D=36429&cHash=e3328e84459b39760b6818a85c756544"
-        ],
-        "status": "in_feed",
-        "external_id": "54321-PublishingProcess-1a282e3e73f-eb29c0b8debcd0b"
-      }
-    },
-    {
-      "id": "9ae9af6c7a505ff34e9b19bc5195408dd07e422c94ebc60aa5661ce9bdc99d57",
-      "key": "ov:8e5833ea-5216-4655-a941-18d90d689761:LOT-0000",
-      "kind": "new",
-      "observed_at": "2026-12-18T07:48:45.746622+01:00",
-      "day": "2026-12-18",
-      "snapshot_id": "feed:d25e79c8f626a1b5470e2668d78febbd68874a9d99868788f934c949338f3c82",
-      "changed_fields": [
-        "buyer",
-        "corrects",
-        "cpv",
-        "deadline",
-        "description",
-        "key",
-        "location",
-        "lot_id",
-        "notice_id",
-        "original_source",
-        "procedure_id",
-        "publication",
-        "rating",
-        "rss_guid",
-        "source_status",
-        "sources",
-        "status",
-        "title",
-        "version"
-      ],
-      "report_required": true,
-      "reported_at": null,
-      "receipt_id": null,
-      "current_status": "in_feed",
-      "first_seen": "2026-12-18T07:48:45.746622+01:00",
-      "last_seen": "2026-12-18T07:48:45.746622+01:00",
-      "sales_state": "active",
-      "current": {
-        "key": "ov:8e5833ea-5216-4655-a941-18d90d689761:LOT-0000",
-        "notice_id": "8e5833ea-5216-4655-a941-18d90d689761",
-        "lot_id": "LOT-0000",
-        "rss_guid": "ov:8e5833ea-5216-4655-a941-18d90d689761:LOT-0000",
-        "title": "Lieferung, Aufbau, Vorhaltung und Rückbau einer Containeranlage für das Infrastrukturprojekt Verlängerung der Stadtbahnlinie in den Bahnhof Bad Homburg v. d. Höhe",
-        "rating": "Passend",
-        "buyer": "Stadtbahngesellschaft Bad Homburg mbH (SBHG)",
-        "location": "61352 Bad Homburg DE718",
-        "procedure_id": "15227ee1-2c9a-4e74-ab0c-56e99b1de9ba",
-        "deadline": "2027-01-25T12:00:00+01:00",
-        "publication": "Fri, 18 Dec 2026 00:00:00 +0000",
-        "original_source": "https://ted.europa.eu/de/notice/-/detail/880180-2026",
-        "sources": [
-          "https://ted.europa.eu/de/notice/-/detail/880180-2026"
-        ],
-        "status": "in_feed",
-        "cpv": "44211100",
-        "version": "01",
-        "source_status": "competition",
-        "corrects": []
-      },
-      "after": {
-        "key": "ov:8e5833ea-5216-4655-a941-18d90d689761:LOT-0000",
-        "notice_id": "8e5833ea-5216-4655-a941-18d90d689761",
-        "lot_id": "LOT-0000",
-        "rss_guid": "ov:8e5833ea-5216-4655-a941-18d90d689761:LOT-0000",
-        "title": "Lieferung, Aufbau, Vorhaltung und Rückbau einer Containeranlage für das Infrastrukturprojekt Verlängerung der Stadtbahnlinie in den Bahnhof Bad Homburg v. d. Höhe",
-        "rating": "Passend",
-        "buyer": "Stadtbahngesellschaft Bad Homburg mbH (SBHG)",
-        "location": "61352 Bad Homburg DE718",
-        "procedure_id": "15227ee1-2c9a-4e74-ab0c-56e99b1de9ba",
-        "deadline": "2027-01-25T12:00:00+01:00",
-        "publication": "Fri, 18 Dec 2026 00:00:00 +0000",
-        "original_source": "https://ted.europa.eu/de/notice/-/detail/880180-2026",
-        "sources": [
-          "https://ted.europa.eu/de/notice/-/detail/880180-2026"
-        ],
-        "status": "in_feed",
-        "cpv": "44211100",
-        "version": "01",
-        "source_status": "competition",
-        "corrects": []
-      }
-    },
-    {
-      "id": "a72907a21382701561a3882d4ea4948b6b205c820a9a839f8190ee91ef452d94",
-      "key": "ov:330c3376-1845-4993-a1e9-c4f435efe78f:LOT-0000",
-      "kind": "new",
-      "observed_at": "2026-12-18T07:48:45.746622+01:00",
-      "day": "2026-12-18",
-      "snapshot_id": "feed:d25e79c8f626a1b5470e2668d78febbd68874a9d99868788f934c949338f3c82",
-      "changed_fields": [
-        "buyer",
-        "corrects",
-        "cpv",
-        "deadline",
-        "description",
-        "key",
-        "location",
-        "lot_id",
-        "notice_id",
-        "original_source",
-        "procedure_id",
-        "publication",
-        "rating",
-        "rss_guid",
-        "source_status",
-        "sources",
-        "status",
-        "title",
-        "version"
-      ],
-      "report_required": true,
-      "reported_at": null,
-      "receipt_id": null,
-      "current_status": "in_feed",
-      "first_seen": "2026-12-18T07:48:45.746622+01:00",
-      "last_seen": "2026-12-18T07:48:45.746622+01:00",
-      "sales_state": "active",
-      "current": {
-        "key": "ov:330c3376-1845-4993-a1e9-c4f435efe78f:LOT-0000",
-        "notice_id": "330c3376-1845-4993-a1e9-c4f435efe78f",
-        "lot_id": "LOT-0000",
-        "rss_guid": "ov:330c3376-1845-4993-a1e9-c4f435efe78f:LOT-0000",
-        "title": "WBL Ersatzneubau Verwaltung II auf dem Gelände des WBL Ludwigshafen",
-        "rating": "Prüfen",
-        "buyer": "Stadt Ludwigshafen, Bereich Wirtschaftsbetrieb Ludwigshaben (WBL)",
-        "location": "67065 Ludwigshafen am Rhein DEB34",
-        "procedure_id": "ebd010c4-7cac-4cc7-b513-23b4317b7b67",
-        "deadline": "2027-01-25T10:00:00+01:00",
-        "publication": "Fri, 18 Dec 2026 00:00:00 +0000",
-        "original_source": "https://ted.europa.eu/de/notice/-/detail/880327-2026",
-        "sources": [
-          "https://ted.europa.eu/de/notice/-/detail/880327-2026"
-        ],
-        "status": "in_feed",
-        "cpv": "71222000",
-        "version": "01",
-        "source_status": "competition",
-        "corrects": []
-      },
-      "after": {
-        "key": "ov:330c3376-1845-4993-a1e9-c4f435efe78f:LOT-0000",
-        "notice_id": "330c3376-1845-4993-a1e9-c4f435efe78f",
-        "lot_id": "LOT-0000",
-        "rss_guid": "ov:330c3376-1845-4993-a1e9-c4f435efe78f:LOT-0000",
-        "title": "WBL Ersatzneubau Verwaltung II auf dem Gelände des WBL Ludwigshafen",
-        "rating": "Prüfen",
-        "buyer": "Stadt Ludwigshafen, Bereich Wirtschaftsbetrieb Ludwigshaben (WBL)",
-        "location": "67065 Ludwigshafen am Rhein DEB34",
-        "procedure_id": "ebd010c4-7cac-4cc7-b513-23b4317b7b67",
-        "deadline": "2027-01-25T10:00:00+01:00",
-        "publication": "Fri, 18 Dec 2026 00:00:00 +0000",
-        "original_source": "https://ted.europa.eu/de/notice/-/detail/880327-2026",
-        "sources": [
-          "https://ted.europa.eu/de/notice/-/detail/880327-2026"
-        ],
-        "status": "in_feed",
-        "cpv": "71222000",
-        "version": "01",
-        "source_status": "competition",
-        "corrects": []
-      }
-    },
-    {
-      "id": "4bdc16d7d86c9b9d8e2f54658ead326399e67d974f41dd5f1c185bab6da1fc2d",
-      "key": "ov:8c2ac8ca-51e2-4fe7-b920-217edc418ec9:LOT-0000",
-      "kind": "new",
-      "observed_at": "2026-12-18T07:48:45.746622+01:00",
-      "day": "2026-12-18",
-      "snapshot_id": "feed:d25e79c8f626a1b5470e2668d78febbd68874a9d99868788f934c949338f3c82",
-      "changed_fields": [
-        "buyer",
-        "corrects",
-        "cpv",
-        "deadline",
-        "description",
-        "key",
-        "location",
-        "lot_id",
-        "notice_id",
-        "original_source",
-        "procedure_id",
-        "publication",
-        "rating",
-        "rss_guid",
-        "source_status",
-        "sources",
-        "status",
-        "title",
-        "version"
-      ],
-      "report_required": true,
-      "reported_at": null,
-      "receipt_id": null,
-      "current_status": "in_feed",
-      "first_seen": "2026-12-18T07:48:45.746622+01:00",
-      "last_seen": "2026-12-18T07:48:45.746622+01:00",
-      "sales_state": "active",
-      "current": {
-        "key": "ov:8c2ac8ca-51e2-4fe7-b920-217edc418ec9:LOT-0000",
-        "notice_id": "8c2ac8ca-51e2-4fe7-b920-217edc418ec9",
-        "lot_id": "LOT-0000",
-        "rss_guid": "ov:8c2ac8ca-51e2-4fe7-b920-217edc418ec9:LOT-0000",
-        "title": "Um- und Neubau Rathaus Grefrath - Beleuchtung",
-        "rating": "Prüfen",
-        "buyer": "Gemeinde Grefrath",
-        "location": "47929 Grefrath DEA1E",
-        "procedure_id": "f3635e8e-2c36-4b5a-a4dd-c046c4fb03b7",
-        "deadline": "2027-01-20T10:00:00+01:00",
-        "publication": "Fri, 18 Dec 2026 00:00:00 +0000",
-        "original_source": "https://ted.europa.eu/de/notice/-/detail/883196-2026",
-        "sources": [
-          "https://ted.europa.eu/de/notice/-/detail/883196-2026"
-        ],
-        "status": "in_feed",
-        "cpv": "31520000, 45311200, 45315100, 45316000",
-        "version": "01",
-        "source_status": "competition",
-        "corrects": []
-      },
-      "after": {
-        "key": "ov:8c2ac8ca-51e2-4fe7-b920-217edc418ec9:LOT-0000",
-        "notice_id": "8c2ac8ca-51e2-4fe7-b920-217edc418ec9",
-        "lot_id": "LOT-0000",
-        "rss_guid": "ov:8c2ac8ca-51e2-4fe7-b920-217edc418ec9:LOT-0000",
-        "title": "Um- und Neubau Rathaus Grefrath - Beleuchtung",
-        "rating": "Prüfen",
-        "buyer": "Gemeinde Grefrath",
-        "location": "47929 Grefrath DEA1E",
-        "procedure_id": "f3635e8e-2c36-4b5a-a4dd-c046c4fb03b7",
-        "deadline": "2027-01-20T10:00:00+01:00",
-        "publication": "Fri, 18 Dec 2026 00:00:00 +0000",
-        "original_source": "https://ted.europa.eu/de/notice/-/detail/883196-2026",
-        "sources": [
-          "https://ted.europa.eu/de/notice/-/detail/883196-2026"
-        ],
-        "status": "in_feed",
-        "cpv": "31520000, 45311200, 45315100, 45316000",
-        "version": "01",
-        "source_status": "competition",
-        "corrects": []
-      }
-    },
-    {
-      "id": "08a51373bb0b73a4a8a6c09baf3bac77fe5f52cbfd132b405c618c868f745316",
-      "key": "ov:9f1228ba-7ca2-4182-adb2-9d1e65ea0002:LOT-0000",
-      "kind": "new",
-      "observed_at": "2026-12-18T07:48:45.746622+01:00",
-      "day": "2026-12-18",
-      "snapshot_id": "feed:d25e79c8f626a1b5470e2668d78febbd68874a9d99868788f934c949338f3c82",
-      "changed_fields": [
-        "buyer",
-        "corrects",
-        "cpv",
-        "deadline",
-        "description",
-        "key",
-        "location",
-        "lot_id",
-        "notice_id",
-        "original_source",
-        "procedure_id",
-        "publication",
-        "rating",
-        "rss_guid",
-        "source_status",
-        "sources",
-        "status",
-        "title",
-        "version"
-      ],
-      "report_required": true,
-      "reported_at": null,
-      "receipt_id": null,
-      "current_status": "in_feed",
-      "first_seen": "2026-12-18T07:48:45.746622+01:00",
-      "last_seen": "2026-12-18T07:48:45.746622+01:00",
-      "sales_state": "active",
-      "current": {
-        "key": "ov:9f1228ba-7ca2-4182-adb2-9d1e65ea0002:LOT-0000",
-        "notice_id": "9f1228ba-7ca2-4182-adb2-9d1e65ea0002",
-        "lot_id": "LOT-0000",
-        "rss_guid": "ov:9f1228ba-7ca2-4182-adb2-9d1e65ea0002:LOT-0000",
-        "title": "H8VER VE17 Baustelleneinrichtung",
-        "rating": "Prüfen",
-        "buyer": "Messe Berlin GmbH",
-        "location": "14055 Berlin DE300",
-        "procedure_id": "292abc02-b143-437d-bff4-fab45f215421",
-        "deadline": "2027-01-06T10:00:00+01:00",
-        "publication": "Fri, 18 Dec 2026 00:00:00 +0000",
-        "original_source": "https://ted.europa.eu/de/notice/-/detail/884499-2026",
-        "sources": [
-          "https://ted.europa.eu/de/notice/-/detail/884499-2026"
-        ],
-        "status": "in_feed",
-        "cpv": "45000000, 45113000",
-        "version": "01",
-        "source_status": "competition",
-        "corrects": []
-      },
-      "after": {
-        "key": "ov:9f1228ba-7ca2-4182-adb2-9d1e65ea0002:LOT-0000",
-        "notice_id": "9f1228ba-7ca2-4182-adb2-9d1e65ea0002",
-        "lot_id": "LOT-0000",
-        "rss_guid": "ov:9f1228ba-7ca2-4182-adb2-9d1e65ea0002:LOT-0000",
-        "title": "H8VER VE17 Baustelleneinrichtung",
-        "rating": "Prüfen",
-        "buyer": "Messe Berlin GmbH",
-        "location": "14055 Berlin DE300",
-        "procedure_id": "292abc02-b143-437d-bff4-fab45f215421",
-        "deadline": "2027-01-06T10:00:00+01:00",
-        "publication": "Fri, 18 Dec 2026 00:00:00 +0000",
-        "original_source": "https://ted.europa.eu/de/notice/-/detail/884499-2026",
-        "sources": [
-          "https://ted.europa.eu/de/notice/-/detail/884499-2026"
-        ],
-        "status": "in_feed",
-        "cpv": "45000000, 45113000",
-        "version": "01",
-        "source_status": "competition",
-        "corrects": []
-      }
-    }
-  ],
+  "pending_events": [],
   "counts": {
     "daily_events": 16,
-    "pending_events": 15,
+    "pending_events": 0,
     "captured_entities": 447,
     "pending_active": 14,
     "pending_unknown_deadline": 1,
     "archived_events": 87,
     "expired_records": 236,
-    "seen_events": 470,
+    "seen_events": 485,
     "new_rss_entries": 10,
     "new_entities": 10,
     "identified_procedures_among_new": 4,
