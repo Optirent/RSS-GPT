@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "day": "2026-12-18",
+  "day": "2026-12-19",
   "seen_guids": [
     "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=10345",
     "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=10348",
@@ -113,6 +113,11 @@
     "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36429",
     "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36580",
     "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36603",
+    "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36895",
+    "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36933",
+    "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36947",
+    "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=37096",
+    "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=37151",
     "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=3849",
     "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=4640",
     "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=4721",
@@ -291,6 +296,7 @@
     "ov:50c2a9b0-de7f-447a-ad49-8ec6eecd452a:LOT-0001",
     "ov:534f7359-95c7-48b2-9564-4f1dc6287ec5:LOT-0000",
     "ov:549e10f2-34f8-4c49-bc9a-475cc99d2a03:LOT-0001",
+    "ov:54dea5c0-d83d-4069-b8fe-0d259964d60c:LOT-0001",
     "ov:569c4c70-d0cb-4f6f-b82d-01da3b13c92e:LOT-0001",
     "ov:57265709-8f8a-439f-8e87-80f6e97c8f19:LOT-0001",
     "ov:5978c31f-0a0e-4ba2-8ec8-1eafdb20be3c:LOT-0001",
@@ -431,15 +437,11 @@
     "ov:ffee114f-ac01-46ab-9aab-30cb8f6320ba:LOT-0000"
   ],
   "new_guids": [
-    "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36090",
-    "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36177",
-    "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36400",
-    "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36429",
-    "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36580",
-    "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36603",
-    "ov:330c3376-1845-4993-a1e9-c4f435efe78f:LOT-0000",
-    "ov:8c2ac8ca-51e2-4fe7-b920-217edc418ec9:LOT-0000",
-    "ov:8e5833ea-5216-4655-a941-18d90d689761:LOT-0000",
-    "ov:9f1228ba-7ca2-4182-adb2-9d1e65ea0002:LOT-0000"
+    "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36895",
+    "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36933",
+    "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=36947",
+    "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=37096",
+    "https://service.bund.de/ausschreibungen/ausschreibungen-detail?tx_tenders_tenders%5BtenderUid%5D=37151",
+    "ov:54dea5c0-d83d-4069-b8fe-0d259964d60c:LOT-0001"
   ]
 }
