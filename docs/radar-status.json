@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T07:32:17.008423+01:00",
-  "updated_at_display": "19.12.2026 07:32 CET",
+  "updated_at": "2026-12-19T10:37:20.722618+01:00",
+  "updated_at_display": "19.12.2026 10:37 CET",
   "through": "2026-12-18",
   "ov_target_through": "2026-12-18",
   "ov_status": "complete",
@@ -9,9 +9,9 @@
   "service_error": null,
   "service_feed_count": 25,
   "service_source": "JSON-Export /export/tender.json (25 Suchbegriffe)",
-  "service_last_attempt": "2026-12-19T07:32:17.008423+01:00",
-  "service_last_success": "2026-12-19T07:32:17.008423+01:00",
-  "service_last_complete": "2026-12-19T07:32:17.008423+01:00",
+  "service_last_attempt": "2026-12-19T10:37:20.722618+01:00",
+  "service_last_success": "2026-12-19T10:37:20.722618+01:00",
+  "service_last_complete": "2026-12-19T10:37:20.722618+01:00",
   "service_queries": 25,
   "service_queries_ok": 25,
   "service_notices_found": 122,
@@ -32,12 +32,12 @@
   "ov_preliminary": "nicht verfügbar: öffentlichevergabe.de exportiert nur abgeschlossene Tage",
   "report_data_current": true,
   "report_expected_through": "2026-12-18",
-  "ted_imported": 28,
+  "ted_imported": 22,
   "evergabe_status": "complete",
   "evergabe_error": null,
-  "evergabe_through": "2026-12-19T07:49:29.038584+01:00",
+  "evergabe_through": "2026-12-19T10:53:43.717294+01:00",
   "evergabe_notices": 19,
-  "evergabe_attempted_at": "2026-12-19T07:49:29.038584+01:00",
+  "evergabe_attempted_at": "2026-12-19T10:53:43.717294+01:00",
   "evergabe_pending_details": {},
   "evergabe_query_counts": {
     "Containeranlage": 1,
@@ -69,9 +69,9 @@
     "CPV 44211100": 3
   },
   "evergabe_duplicates_merged": 9,
-  "evergabe_last_attempt": "2026-12-19T07:49:29.038584+01:00",
-  "evergabe_last_success": "2026-12-19T07:49:29.038584+01:00",
-  "evergabe_last_complete": "2026-12-19T07:49:29.038584+01:00",
+  "evergabe_last_attempt": "2026-12-19T10:53:43.717294+01:00",
+  "evergabe_last_success": "2026-12-19T10:53:43.717294+01:00",
+  "evergabe_last_complete": "2026-12-19T10:53:43.717294+01:00",
   "evergabe_queries_ok": 27,
   "evergabe_details_read": 19,
   "evergabe_details_failed": 0,
@@ -95,15 +95,6 @@
     "evergabe-online.de"
   ],
   "imports": [
-    {
-      "period": "2026-12-15",
-      "source_period": "2026-12-15",
-      "notices": 386,
-      "sha256": [
-        "bcfefedecccbc20640c8ca206b3b7c9ba47844be032df0586a6c1fd97b651573",
-        "49cdbd8b61e0d5565c08a81078e717a83ccffa45101992a348d0a3c7e0eb2de2"
-      ]
-    },
     {
       "period": "2026-12-16",
       "source_period": "2026-12-16",
