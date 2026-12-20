@@ -29,11 +29,11 @@ on:
     # up to 20 hours). Several slots, off the full hour, make an early complete
     # run before the 08:00 report likely. Runs are idempotent; later slots also
     # pick up the running day's TED notices (preliminary). Times are UTC.
-    - cron: '23 1 * * *'
-    - cron: '43 3 * * *'
-    - cron: '53 4 * * *'
-    - cron: '23 9 * * *'
-    - cron: '23 14 * * *'
+    - cron: '23 1 * * 1-5'
+    - cron: '43 3 * * 1-5'
+    - cron: '53 4 * * 1-5'
+    - cron: '23 9 * * 1-5'
+    - cron: '23 14 * * 1-5'
 
 concurrency:
   group: optirent-rss-refresh
@@ -44,7 +44,33 @@ permissions:
   pages: write
 
 jobs:
+  check-window:
+    runs-on: ubuntu-latest
+    permissions: {}
+    outputs:
+      allowed: ${{ steps.window.outputs.allowed }}
+    steps:
+      - name: Check Berlin working day and Christmas break
+        id: window
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          TZ: Europe/Berlin
+        run: |
+          today=$(date +%F)
+          weekday=$(date +%u)
+          if [[ "$EVENT_NAME" == "workflow_dispatch" ]]; then
+            # Explicit, manual refresh remains available during the break.
+            echo "allowed=true" >> "$GITHUB_OUTPUT"
+          elif [[ "$weekday" -ge 6 || ( "$today" > "2026-12-17" && "$today" < "2027-01-04" ) ]]; then
+            echo "allowed=false" >> "$GITHUB_OUTPUT"
+            echo "Automatic source refresh paused for $today (Europe/Berlin)."
+          else
+            echo "allowed=true" >> "$GITHUB_OUTPUT"
+          fi
+
   build:
+    needs: check-window
+    if: needs.check-window.outputs.allowed == 'true'
     runs-on: ubuntu-latest
     # service.bund.de asks for 30 s between requests (25 searches ≈ 13 minutes).
     timeout-minutes: 55
