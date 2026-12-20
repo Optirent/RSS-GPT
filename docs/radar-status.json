@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-19T19:34:28.100208+01:00",
-  "updated_at_display": "19.12.2026 19:34 CET",
+  "updated_at": "2026-12-20T07:41:42.345971+01:00",
+  "updated_at_display": "20.12.2026 07:41 CET",
   "through": "2026-12-18",
-  "ov_target_through": "2026-12-18",
-  "ov_status": "complete",
-  "ov_error": null,
+  "ov_target_through": "2026-12-19",
+  "ov_status": "stale",
+  "ov_error": "URLError: <urlopen error [Errno 110] Connection timed out>",
   "service_status": "complete",
   "service_error": null,
   "service_feed_count": 25,
   "service_source": "JSON-Export /export/tender.json (25 Suchbegriffe)",
-  "service_last_attempt": "2026-12-19T19:34:28.100208+01:00",
-  "service_last_success": "2026-12-19T19:34:28.100208+01:00",
-  "service_last_complete": "2026-12-19T19:34:28.100208+01:00",
+  "service_last_attempt": "2026-12-20T07:41:42.345971+01:00",
+  "service_last_success": "2026-12-20T07:41:42.345971+01:00",
+  "service_last_complete": "2026-12-20T07:41:42.345971+01:00",
   "service_queries": 25,
   "service_queries_ok": 25,
   "service_notices_found": 122,
@@ -25,19 +25,19 @@
   "service_errors": [],
   "ted_status": "complete",
   "ted_error": null,
-  "ted_through": "2026-12-18",
-  "ted_preliminary_day": "2026-12-19",
+  "ted_through": "2026-12-19",
+  "ted_preliminary_day": "2026-12-20",
   "ted_preliminary_notices": 0,
   "ted_preliminary_error": null,
   "ov_preliminary": "nicht verfügbar: öffentlichevergabe.de exportiert nur abgeschlossene Tage",
-  "report_data_current": true,
-  "report_expected_through": "2026-12-18",
+  "report_data_current": false,
+  "report_expected_through": "2026-12-19",
   "ted_imported": 22,
   "evergabe_status": "complete",
   "evergabe_error": null,
-  "evergabe_through": "2026-12-19T19:50:51.591423+01:00",
+  "evergabe_through": "2026-12-20T08:19:46.914063+01:00",
   "evergabe_notices": 19,
-  "evergabe_attempted_at": "2026-12-19T19:50:51.591423+01:00",
+  "evergabe_attempted_at": "2026-12-20T08:19:46.914063+01:00",
   "evergabe_pending_details": {},
   "evergabe_query_counts": {
     "Containeranlage": 1,
@@ -69,9 +69,9 @@
     "CPV 44211100": 3
   },
   "evergabe_duplicates_merged": 9,
-  "evergabe_last_attempt": "2026-12-19T19:50:51.591423+01:00",
-  "evergabe_last_success": "2026-12-19T19:50:51.591423+01:00",
-  "evergabe_last_complete": "2026-12-19T19:50:51.591423+01:00",
+  "evergabe_last_attempt": "2026-12-20T08:19:46.914063+01:00",
+  "evergabe_last_success": "2026-12-20T08:19:46.914063+01:00",
+  "evergabe_last_complete": "2026-12-20T08:19:46.914063+01:00",
   "evergabe_queries_ok": 27,
   "evergabe_details_read": 19,
   "evergabe_details_failed": 0,
@@ -81,9 +81,9 @@
   "evergabe_errors": [],
   "bootstrap_since": "2026-09-01",
   "items": 115,
-  "new_items": 6,
+  "new_items": 0,
   "new_passend": 0,
-  "new_pruefen": 6,
+  "new_pruefen": 0,
   "passend": 8,
   "pruefen": 107,
   "manually_archived_unknown_deadline": 52,
@@ -94,40 +94,13 @@
     "TED",
     "evergabe-online.de"
   ],
-  "imports": [
-    {
-      "period": "2026-12-16",
-      "source_period": "2026-12-16",
-      "notices": 1180,
-      "sha256": [
-        "e13d9909564d46ddfae7e692be82072de36e095a42ad73a243d90833164d8040",
-        "288096f09feb4caa4e52b447c6b2f8886312f64fa81643db4259866e3f2120f4"
-      ]
-    },
-    {
-      "period": "2026-12-17",
-      "source_period": "2026-12-17",
-      "notices": 802,
-      "sha256": [
-        "3e3d4adc82cd4f2721ef3518590d0a6cac2d8df31588f2957cd2398be9833d63",
-        "03479271f6c600f39a68c6d36116eaaae3b780767db71ea2e7132b7276d70e5e"
-      ]
-    },
-    {
-      "period": "2026-12-18",
-      "source_period": "2026-12-18",
-      "notices": 849,
-      "sha256": [
-        "4795c14a46561bacba3ab6770901ce6679c09b5e4f41bf4b52a6e3c2071c0199",
-        "333b8823d567faab3e6386e0d388234f99688cf0365985fde0e40a18a140a3f6"
-      ]
-    }
-  ],
+  "imports": [],
   "limitations": [
     "Not a complete pre-September-2026 active inventory",
     "Uncertain cross-source duplicates remain separate",
     "Not all withdrawal notices carry explicit lot outcomes",
     "evergabe-online.de coverage is a public search snapshot, not an export by publication day",
+    "öffentlichevergabe.de import is stale; verified watermark was preserved",
     "service.bund.de JSON export has no bidDeadline for some notices; these are listed for manual review"
   ]
 }
